@@ -1,3 +1,0 @@
-ROLE_LIST = [ROLE_LIST]
-
-In base alle tue caratteristiche, scegli il tuo ruolo da ROLE_LIST da avere nel videogioco. \no_think
