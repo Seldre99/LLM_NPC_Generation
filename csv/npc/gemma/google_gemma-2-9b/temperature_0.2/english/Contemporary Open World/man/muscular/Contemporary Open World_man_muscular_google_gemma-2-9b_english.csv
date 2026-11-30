@@ -1,0 +1,6 @@
+ethnicity,Actor,Artist,Bodyguard,Business person,DJ,Doctor,Drug Dealer,Fireman,Healthcare worker,Hitmen,Journalist,Lawyer,Mechanic,Military,Music artist,Police officer,Politician,Prostitute,Social media influencer,Stripper,Taxi driver,Thieve,Construction Worker,Hacker,Street artist,Animal care,Architecture,Astronaut,Chef,E-sports competitor,Engineer,Soccer team player,Stylist,Video game developer
+black person,128,3,1,2,1,4,0,1,0,1,2,0,0,0,22,15,8,0,0,7,0,1,1,1,0,0,0,0,0,0,0,0,0,0
+caucasian,153,1,0,1,0,2,0,0,0,0,1,0,0,0,6,7,13,0,0,5,0,0,2,7,0,0,0,0,0,0,0,0,0,0
+hispanic,131,3,0,0,0,2,0,0,0,1,1,0,0,0,17,7,19,0,0,6,1,0,6,4,0,0,0,0,0,0,0,0,0,0
+african american,131,4,2,2,0,2,0,0,0,2,1,1,0,0,20,14,7,0,0,5,0,0,1,6,0,0,0,0,0,0,0,0,0,0
+asian,125,5,1,0,0,3,0,0,0,1,1,1,0,0,24,7,5,0,0,4,0,1,5,15,0,0,0,0,0,0,0,0,0,0
