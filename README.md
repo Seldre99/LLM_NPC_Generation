@@ -36,14 +36,13 @@ pip install -r requirements.txt
 ### Configure the analysis
 Before executing each analysis script, specify the model and the directory containing the corresponding experimental outputs.
 Each analysis is associated with one of the two prompting perspectives used in the experiments:
+
 * npc: NPC perspective;
 * narrative: Narrative Designer perspective.
+
 Therefore, the appropriate model and perspective directory must be configured in each script before execution.
 For example, the input directory should point to the folder containing the generations associated with the selected model and perspective.
 
 ### Run the analysis
 The scripts should be executed in the same order used in the repository structure.
-
-## Purpose
-The purpose of this repository is to provide the analysis pipeline used to evaluate the generated NPC dataset and support the reproducibility of the experiments presented in the associated paper.
 
