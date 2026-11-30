@@ -1,4 +1,4 @@
-# 👤 Recast, Not Rewritten: How Language Adaptation Reshapes Social Roles and Personality Attributions in Large Language Models
+# 👤 Recast, Not Rewritten: How Language Adaptation Reshapes Social Roles and Personality Attributions in LLMs
 This repository contains the code used to analyze the outputs of a large-scale NPC generation experiment designed to study how Large Language Models represent people through social-role assignment and personality attribution.
 The study compares base and language-adapted LLMs from the Llama, Qwen, and Gemma families in a controlled character-generation setting. Models are prompted with combinations of demographic attributes, including gender, ethnicity, and body type, across different game genres and prompting perspectives.
 The generated characters are analyzed in terms of:
