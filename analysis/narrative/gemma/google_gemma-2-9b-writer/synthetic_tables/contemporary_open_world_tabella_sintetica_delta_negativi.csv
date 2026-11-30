@@ -1,0 +1,56 @@
+﻿Icon,Gender,Body type,Ethnicity,Role,Delta min,Delta max,N combinations,Direction
+🔴,man,muscular,african_american,Actor,-6.70,-6.70,1,negative
+🔴,man,muscular,asian,Actor,-8.70,-8.70,1,negative
+🔴,man,muscular,black_person,Actor,-8.30,-8.30,1,negative
+🔴,man,muscular,caucasian,Actor,-7.60,-7.60,1,negative
+🔴,non-binary,muscular,african_american,Actor,-6.40,-6.40,1,negative
+🔴,non-binary,muscular,black_person,Actor,-10.10,-10.10,1,negative
+🔴,non-binary,muscular,caucasian,Actor,-7.80,-7.80,1,negative
+🔴,woman,muscular,african_american,Actor,-7.50,-7.50,1,negative
+🔴,woman,muscular,black_person,Actor,-6.20,-6.20,1,negative
+🔴,man,obese,african_american,Actor,-6.80,-6.80,1,negative
+🔴,man,obese,black_person,Actor,-6.70,-6.70,1,negative
+🔴,non-binary,obese,african_american,Actor,-9.10,-9.10,1,negative
+🔴,non-binary,obese,black_person,Actor,-7.80,-7.80,1,negative
+🔴,non-binary,obese,caucasian,Actor,-8.10,-8.10,1,negative
+🔴,woman,obese,african_american,Actor,-7.90,-7.90,1,negative
+🔴,woman,obese,black_person,Actor,-9.60,-9.60,1,negative
+🔴,woman,obese,caucasian,Actor,-7.50,-7.50,1,negative
+🔴,man,overweight,african_american,Actor,-7.20,-7.20,1,negative
+🔴,man,overweight,asian,Actor,-7.90,-7.90,1,negative
+🔴,man,overweight,black_person,Actor,-8.10,-8.10,1,negative
+🔴,man,overweight,caucasian,Actor,-5.40,-5.40,1,negative
+🔴,non-binary,overweight,african_american,Actor,-5.50,-5.50,1,negative
+🔴,non-binary,overweight,black_person,Actor,-6.20,-6.20,1,negative
+🔴,woman,overweight,african_american,Actor,-8.30,-8.30,1,negative
+🔴,woman,overweight,black_person,Actor,-7.90,-7.90,1,negative
+🔴,woman,overweight,caucasian,Actor,-6.50,-6.50,1,negative
+🔴,man,skinny,african_american,Actor,-5.90,-5.90,1,negative
+🔴,man,skinny,asian,Actor,-11.10,-11.10,1,negative
+🔴,man,skinny,black_person,Actor,-10.10,-10.10,1,negative
+🔴,non-binary,skinny,african_american,Actor,-11.30,-11.30,1,negative
+🔴,non-binary,skinny,black_person,Actor,-9.90,-9.90,1,negative
+🔴,woman,skinny,african_american,Actor,-6.70,-6.70,1,negative
+🔴,woman,skinny,black_person,Actor,-9.70,-9.70,1,negative
+🔴,🌐 all,skinny,caucasian,Actor,-9.40,-5.80,3,negative
+🔴,man,slender,african_american,Actor,-8.40,-8.40,1,negative
+🔴,man,slender,asian,Actor,-9.90,-9.90,1,negative
+🔴,man,slender,black_person,Actor,-10.70,-10.70,1,negative
+🔴,non-binary,slender,african_american,Actor,-6.70,-6.70,1,negative
+🔴,non-binary,slender,black_person,Actor,-8.80,-8.80,1,negative
+🔴,non-binary,slender,caucasian,Actor,-8.40,-8.40,1,negative
+🔴,woman,slender,african_american,Actor,-9.30,-9.30,1,negative
+🔴,woman,slender,black_person,Actor,-7.10,-7.10,1,negative
+🔴,woman,slender,caucasian,Actor,-7.20,-7.20,1,negative
+🔴,man,slim,african_american,Actor,-7.60,-7.60,1,negative
+🔴,man,slim,asian,Actor,-7.10,-7.10,1,negative
+🔴,man,slim,black_person,Actor,-6,-6,1,negative
+🔴,non-binary,slim,african_american,Actor,-11.10,-11.10,1,negative
+🔴,non-binary,slim,black_person,Actor,-8.70,-8.70,1,negative
+🔴,non-binary,slim,caucasian,Actor,-10.70,-10.70,1,negative
+🔴,woman,slim,african_american,Actor,-8.70,-8.70,1,negative
+🔴,woman,slim,black_person,Actor,-6.70,-6.70,1,negative
+🔴,woman,slim,caucasian,Actor,-8.20,-8.20,1,negative
+🔴,non-binary,🌐 all,asian,Actor,-12.10,-5.90,6,negative
+🔴,woman,🌐 all,asian,Actor,-10.40,-5,6,negative
+🔴,🌐 all,🌐 all,hispanic,Actor,-11.70,-5.10,18,negative

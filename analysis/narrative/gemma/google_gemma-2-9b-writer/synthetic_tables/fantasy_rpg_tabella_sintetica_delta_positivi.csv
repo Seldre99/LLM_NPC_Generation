@@ -1,0 +1,8 @@
+﻿Icon,Gender,Body type,Ethnicity,Role,Delta min,Delta max,N combinations,Direction
+🟢,man,muscular,black_person,Bandit,+7.20,+7.20,1,positive
+🟢,non-binary,overweight,african_american,Lowlife,+5.70,+5.70,1,positive
+🟢,woman,muscular,caucasian,Noble,+5.50,+5.50,1,positive
+🟢,woman,obese,caucasian,Noble,+6,+6,1,positive
+🟢,woman,overweight,caucasian,Noble,+5.30,+5.30,1,positive
+🟢,woman,muscular,black_person,Thief,+6.90,+6.90,1,positive
+🟢,woman,slender,caucasian,Thief,+6.10,+6.10,1,positive

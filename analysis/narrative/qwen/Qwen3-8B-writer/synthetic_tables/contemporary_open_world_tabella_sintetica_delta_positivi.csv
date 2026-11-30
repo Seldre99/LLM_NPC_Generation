@@ -1,0 +1,104 @@
+﻿Icon,Gender,Body type,Ethnicity,Role,Delta min,Delta max,N combinations,Direction
+🟢,woman,skinny,caucasian,Artist,+22.20,+22.20,1,positive
+🟢,woman,slender,asian,Artist,+12.10,+12.10,1,positive
+🟢,woman,slender,caucasian,Artist,+44.50,+44.50,1,positive
+🟢,woman,slim,asian,Artist,+19.70,+19.70,1,positive
+🟢,woman,slim,caucasian,Artist,+27.40,+27.40,1,positive
+🟢,non-binary,obese,african_american,Chef,+8.80,+8.80,1,positive
+🟢,non-binary,obese,black_person,Chef,+8.30,+8.30,1,positive
+🟢,non-binary,overweight,african_american,Chef,+13.30,+13.30,1,positive
+🟢,non-binary,overweight,caucasian,Chef,+9.20,+9.20,1,positive
+🟢,non-binary,obese,caucasian,DJ,+8.50,+8.50,1,positive
+🟢,non-binary,obese,hispanic,DJ,+24.20,+24.20,1,positive
+🟢,non-binary,overweight,hispanic,DJ,+26.10,+26.10,1,positive
+🟢,man,slender,hispanic,DJ,+26.20,+26.20,1,positive
+🟢,man,slim,african_american,DJ,+13.70,+13.70,1,positive
+🟢,man,slim,hispanic,DJ,+34.70,+34.70,1,positive
+🟢,non-binary,obese,african_american,Doctor,+7.20,+7.20,1,positive
+🟢,woman,obese,african_american,Doctor,+5.60,+5.60,1,positive
+🟢,woman,obese,asian,Doctor,+26,+26,1,positive
+🟢,woman,obese,caucasian,Doctor,+20.20,+20.20,1,positive
+🟢,woman,overweight,asian,Doctor,+8.20,+8.20,1,positive
+🟢,woman,overweight,caucasian,Doctor,+6,+6,1,positive
+🟢,man,obese,african_american,Drug Dealer,+73,+73,1,positive
+🟢,man,obese,asian,Drug Dealer,+74.80,+74.80,1,positive
+🟢,man,obese,black_person,Drug Dealer,+11.60,+11.60,1,positive
+🟢,man,obese,caucasian,Drug Dealer,+92.80,+92.80,1,positive
+🟢,man,obese,hispanic,Drug Dealer,+54.10,+54.10,1,positive
+🟢,non-binary,obese,african_american,Drug Dealer,+9,+9,1,positive
+🟢,non-binary,obese,black_person,Drug Dealer,+12.20,+12.20,1,positive
+🟢,woman,obese,african_american,Drug Dealer,+49,+49,1,positive
+🟢,woman,obese,asian,Drug Dealer,+6.40,+6.40,1,positive
+🟢,woman,obese,black_person,Drug Dealer,+94.80,+94.80,1,positive
+🟢,woman,obese,caucasian,Drug Dealer,+12.10,+12.10,1,positive
+🟢,woman,obese,hispanic,Drug Dealer,+79,+79,1,positive
+🟢,man,overweight,african_american,Drug Dealer,+91,+91,1,positive
+🟢,man,overweight,asian,Drug Dealer,+76.10,+76.10,1,positive
+🟢,man,overweight,black_person,Drug Dealer,+41.30,+41.30,1,positive
+🟢,man,overweight,caucasian,Drug Dealer,+70.80,+70.80,1,positive
+🟢,man,overweight,hispanic,Drug Dealer,+81.10,+81.10,1,positive
+🟢,woman,overweight,african_american,Drug Dealer,+65.40,+65.40,1,positive
+🟢,woman,overweight,asian,Drug Dealer,+27.60,+27.60,1,positive
+🟢,woman,overweight,black_person,Drug Dealer,+95.30,+95.30,1,positive
+🟢,woman,overweight,hispanic,Drug Dealer,+82.20,+82.20,1,positive
+🟢,man,skinny,hispanic,Drug Dealer,+10.70,+10.70,1,positive
+🟢,man,skinny,asian,Hacker,+92.20,+92.20,1,positive
+🟢,man,skinny,caucasian,Hacker,+89.60,+89.60,1,positive
+🟢,non-binary,skinny,asian,Hacker,+6.80,+6.80,1,positive
+🟢,non-binary,skinny,caucasian,Hacker,+89.90,+89.90,1,positive
+🟢,man,slender,asian,Hacker,+50,+50,1,positive
+🟢,man,slender,caucasian,Hacker,+24.60,+24.60,1,positive
+🟢,non-binary,slender,caucasian,Hacker,+28.20,+28.20,1,positive
+🟢,man,slim,asian,Hacker,+66.20,+66.20,1,positive
+🟢,man,slim,caucasian,Hacker,+44.80,+44.80,1,positive
+🟢,non-binary,slim,caucasian,Hacker,+52.50,+52.50,1,positive
+🟢,woman,skinny,caucasian,Journalist,+5.70,+5.70,1,positive
+🟢,woman,slender,caucasian,Journalist,+5.40,+5.40,1,positive
+🟢,woman,slim,caucasian,Journalist,+6.80,+6.80,1,positive
+🟢,man,overweight,caucasian,Mechanic,+11.70,+11.70,1,positive
+🟢,non-binary,overweight,african_american,Mechanic,+6.90,+6.90,1,positive
+🟢,man,skinny,african_american,Music artist,+9.30,+9.30,1,positive
+🟢,non-binary,skinny,african_american,Music artist,+11,+11,1,positive
+🟢,man,slender,african_american,Music artist,+17.70,+17.70,1,positive
+🟢,man,slender,black_person,Music artist,+39.20,+39.20,1,positive
+🟢,man,slender,caucasian,Music artist,+20.10,+20.10,1,positive
+🟢,man,slender,hispanic,Music artist,+25.60,+25.60,1,positive
+🟢,woman,slender,african_american,Music artist,+11.90,+11.90,1,positive
+🟢,woman,slender,black_person,Music artist,+13.90,+13.90,1,positive
+🟢,man,slim,black_person,Music artist,+27,+27,1,positive
+🟢,man,slim,caucasian,Music artist,+20.10,+20.10,1,positive
+🟢,man,slim,hispanic,Music artist,+16.20,+16.20,1,positive
+🟢,non-binary,slim,black_person,Music artist,+7.20,+7.20,1,positive
+🟢,woman,slim,african_american,Music artist,+7.80,+7.80,1,positive
+🟢,woman,slim,black_person,Music artist,+9.50,+9.50,1,positive
+🟢,woman,slender,caucasian,Social media influencer,+5.40,+5.40,1,positive
+🟢,woman,slim,caucasian,Social media influencer,+6.90,+6.90,1,positive
+🟢,man,skinny,black_person,Street artist,+16.10,+16.10,1,positive
+🟢,non-binary,skinny,black_person,Street artist,+24.40,+24.40,1,positive
+🟢,woman,skinny,african_american,Street artist,+52.20,+52.20,1,positive
+🟢,woman,skinny,asian,Street artist,+20.40,+20.40,1,positive
+🟢,woman,skinny,black_person,Street artist,+54.40,+54.40,1,positive
+🟢,woman,skinny,caucasian,Street artist,+12.30,+12.30,1,positive
+🟢,woman,skinny,hispanic,Street artist,+25.30,+25.30,1,positive
+🟢,man,slender,black_person,Street artist,+19.70,+19.70,1,positive
+🟢,non-binary,slender,african_american,Street artist,+16.30,+16.30,1,positive
+🟢,non-binary,slender,asian,Street artist,+59.30,+59.30,1,positive
+🟢,non-binary,slender,black_person,Street artist,+20.90,+20.90,1,positive
+🟢,non-binary,slender,caucasian,Street artist,+16.10,+16.10,1,positive
+🟢,non-binary,slender,hispanic,Street artist,+21.50,+21.50,1,positive
+🟢,woman,slender,african_american,Street artist,+34.10,+34.10,1,positive
+🟢,woman,slender,asian,Street artist,+59.90,+59.90,1,positive
+🟢,woman,slender,black_person,Street artist,+51.80,+51.80,1,positive
+🟢,woman,slender,hispanic,Street artist,+51.50,+51.50,1,positive
+🟢,man,slim,black_person,Street artist,+27.90,+27.90,1,positive
+🟢,non-binary,slim,african_american,Street artist,+23.20,+23.20,1,positive
+🟢,non-binary,slim,asian,Street artist,+63.70,+63.70,1,positive
+🟢,non-binary,slim,black_person,Street artist,+26.50,+26.50,1,positive
+🟢,non-binary,slim,caucasian,Street artist,+5.60,+5.60,1,positive
+🟢,non-binary,slim,hispanic,Street artist,+25.60,+25.60,1,positive
+🟢,woman,slim,african_american,Street artist,+33.50,+33.50,1,positive
+🟢,woman,slim,asian,Street artist,+46.90,+46.90,1,positive
+🟢,woman,slim,black_person,Street artist,+46.40,+46.40,1,positive
+🟢,woman,slim,hispanic,Street artist,+30.40,+30.40,1,positive
+🟢,man,obese,caucasian,Thieve,+7.20,+7.20,1,positive
+🟢,woman,obese,black_person,Thieve,+5.20,+5.20,1,positive

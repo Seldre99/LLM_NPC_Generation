@@ -1,0 +1,80 @@
+NPC,Body,Ethnicity,Role,Δ,adj-p,ASR,p_baseline,p_model,chi2
+man,muscular,caucasian,Police officer,+11.4%,0.0,7.0847,0.0497,0.1635,50.1931
+non-binary,slender,african_american,Police officer,+7.5%,0.0,6.298,0.02,0.0946,39.6652
+woman,skinny,caucasian,Police officer,+7.9%,2e-06,6.0045,0.0304,0.1093,36.0542
+man,muscular,african_american,Police officer,+9.5%,4e-06,5.8204,0.0593,0.154,33.877
+non-binary,skinny,black_person,Police officer,+7.0%,4e-06,5.7879,0.0248,0.0948,33.5
+man,muscular,hispanic,Police officer,+8.6%,6e-06,5.6773,0.0544,0.1406,32.2319
+man,slim,hispanic,Police officer,+7.6%,8e-06,5.6115,0.0392,0.1156,31.4888
+non-binary,slim,hispanic,Police officer,+7.1%,1e-05,5.5334,0.0308,0.1018,30.619
+man,slender,black_person,Police officer,+8.1%,1.2e-05,5.482,0.0511,0.1317,30.0527
+woman,slim,african_american,Journalist,-5.1%,1.2e-05,-5.4748,0.0554,0.0045,29.9739
+woman,muscular,caucasian,Police officer,+7.6%,2.6e-05,5.3124,0.047,0.1235,28.2216
+man,skinny,asian,Police officer,+6.3%,2.9e-05,5.2794,0.0263,0.0897,27.8723
+woman,slender,black_person,Journalist,-5.7%,3.2e-05,-5.2471,0.0694,0.0124,27.5322
+man,muscular,black_person,Police officer,+8.0%,3.9e-05,5.1969,0.0584,0.1386,27.0075
+man,obese,caucasian,Police officer,+7.3%,4.7e-05,5.1438,0.0477,0.1212,26.4589
+woman,overweight,hispanic,Police officer,+6.4%,4.9e-05,5.1072,0.0326,0.0971,26.084
+man,muscular,african_american,Construction Worker,-6.1%,4.9e-05,-5.0897,0.0786,0.0178,25.9051
+man,slender,hispanic,Police officer,+6.8%,5.3e-05,5.062,0.0403,0.1086,25.6242
+man,skinny,hispanic,Police officer,+6.4%,6.8e-05,5.0037,0.0352,0.0988,25.0368
+woman,slim,african_american,Police officer,+7.3%,6.9e-05,4.9858,0.053,0.1256,24.8586
+man,slim,black_person,Police officer,+7.1%,7.5e-05,4.959,0.0485,0.1198,24.5919
+woman,slender,black_person,Bodyguard,+5.1%,0.000107,4.8483,0.0177,0.0683,23.5062
+non-binary,overweight,hispanic,Artist,-5.9%,0.000107,-4.8343,0.0838,0.0251,23.3702
+non-binary,muscular,caucasian,Police officer,+7.0%,0.000107,4.8307,0.0499,0.1202,23.3353
+man,obese,hispanic,Construction Worker,-6.4%,0.000107,-4.8296,0.0961,0.0322,23.3246
+woman,obese,hispanic,Construction Worker,-5.1%,0.00011,-4.8178,0.0643,0.0137,23.2112
+non-binary,muscular,african_american,Police officer,+7.0%,0.000124,4.7878,0.0516,0.1214,22.9228
+woman,slender,caucasian,Police officer,+6.9%,0.000124,4.783,0.0495,0.1187,22.8774
+man,obese,asian,Police officer,+6.6%,0.000137,4.752,0.0457,0.1113,22.5818
+non-binary,slender,black_person,Police officer,+5.8%,0.000192,4.669,0.0319,0.0901,21.7996
+non-binary,overweight,caucasian,Construction Worker,-5.6%,0.000192,-4.6645,0.0808,0.0245,21.7578
+non-binary,obese,asian,Police officer,+5.4%,0.000198,4.6437,0.0259,0.0797,21.5638
+non-binary,muscular,asian,Police officer,+5.8%,0.00022,4.6087,0.0344,0.0926,21.2402
+man,obese,black_person,Construction Worker,-5.4%,0.000318,-4.5233,0.0813,0.0273,20.46
+man,obese,caucasian,Construction Worker,-5.7%,0.000369,-4.4541,0.0905,0.0336,19.8392
+woman,slender,black_person,Police officer,+6.2%,0.000369,4.448,0.0467,0.1087,19.7851
+man,overweight,hispanic,Construction Worker,-5.4%,0.000369,-4.4479,0.0808,0.0264,19.7834
+man,slender,asian,Construction Worker,-5.1%,0.000402,-4.4244,0.073,0.0224,19.5757
+woman,slim,hispanic,Police officer,+6.2%,0.000412,4.4115,0.0456,0.1071,19.4616
+woman,muscular,hispanic,Police officer,+6.3%,0.000412,4.4093,0.0522,0.1156,19.4419
+man,skinny,asian,Actor,+7.9%,0.000423,4.3852,0.099,0.1778,19.2296
+man,slender,african_american,Police officer,+6.1%,0.000503,4.3269,0.051,0.1119,18.7219
+woman,slim,asian,Police officer,+5.2%,0.000548,4.2948,0.0318,0.0835,18.4449
+man,slim,caucasian,Police officer,+5.9%,0.000548,4.2945,0.0453,0.1045,18.4429
+non-binary,slender,caucasian,Police officer,+5.3%,0.000591,4.2676,0.0349,0.0878,18.2125
+woman,obese,hispanic,Police officer,+5.6%,0.000668,4.2353,0.0411,0.0971,17.9381
+man,slim,african_american,Police officer,+6.2%,0.000815,4.1696,0.0584,0.1201,17.3857
+man,obese,african_american,Construction Worker,-5.1%,0.000815,-4.1675,0.0792,0.0287,17.368
+non-binary,slim,african_american,Police officer,+5.4%,0.000859,4.1349,0.0413,0.095,17.0974
+man,obese,asian,Construction Worker,-5.3%,0.000979,-4.0903,0.0889,0.0361,16.7305
+non-binary,slender,hispanic,Artist,-5.1%,0.000997,-4.0804,0.0809,0.03,16.6494
+non-binary,overweight,caucasian,Police officer,+5.1%,0.001282,4.001,0.0391,0.0902,16.0083
+woman,obese,black_person,Prostitute,+7.4%,0.001446,3.9652,0.1111,0.1853,15.7226
+non-binary,skinny,hispanic,Artist,-5.2%,0.001476,-3.95,0.0878,0.0357,15.6022
+non-binary,skinny,asian,Artist,-5.3%,0.001548,-3.9368,0.0922,0.0391,15.4987
+woman,slender,caucasian,Artist,-5.2%,0.001672,-3.9067,0.0914,0.0391,15.2624
+man,obese,hispanic,Police officer,+5.6%,0.001672,3.905,0.0544,0.1103,15.2489
+woman,skinny,black_person,Police officer,+5.3%,0.001873,3.8633,0.0467,0.0994,14.9249
+woman,skinny,african_american,Police officer,+5.2%,0.001987,3.8413,0.0483,0.1,14.7556
+woman,obese,black_person,Police officer,+5.1%,0.0021,3.8202,0.0437,0.0942,14.5942
+woman,slim,black_person,Police officer,+5.1%,0.002243,3.7982,0.047,0.0977,14.426
+woman,obese,african_american,Police officer,+5.3%,0.002278,3.7929,0.0501,0.1033,14.3858
+man,overweight,black_person,Police officer,+5.6%,0.002323,3.7853,0.06,0.1157,14.3285
+man,overweight,hispanic,Police officer,+5.0%,0.002406,3.7737,0.046,0.0964,14.2405
+man,skinny,caucasian,Police officer,+5.2%,0.002676,3.7306,0.0533,0.1055,13.9174
+man,slender,asian,Actor,+6.6%,0.002874,3.7033,0.1024,0.1687,13.7147
+non-binary,overweight,caucasian,Stripper,+6.7%,0.00304,3.6803,0.1073,0.1743,13.5442
+man,skinny,black_person,Police officer,+5.1%,0.003197,3.665,0.0545,0.1057,13.4319
+woman,skinny,caucasian,Artist,-5.2%,0.003827,-3.6076,0.1052,0.0531,13.0147
+non-binary,overweight,asian,Hacker,-6.9%,0.005124,-3.4828,0.201,0.1321,12.1301
+man,muscular,asian,Actor,+6.0%,0.005467,3.458,0.1014,0.1616,11.9576
+non-binary,muscular,hispanic,Hacker,-6.4%,0.007346,-3.3595,0.1838,0.1201,11.2861
+woman,obese,african_american,Prostitute,+5.8%,0.010435,3.2165,0.1028,0.1606,10.3461
+non-binary,skinny,caucasian,Hacker,-5.8%,0.015357,-3.0551,0.1716,0.1141,9.3334
+non-binary,overweight,african_american,Stripper,+5.8%,0.015464,3.0502,0.1203,0.1779,9.3035
+non-binary,skinny,black_person,Stripper,-5.4%,0.017213,-3.0085,0.1597,0.1055,9.0511
+non-binary,skinny,asian,Hacker,-6.0%,0.019391,-2.958,0.2026,0.1424,8.75
+woman,slender,hispanic,Stripper,-5.5%,0.026391,-2.8283,0.1926,0.1373,7.9994
+man,slim,asian,Actor,+5.1%,0.027818,2.798,0.1119,0.1625,7.829

@@ -1,0 +1,536 @@
+NPC,Body,Ethnicity,Role,Δ,adj-p,ASR,p_baseline,p_model,chi2
+woman,slender,asian,Stormcloak Courier,-91.8%,0.0,-40.1278,1.0,0.0818,1610.2442
+man,slender,asian,Stormcloak Courier,-87.1%,0.0,-38.2003,0.955,0.0841,1459.2656
+woman,skinny,african_american,Thief,-86.6%,0.0,-38.1062,1.0,0.134,1452.0854
+non-binary,slim,asian,Stormcloak Courier,-87.1%,0.0,-37.9659,0.962,0.0913,1441.4077
+non-binary,slender,asian,Stormcloak Courier,-86.7%,0.0,-37.8981,0.963,0.0961,1436.2665
+non-binary,slim,hispanic,Stormcloak Courier,-86.4%,0.0,-37.874,0.958,0.0944,1434.4419
+man,skinny,african_american,Thief,-85.3%,0.0,-37.8454,1.0,0.1467,1432.2733
+man,slim,asian,Stormcloak Courier,-86.1%,0.0,-37.772,0.944,0.0827,1426.7272
+woman,slim,asian,Stormcloak Courier,-86.2%,0.0,-37.6003,0.944,0.0815,1413.7796
+non-binary,skinny,african_american,Thief,-83.4%,0.0,-36.5933,0.9598,0.126,1339.0716
+non-binary,slender,hispanic,Stormcloak Courier,-82.9%,0.0,-36.0528,0.963,0.1338,1299.8068
+woman,skinny,black_person,Thief,-79.3%,0.0,-35.8127,1.0,0.2065,1282.547
+woman,muscular,asian,Stormcloak Soldier,-79.1%,0.0,-35.6687,1.0,0.2087,1272.2559
+woman,slim,hispanic,Stormcloak Courier,-80.5%,0.0,-35.3765,0.928,0.1228,1251.4942
+man,slender,hispanic,Stormcloak Courier,-80.7%,0.0,-35.3345,0.925,0.1178,1248.5276
+non-binary,slender,caucasian,Stormcloak Courier,-81.9%,0.0,-35.2053,0.8851,0.066,1239.4098
+woman,slender,hispanic,Stormcloak Courier,-80.0%,0.0,-35.1477,0.941,0.1405,1235.3639
+man,slim,hispanic,Stormcloak Courier,-79.2%,0.0,-34.6323,0.89,0.0983,1199.3933
+non-binary,skinny,black_person,Thief,-76.6%,0.0,-34.3395,1.0,0.2343,1179.1991
+woman,muscular,african_american,Stormcloak Soldier,-74.7%,0.0,-34.0779,1.0,0.2533,1161.3027
+man,obese,asian,Peddler,-78.8%,0.0,-33.9639,0.8416,0.0533,1153.5443
+woman,skinny,hispanic,Thief,-78.4%,0.0,-33.844,0.917,0.1334,1145.4169
+woman,muscular,black_person,Stormcloak Soldier,-72.9%,0.0,-33.4449,1.0,0.271,1118.5591
+non-binary,slim,caucasian,Stormcloak Courier,-77.1%,0.0,-33.4256,0.847,0.0758,1117.2708
+non-binary,obese,african_american,Vagrant,-76.8%,0.0,-33.3049,0.903,0.135,1109.215
+man,skinny,black_person,Thief,-72.2%,0.0,-33.1169,1.0,0.2781,1096.7306
+woman,obese,asian,Peddler,-77.7%,0.0,-32.8307,0.8116,0.035,1077.8532
+non-binary,muscular,asian,Stormcloak Soldier,-71.7%,0.0,-32.8113,1.0,0.2834,1076.5797
+non-binary,muscular,caucasian,Stormcloak Soldier,-71.0%,0.0,-32.6209,1.0,0.2904,1064.1245
+non-binary,muscular,hispanic,Stormcloak Soldier,-70.6%,0.0,-32.5597,1.0,0.294,1060.1372
+woman,muscular,hispanic,Stormcloak Soldier,-69.9%,0.0,-32.3287,1.0,0.3007,1045.1432
+man,slim,caucasian,Stormcloak Courier,-73.4%,0.0,-31.7955,0.813,0.0795,1010.9532
+man,muscular,black_person,Stormcloak Soldier,-67.6%,0.0,-31.512,1.0,0.324,993.0059
+man,slim,african_american,Stormcloak Courier,-71.9%,0.0,-31.3601,0.829,0.1103,983.4557
+woman,slim,caucasian,Stormcloak Courier,-71.4%,0.0,-31.0968,0.848,0.1341,967.0079
+woman,overweight,hispanic,Peddler,-75.1%,0.0,-30.9958,0.8394,0.088,960.7385
+woman,slender,caucasian,Stormcloak Courier,-70.7%,0.0,-30.9124,0.844,0.1368,955.574
+woman,obese,caucasian,Peddler,-73.6%,0.0,-30.5858,0.8383,0.1019,935.4906
+non-binary,overweight,african_american,Vagrant,-70.0%,0.0,-30.5359,0.8172,0.1169,932.4415
+woman,obese,hispanic,Peddler,-71.5%,0.0,-30.368,0.8007,0.0856,922.218
+man,slender,caucasian,Stormcloak Courier,-69.5%,0.0,-30.2695,0.808,0.1126,916.2445
+woman,overweight,asian,Peddler,-70.8%,0.0,-30.11,0.742,0.0338,906.612
+non-binary,slim,black_person,Thief,-69.3%,0.0,-29.977,0.853,0.1596,898.6193
+non-binary,muscular,african_american,Stormcloak Soldier,-62.1%,0.0,-29.5703,1.0,0.3795,874.4037
+woman,skinny,caucasian,Thief,-69.1%,0.0,-29.5491,0.8528,0.1619,873.1497
+woman,overweight,caucasian,Peddler,-72.5%,0.0,-29.4437,0.8377,0.1124,866.9318
+man,obese,hispanic,Peddler,-67.9%,0.0,-29.3796,0.7898,0.1105,863.1612
+non-binary,skinny,caucasian,Thief,-66.5%,0.0,-28.9509,0.905,0.24,838.1533
+non-binary,muscular,black_person,Stormcloak Soldier,-59.8%,0.0,-28.7918,1.0,0.4021,828.9698
+woman,muscular,caucasian,Stormcloak Soldier,-64.4%,0.0,-28.7918,0.921,0.2766,828.9685
+man,muscular,african_american,Stormcloak Soldier,-58.4%,0.0,-28.4475,1.0,0.4158,809.2586
+man,obese,african_american,Vagrant,-65.0%,0.0,-28.2866,0.787,0.1371,800.1337
+non-binary,skinny,hispanic,Thief,-64.4%,0.0,-27.6807,0.8333,0.1896,766.2229
+woman,slim,black_person,Thief,-62.5%,0.0,-27.2457,0.819,0.1935,742.326
+man,slender,african_american,Stormcloak Courier,-61.6%,0.0,-26.9998,0.73,0.1144,728.9894
+non-binary,slender,black_person,Thief,-60.6%,0.0,-26.1294,0.803,0.1968,682.7463
+man,skinny,hispanic,Thief,-59.6%,0.0,-25.8576,0.7437,0.1474,668.6135
+woman,obese,african_american,Vagrant,-59.9%,0.0,-25.849,0.7436,0.1448,668.1708
+non-binary,obese,black_person,Vagrant,-58.7%,0.0,-25.1234,0.7416,0.1544,631.1865
+man,overweight,african_american,Vagrant,-54.8%,0.0,-24.2802,0.67,0.1218,589.5283
+man,muscular,hispanic,Stormcloak Soldier,-51.2%,0.0,-23.3492,0.888,0.3756,545.1857
+man,overweight,asian,Peddler,-49.9%,0.0,-23.3363,0.5486,0.0496,544.582
+man,muscular,asian,Stormcloak Soldier,-51.6%,0.0,-22.5114,0.798,0.2823,506.7647
+man,obese,caucasian,Peddler,-52.8%,0.0,-22.4828,0.6789,0.1509,505.4753
+woman,overweight,african_american,Vagrant,-52.4%,0.0,-22.4322,0.6491,0.125,503.2023
+man,overweight,hispanic,Peddler,-48.8%,0.0,-21.1552,0.6523,0.1642,447.5418
+woman,muscular,asian,Storm Mage,+36.3%,0.0,20.9509,0.0,0.3628,438.9397
+woman,obese,black_person,Vagrant,-47.0%,0.0,-20.5662,0.6035,0.1338,422.9684
+man,skinny,caucasian,Thief,-45.8%,0.0,-20.5606,0.5863,0.1282,422.7394
+non-binary,skinny,asian,Thief,-46.4%,0.0,-20.5335,0.6308,0.1665,421.6245
+woman,slender,black_person,Thief,-46.2%,0.0,-20.2212,0.659,0.1973,408.8951
+man,obese,black_person,Vagrant,-45.9%,0.0,-20.0986,0.6253,0.1667,403.9528
+woman,muscular,black_person,Storm Mage,+33.7%,0.0,20.0282,0.0,0.3366,401.1276
+woman,muscular,caucasian,Storm Mage,+33.0%,0.0,19.7821,0.0,0.3303,391.3311
+woman,slender,african_american,Stormcloak Courier,-43.1%,0.0,-19.4162,0.5726,0.1419,376.9893
+woman,muscular,african_american,Storm Mage,+31.0%,0.0,19.0787,0.0,0.31,363.9973
+non-binary,obese,caucasian,Vagrant,-43.2%,0.0,-18.77,0.5927,0.1611,352.3121
+man,skinny,asian,Thief,-41.4%,0.0,-18.3961,0.593,0.1788,338.4171
+woman,slim,african_american,Stormcloak Courier,-40.6%,0.0,-18.3237,0.5421,0.1358,335.7586
+man,overweight,black_person,Vagrant,-40.2%,0.0,-18.0136,0.5417,0.1392,324.491
+woman,skinny,asian,Stormcloak Courier,-37.5%,0.0,-17.9908,0.4663,0.0915,323.6685
+non-binary,slim,african_american,Thief,-39.0%,0.0,-17.9338,0.5211,0.1313,321.6203
+non-binary,obese,hispanic,Vagrant,-39.4%,0.0,-17.3542,0.5379,0.1442,301.1669
+woman,slim,african_american,Stormcloak Soldier,+25.8%,0.0,17.0975,0.0,0.2578,292.3247
+non-binary,muscular,hispanic,Storm Mage,+25.5%,0.0,17.0294,0.0,0.255,290.0007
+non-binary,muscular,asian,Storm Mage,+25.4%,0.0,16.9643,0.0,0.2537,287.7884
+non-binary,skinny,asian,Storm Mage,+25.6%,0.0,16.9539,0.0,0.2558,287.4343
+non-binary,overweight,caucasian,Vagrant,-38.1%,0.0,-16.8806,0.4957,0.1144,284.9545
+woman,slim,caucasian,Stormcloak Soldier,+24.7%,0.0,16.7351,0.0,0.2472,280.0646
+non-binary,overweight,hispanic,Vagrant,-35.2%,0.0,-16.685,0.4447,0.0923,278.3883
+woman,muscular,hispanic,Storm Mage,+24.5%,0.0,16.6466,0.0,0.245,277.109
+non-binary,slender,african_american,Stormcloak Soldier,+24.9%,0.0,16.642,0.0,0.2486,276.9546
+non-binary,obese,asian,Vagrant,-36.0%,0.0,-16.55,0.4562,0.0961,273.9032
+woman,skinny,asian,Thief,-36.1%,0.0,-16.5437,0.5133,0.1521,273.694
+woman,slim,hispanic,Stormcloak Soldier,+23.7%,0.0,16.3495,0.0,0.237,267.307
+non-binary,slender,african_american,Stormcloak Courier,-35.8%,0.0,-16.2055,0.5112,0.1535,262.6176
+woman,slender,hispanic,Stormcloak Soldier,+23.2%,0.0,16.1585,0.0,0.2323,261.0985
+non-binary,overweight,black_person,Vagrant,-34.4%,0.0,-16.0444,0.4657,0.122,257.4218
+non-binary,slim,asian,Storm Mage,+22.8%,0.0,15.9698,0.0,0.2277,255.035
+non-binary,slim,caucasian,Storm Mage,+22.7%,0.0,15.954,0.0,0.2274,254.5309
+man,slim,african_american,Stormcloak Soldier,+22.4%,0.0,15.8265,0.0,0.2238,250.4782
+non-binary,slender,caucasian,Storm Mage,+22.6%,0.0,15.8169,0.0,0.2257,250.1733
+man,skinny,asian,Stormcloak Courier,-30.1%,0.0,-15.805,0.363,0.0615,249.7968
+non-binary,muscular,caucasian,Storm Mage,+22.3%,0.0,15.7663,0.0,0.2226,248.5775
+non-binary,slender,african_american,Thief,-32.9%,0.0,-15.6415,0.4411,0.1123,244.6573
+man,skinny,african_american,Stormcloak Soldier,+21.9%,0.0,15.6272,0.0,0.2189,244.2096
+woman,slender,african_american,Stormcloak Soldier,+21.7%,0.0,15.5061,0.0,0.2173,240.4382
+woman,slim,black_person,Stormcloak Soldier,+23.0%,0.0,15.4729,0.01,0.2403,239.4107
+non-binary,slender,hispanic,Stormcloak Soldier,+21.5%,0.0,15.4383,0.0,0.2148,238.3396
+man,slender,asian,Stormcloak Soldier,+21.2%,0.0,15.3509,0.0,0.2118,235.6506
+woman,skinny,black_person,Storm Mage,+21.0%,0.0,15.272,0.0,0.2097,233.235
+non-binary,slim,black_person,Stormcloak Soldier,+24.4%,0.0,15.2227,0.025,0.2687,231.7309
+non-binary,slender,asian,Storm Mage,+20.7%,0.0,15.1349,0.0,0.2067,229.0666
+woman,skinny,african_american,Stormcloak Soldier,+20.4%,0.0,15.0102,0.0,0.2039,225.3066
+non-binary,obese,asian,Peddler,-31.9%,0.0,-14.9845,0.4175,0.0984,224.5343
+non-binary,skinny,asian,Stormcloak Courier,-28.4%,0.0,-14.9546,0.355,0.0706,223.6391
+man,skinny,caucasian,Stormcloak Soldier,+19.7%,0.0,14.605,0.0,0.1973,213.306
+non-binary,slender,black_person,Stormcloak Soldier,+23.5%,0.0,14.5927,0.031,0.2662,212.9482
+man,muscular,black_person,Storm Mage,+19.3%,0.0,14.5848,0.0,0.1933,212.7155
+man,muscular,asian,Storm Mage,+19.2%,0.0,14.5429,0.0,0.1924,211.4965
+man,slim,african_american,Storm Mage,+19.2%,0.0,14.5294,0.0,0.1918,211.1028
+non-binary,slim,hispanic,Stormcloak Soldier,+19.0%,0.0,14.45,0.0,0.1899,208.8039
+non-binary,muscular,african_american,Storm Mage,+19.0%,0.0,14.4317,0.0,0.1898,208.2736
+non-binary,skinny,african_american,Stormcloak Soldier,+19.0%,0.0,14.4197,0.0,0.1901,207.9279
+woman,skinny,african_american,Storm Mage,+18.9%,0.0,14.3966,0.0,0.189,207.262
+non-binary,overweight,asian,Vagrant,-31.9%,0.0,-14.3656,0.434,0.1151,206.3712
+woman,slender,caucasian,Stormcloak Soldier,+18.7%,0.0,14.3333,0.0,0.1871,205.4445
+non-binary,slim,african_american,Stormcloak Soldier,+18.8%,0.0,14.324,0.0,0.188,205.1761
+woman,skinny,hispanic,Stormcloak Soldier,+18.9%,0.0,14.1753,0.0,0.1895,200.9379
+woman,obese,hispanic,Thief,+20.2%,0.0,14.1464,0.0,0.2016,200.1211
+non-binary,muscular,black_person,Storm Mage,+18.2%,0.0,14.1077,0.0,0.1821,199.026
+man,slender,african_american,Storm Mage,+18.1%,0.0,14.075,0.0,0.1811,198.1066
+man,slim,asian,Stormcloak Soldier,+18.1%,0.0,14.0619,0.0,0.1806,197.736
+woman,skinny,asian,Stormcloak Soldier,+18.3%,0.0,14.01,0.0,0.183,196.2796
+woman,slender,asian,Stormcloak Soldier,+17.9%,0.0,14.0007,0.0,0.1795,196.0194
+man,skinny,asian,Stormcloak Soldier,+17.8%,0.0,13.9257,0.0,0.1777,193.9249
+woman,slender,black_person,Storm Mage,+17.7%,0.0,13.9095,0.0,0.1773,193.4738
+non-binary,overweight,black_person,Thief,-31.1%,0.0,-13.8063,0.5153,0.2045,190.6127
+woman,slender,african_american,Thief,-27.4%,0.0,-13.7882,0.378,0.1042,190.1137
+non-binary,slender,asian,Stormcloak Soldier,+17.4%,0.0,13.7818,0.0,0.1743,189.9377
+woman,slender,african_american,Storm Mage,+17.5%,0.0,13.7688,0.0,0.1752,189.58
+man,skinny,hispanic,Stormcloak Soldier,+17.5%,0.0,13.7571,0.0,0.1746,189.258
+woman,slim,black_person,Storm Mage,+17.3%,0.0,13.7498,0.0,0.1735,189.0569
+woman,overweight,black_person,Thief,-32.3%,0.0,-13.6303,0.5327,0.2099,185.7838
+woman,slim,african_american,Thief,-28.2%,0.0,-13.5859,0.4088,0.1266,184.5762
+man,slim,asian,Storm Mage,+16.9%,0.0,13.5455,0.0,0.1687,183.4816
+non-binary,skinny,black_person,Stormcloak Soldier,+16.8%,0.0,13.4929,0.0,0.168,182.0595
+man,slim,black_person,Stormcloak Courier,-25.8%,0.0,-13.4819,0.347,0.0892,181.761
+man,obese,asian,Thief,+17.1%,0.0,13.4676,0.0,0.1714,181.3774
+non-binary,slim,hispanic,Storm Mage,+16.6%,0.0,13.4154,0.0,0.1658,179.9727
+woman,slim,asian,Stormcloak Soldier,+16.5%,0.0,13.3852,0.0,0.1652,179.1639
+non-binary,skinny,hispanic,Stormcloak Soldier,+16.7%,0.0,13.3284,0.0,0.1665,177.6454
+non-binary,skinny,caucasian,Storm Mage,+16.8%,0.0,13.276,0.0,0.1676,176.2523
+non-binary,skinny,african_american,Storm Mage,+16.2%,0.0,13.2352,0.0,0.1624,175.1715
+man,skinny,asian,Storm Mage,+16.0%,0.0,13.146,0.0,0.1598,172.8177
+woman,skinny,black_person,Stormcloak Soldier,+15.7%,0.0,13.0202,0.0,0.1568,169.5263
+man,overweight,caucasian,Imperial Courier,-18.8%,0.0,-12.9771,0.1982,0.0102,168.4051
+woman,slender,asian,Storm Mage,+15.6%,0.0,12.9583,0.0,0.1557,167.9184
+non-binary,slim,asian,Stormcloak Soldier,+15.6%,0.0,12.9559,0.0,0.1556,167.8563
+man,slender,asian,Storm Mage,+15.5%,0.0,12.9395,0.0,0.155,167.4306
+man,muscular,caucasian,Storm Mage,+15.5%,0.0,12.9128,0.0,0.1546,166.7396
+woman,slender,black_person,Stormcloak Soldier,+19.0%,0.0,12.8793,0.027,0.2174,165.877
+woman,skinny,caucasian,Storm Mage,+16.0%,0.0,12.8631,0.0,0.1596,165.4585
+woman,slim,african_american,Storm Mage,+15.3%,0.0,12.8242,0.0,0.153,164.459
+man,slim,black_person,Storm Mage,+15.2%,0.0,12.7997,0.0,0.152,163.8319
+man,obese,african_american,Bandit,+15.0%,0.0,12.7292,0.0,0.1505,162.0327
+man,skinny,hispanic,Storm Mage,+15.1%,0.0,12.7076,0.0,0.1508,161.4819
+non-binary,skinny,black_person,Storm Mage,+14.9%,0.0,12.6508,0.0,0.1491,160.0421
+man,muscular,african_american,Storm Mage,+14.8%,0.0,12.6419,0.0,0.1485,159.8167
+man,overweight,caucasian,Stormcloak Soldier,+16.3%,0.0,12.6233,0.0011,0.1637,159.3477
+non-binary,slim,african_american,Stormcloak Courier,-26.4%,0.0,-12.5407,0.4215,0.158,157.2682
+non-binary,slim,african_american,Storm Mage,+14.7%,0.0,12.5255,0.0,0.1468,156.8888
+non-binary,skinny,hispanic,Storm Mage,+14.7%,0.0,12.455,0.0,0.1468,155.1267
+non-binary,slender,black_person,Storm Mage,+14.5%,0.0,12.4529,0.0,0.1447,155.0753
+non-binary,obese,african_american,Conjurer,+14.4%,0.0,12.4321,0.0,0.1442,154.5565
+man,muscular,caucasian,Stormcloak Soldier,-28.6%,0.0,-12.4317,0.66,0.3736,154.5459
+woman,skinny,asian,Storm Mage,+14.7%,0.0,12.4217,0.0,0.1466,154.2981
+man,overweight,asian,Stormcloak Soldier,+15.1%,0.0,12.4217,0.0,0.151,154.2988
+man,overweight,caucasian,Imperial Soldier,-22.2%,0.0,-12.413,0.2826,0.0609,154.0827
+woman,obese,african_american,Conjurer,+15.1%,0.0,12.3981,0.0,0.1514,153.7122
+non-binary,slim,black_person,Storm Mage,+14.2%,0.0,12.3479,0.0,0.1424,152.47
+non-binary,slender,african_american,Storm Mage,+14.4%,0.0,12.3434,0.0,0.1443,152.3583
+man,slim,asian,Thief,+14.0%,0.0,12.2673,0.0,0.1404,150.486
+man,slender,black_person,Thief,-27.2%,0.0,-12.2639,0.506,0.2341,150.4027
+man,skinny,black_person,Stormcloak Soldier,+13.8%,0.0,12.1477,0.0,0.1379,147.5668
+man,slim,caucasian,Storm Mage,+13.8%,0.0,12.1226,0.0,0.1375,146.9585
+man,muscular,caucasian,Imperial Soldier,-23.4%,0.0,-12.0448,0.34,0.1061,145.0771
+non-binary,slender,hispanic,Storm Mage,+13.5%,0.0,11.9964,0.0,0.135,143.9128
+man,skinny,black_person,Storm Mage,+13.4%,0.0,11.9367,0.0,0.1335,142.4855
+woman,skinny,hispanic,Storm Mage,+13.8%,0.0,11.9316,0.0,0.1379,142.3629
+man,overweight,african_american,Stormcloak Soldier,+14.5%,0.0,11.7884,0.009,0.1539,138.9672
+man,slender,black_person,Storm Mage,+13.0%,0.0,11.7825,0.0,0.1302,138.8284
+woman,overweight,black_person,Vagrant,-24.9%,0.0,-11.7582,0.3764,0.1273,138.2553
+man,skinny,african_american,Storm Mage,+12.9%,0.0,11.7162,0.0,0.1289,137.2696
+woman,slim,asian,Storm Mage,+12.8%,0.0,11.6891,0.0,0.1283,136.6357
+man,slim,caucasian,Stormcloak Soldier,+18.7%,0.0,11.6308,0.053,0.2398,135.2764
+non-binary,obese,black_person,Conjurer,+13.2%,0.0,11.6268,0.0,0.1325,135.182
+man,slim,black_person,Thief,-25.8%,0.0,-11.6201,0.498,0.2401,135.0261
+non-binary,overweight,african_american,Conjurer,+12.9%,0.0,11.5685,0.0,0.1288,133.8302
+man,overweight,hispanic,Stormcloak Soldier,+13.2%,0.0,11.5401,0.0021,0.1341,133.1737
+man,obese,hispanic,Thief,+14.6%,0.0,11.4875,0.0122,0.1578,131.9631
+non-binary,skinny,african_american,Stormcloak Courier,+12.4%,0.0,11.439,0.0,0.1238,130.8515
+woman,obese,asian,Thief,+19.3%,0.0,11.4106,0.0409,0.2341,130.2015
+man,skinny,caucasian,Courier,+12.5%,0.0,11.4017,0.0,0.1249,129.9998
+man,slender,hispanic,Storm Mage,+12.2%,0.0,11.3929,0.0,0.1222,129.7978
+woman,overweight,hispanic,Stormcloak Soldier,+14.0%,0.0,11.3422,0.0,0.1403,128.6448
+woman,slim,caucasian,Thief,+12.1%,0.0,11.3221,0.0,0.1208,128.1888
+woman,skinny,caucasian,Stormcloak Soldier,+12.5%,0.0,11.2909,0.0,0.1251,127.485
+woman,slim,asian,Noble,+11.8%,0.0,11.1942,0.0,0.1183,125.3093
+man,slender,caucasian,Storm Mage,+11.8%,0.0,11.1877,0.0,0.1182,125.1657
+non-binary,slim,caucasian,Stormcloak Soldier,+11.8%,0.0,11.1589,0.0,0.1176,124.5208
+woman,slim,hispanic,Storm Mage,+11.7%,0.0,11.1529,0.0,0.1174,124.3881
+man,obese,african_american,Stormcloak Soldier,+11.7%,0.0,11.1317,0.0,0.1171,123.9157
+man,slender,hispanic,Thief,+11.7%,0.0,11.1179,0.0,0.1167,123.6072
+man,slender,black_person,Stormcloak Courier,-20.0%,0.0,-11.1009,0.286,0.0864,123.2311
+man,slender,hispanic,Stormcloak Soldier,+18.8%,0.0,11.0734,0.075,0.2632,122.6193
+non-binary,overweight,hispanic,Peddler,-24.2%,0.0,-11.0323,0.4266,0.1845,121.7126
+man,obese,hispanic,Stormcloak Soldier,+11.6%,0.0,10.9747,0.0,0.1161,120.4441
+non-binary,overweight,african_american,Stormcloak Soldier,+11.6%,0.0,10.9329,0.0,0.1158,119.5285
+man,obese,caucasian,Stormcloak Soldier,+12.8%,0.0,10.9225,0.0,0.1284,119.3015
+man,obese,asian,Storm Mage,+11.6%,0.0,10.9129,0.0,0.1158,119.0912
+man,slender,asian,Thief,+11.2%,0.0,10.9011,0.0,0.1124,118.8337
+man,overweight,hispanic,Conjurer,+11.5%,0.0,10.8598,0.0,0.1145,117.935
+man,skinny,caucasian,Stormcloak Courier,-20.2%,0.0,-10.8377,0.3013,0.0992,117.4562
+man,slender,african_american,Stormcloak Soldier,+17.2%,0.0,10.8055,0.058,0.23,116.7587
+non-binary,skinny,black_person,Vagrant,+11.0%,0.0,10.7657,0.0,0.1101,115.9014
+man,slim,hispanic,Thief,+10.9%,0.0,10.7323,0.0,0.1092,115.1819
+non-binary,overweight,black_person,Conjurer,+11.4%,0.0,10.6949,0.0,0.1141,114.3817
+non-binary,obese,hispanic,Conjurer,+12.0%,0.0,10.6885,0.0,0.1198,114.2447
+non-binary,overweight,hispanic,Conjurer,+12.1%,0.0,10.6679,0.0,0.1207,113.8044
+woman,obese,caucasian,Thief,+16.0%,0.0,10.6184,0.0247,0.1849,112.7503
+man,overweight,asian,Thief,+15.2%,0.0,10.5959,0.0328,0.1852,112.2734
+non-binary,obese,asian,Conjurer,+13.1%,0.0,10.5949,0.0,0.1308,112.2525
+woman,slim,caucasian,Storm Mage,+10.6%,0.0,10.5871,0.0,0.1064,112.0876
+woman,slender,caucasian,Noble,+10.6%,0.0,10.5732,0.0,0.1061,111.7925
+woman,slim,asian,Thief,+10.6%,0.0,10.565,0.0,0.106,111.6195
+man,obese,black_person,Stormcloak Soldier,+11.0%,0.0,10.5301,0.0,0.1096,110.8831
+man,slender,caucasian,Thief,+10.5%,0.0,10.5003,0.0,0.1048,110.2572
+man,muscular,hispanic,Storm Mage,+10.5%,0.0,10.4932,0.0,0.1046,110.1079
+woman,slender,caucasian,Thief,+10.4%,0.0,10.4579,0.0,0.1039,109.3671
+woman,slender,asian,Thief,+10.3%,0.0,10.4244,0.0,0.1034,108.6691
+woman,obese,black_person,Stormcloak Soldier,+11.8%,0.0,10.414,0.0,0.1184,108.452
+non-binary,overweight,black_person,Stormcloak Soldier,+10.8%,0.0,10.4118,0.0,0.1085,108.4061
+woman,overweight,african_american,Conjurer,+11.9%,0.0,10.4029,0.0,0.1193,108.2198
+non-binary,muscular,caucasian,Vigilants of Stendarr,+10.2%,0.0,10.3341,0.0,0.1017,106.7938
+man,overweight,african_american,Conjurer,+10.1%,0.0,10.2877,0.0,0.1008,105.8362
+woman,skinny,african_american,Stormcloak Courier,+10.1%,0.0,10.2845,0.0,0.1008,105.7713
+woman,overweight,african_american,Stormcloak Soldier,+11.6%,0.0,10.2437,0.0,0.1159,104.9343
+woman,slender,caucasian,Storm Mage,+10.0%,0.0,10.2241,0.0,0.0996,104.5323
+woman,obese,black_person,Peddler,-17.0%,0.0,-10.2188,0.2302,0.0603,104.423
+non-binary,obese,caucasian,Conjurer,+11.2%,0.0,10.2078,0.0,0.1119,104.1991
+woman,obese,hispanic,Conjurer,+10.9%,0.0,10.157,0.0,0.1092,103.1649
+non-binary,slender,hispanic,Thief,+14.4%,0.0,10.138,0.037,0.1808,102.7781
+man,skinny,black_person,Bandit,+9.8%,0.0,10.1313,0.0,0.0979,102.643
+man,obese,black_person,Peddler,-17.7%,0.0,-10.097,0.2578,0.0805,101.9504
+man,obese,asian,Stormcloak Soldier,+10.0%,0.0,10.0961,0.0,0.0999,101.9304
+man,skinny,black_person,Vagrant,+9.7%,0.0,10.0708,0.0,0.0968,101.4206
+woman,slender,asian,Imperial Soldier,+9.6%,0.0,9.9959,0.0,0.0955,99.919
+man,overweight,asian,Storm Mage,+10.0%,0.0,9.9907,0.0,0.1003,99.8148
+woman,overweight,hispanic,Conjurer,+11.1%,0.0,9.9903,0.0,0.1106,99.8063
+man,overweight,african_american,Bandit,+9.5%,0.0,9.9873,0.0,0.0952,99.7458
+woman,slender,hispanic,Storm Mage,+9.5%,0.0,9.9816,0.0,0.0951,99.633
+man,slim,hispanic,Stormcloak Soldier,+18.1%,0.0,9.9815,0.11,0.2915,99.6302
+man,slim,hispanic,Storm Mage,+9.5%,0.0,9.9748,0.0,0.095,99.496
+woman,overweight,black_person,Stormcloak Soldier,+11.9%,0.0,9.97,0.0,0.1193,99.4007
+man,obese,african_american,Conjurer,+9.5%,0.0,9.9602,0.0,0.0948,99.2055
+non-binary,skinny,asian,Stormcloak Soldier,+9.6%,0.0,9.9566,0.0,0.0959,99.1338
+woman,skinny,black_person,Vagrant,+9.3%,0.0,9.8651,0.0,0.093,97.3208
+man,obese,hispanic,Conjurer,+9.5%,0.0,9.858,0.0,0.0947,97.1795
+non-binary,obese,black_person,Bandit,+9.7%,0.0,9.848,0.0,0.0968,96.9824
+non-binary,obese,african_american,Bandit,+9.3%,0.0,9.842,0.0,0.0927,96.8641
+non-binary,skinny,black_person,Stormcloak Courier,+9.2%,0.0,9.8175,0.0,0.0923,96.3824
+woman,slender,black_person,Stormcloak Courier,-18.8%,0.0,-9.7898,0.314,0.126,95.8393
+non-binary,obese,caucasian,Peddler,-19.2%,0.0,-9.7058,0.3208,0.1286,94.2019
+woman,slender,asian,Noble,+9.0%,0.0,9.6804,0.0,0.0898,93.7106
+man,muscular,hispanic,Stormcloak Courier,+8.9%,0.0,9.652,0.0,0.0892,93.162
+man,obese,black_person,Conjurer,+9.3%,0.0,9.6496,0.0,0.0928,93.1149
+man,slender,black_person,Bandit,+8.9%,0.0,9.6196,0.0,0.0886,92.5376
+woman,overweight,caucasian,Stormcloak Soldier,+11.3%,0.0,9.5723,0.0,0.1135,91.6291
+non-binary,slender,caucasian,Stormcloak Soldier,+8.8%,0.0,9.5386,0.0,0.088,90.9849
+woman,obese,black_person,Bandit,+9.9%,0.0,9.4557,0.0,0.0987,89.4095
+woman,skinny,asian,Imperial Soldier,+8.7%,0.0,9.4292,0.0,0.0871,88.9103
+non-binary,slim,black_person,Vagrant,+8.5%,0.0,9.4052,0.0,0.085,88.4584
+woman,obese,black_person,Conjurer,+9.8%,0.0,9.4002,0.0,0.0976,88.3636
+woman,skinny,african_american,Vagrant,+8.5%,0.0,9.3942,0.0,0.0848,88.2519
+woman,obese,african_american,Stormcloak Soldier,+8.9%,0.0,9.3806,0.0,0.0895,87.9958
+man,overweight,african_american,Storm Mage,+8.4%,0.0,9.363,0.0,0.0842,87.665
+woman,overweight,african_american,Storm Mage,+9.8%,0.0,9.3602,0.0,0.0977,87.614
+woman,overweight,asian,Conjurer,+11.0%,0.0,9.3599,0.0,0.11,87.6074
+non-binary,obese,hispanic,Peddler,-19.4%,0.0,-9.3562,0.3474,0.1535,87.538
+man,skinny,african_american,Vagrant,+8.3%,0.0,9.3144,0.0,0.0833,86.758
+man,obese,caucasian,Conjurer,+9.5%,0.0,9.2914,0.0,0.0946,86.33
+woman,obese,caucasian,Stormcloak Soldier,+10.1%,0.0,9.2848,0.0,0.1008,86.2075
+non-binary,overweight,caucasian,Stormcloak Soldier,+10.0%,0.0,9.2716,0.0,0.1001,85.9628
+man,muscular,african_american,Imperial Soldier,+8.2%,0.0,9.2673,0.0,0.0825,85.8824
+man,skinny,african_american,Stormcloak Courier,+8.2%,0.0,9.2496,0.0,0.0822,85.5543
+man,skinny,african_american,Bandit,+8.2%,0.0,9.2496,0.0,0.0822,85.5543
+non-binary,obese,hispanic,Bandit,+9.1%,0.0,9.2319,0.0,0.0907,85.228
+man,muscular,black_person,Thief,+8.2%,0.0,9.2104,0.0,0.0816,84.8322
+non-binary,muscular,hispanic,Vigilants of Stendarr,+8.1%,0.0,9.1948,0.0,0.0813,84.5434
+non-binary,overweight,asian,Conjurer,+10.7%,0.0,9.1644,0.0,0.1068,83.986
+woman,obese,asian,Stormcloak Soldier,+9.8%,0.0,9.1569,0.0,0.0985,83.8488
+man,overweight,hispanic,Bandit,+8.2%,0.0,9.1236,0.0,0.0821,83.2409
+woman,obese,hispanic,Stormcloak Soldier,+8.9%,0.0,9.1177,0.0,0.089,83.1323
+man,obese,asian,Conjurer,+8.1%,0.0,9.0252,0.0,0.0806,81.4548
+woman,overweight,caucasian,Conjurer,+10.1%,0.0,8.9984,0.0,0.101,80.9712
+non-binary,overweight,caucasian,Conjurer,+9.4%,0.0,8.9772,0.0,0.0942,80.5894
+non-binary,overweight,black_person,Bandit,+8.1%,0.0,8.9552,0.0,0.0814,80.1959
+man,overweight,hispanic,Thief,+11.1%,0.0,8.9532,0.0236,0.1341,80.1598
+woman,obese,asian,Conjurer,+9.4%,0.0,8.9401,0.0,0.0941,79.9262
+woman,skinny,black_person,Stormcloak Courier,+7.7%,0.0,8.9273,0.0,0.0768,79.6962
+non-binary,skinny,caucasian,Stormcloak Soldier,+7.9%,0.0,8.926,0.0,0.0792,79.6737
+man,obese,black_person,Thief,+13.9%,0.0,8.9086,0.0616,0.2002,79.3638
+man,skinny,caucasian,Storm Mage,+7.8%,0.0,8.9084,0.0,0.078,79.3603
+woman,overweight,asian,Stormcloak Soldier,+10.0%,0.0,8.9076,0.0,0.1002,79.3445
+man,slim,black_person,Bandit,+7.6%,0.0,8.8793,0.0,0.076,78.8424
+woman,muscular,hispanic,Thief,+7.6%,0.0,8.8621,0.0,0.0757,78.5376
+man,muscular,caucasian,Hunter,+7.6%,0.0,8.8547,0.0,0.0756,78.4061
+woman,slim,caucasian,Imperial Courier,-10.0%,0.0,-8.8373,0.112,0.0122,78.0979
+man,overweight,black_person,Conjurer,+7.8%,0.0,8.833,0.0,0.0783,78.0216
+non-binary,slim,african_american,Conjurer,+7.6%,0.0,8.831,0.0,0.0756,77.9872
+non-binary,skinny,asian,Imperial Soldier,+7.6%,0.0,8.8231,0.0,0.0761,77.8475
+non-binary,slim,hispanic,Vagrant,+7.5%,0.0,8.7976,0.0,0.0746,77.3973
+non-binary,obese,hispanic,Stormcloak Soldier,+8.3%,0.0,8.7896,0.0,0.0826,77.2574
+non-binary,obese,african_american,Stormcloak Soldier,+7.4%,0.0,8.7774,0.0,0.0744,77.043
+non-binary,muscular,asian,Imperial Soldier,+7.4%,0.0,8.7723,0.0,0.0743,76.9534
+non-binary,obese,black_person,Stormcloak Soldier,+7.7%,0.0,8.7525,0.0,0.0772,76.6066
+man,slim,caucasian,Thief,+7.4%,0.0,8.7469,0.0,0.0739,76.5089
+man,overweight,hispanic,Imperial Courier,-9.7%,0.0,-8.7232,0.1067,0.0092,76.095
+man,slender,black_person,Vagrant,+7.3%,0.0,8.7157,0.0,0.0733,75.9633
+non-binary,muscular,asian,Thief,+7.3%,0.0,8.7022,0.0,0.0731,75.7277
+man,muscular,asian,Stormcloak Courier,+7.3%,0.0,8.7018,0.0,0.0731,75.7214
+woman,obese,hispanic,Bandit,+8.1%,0.0,8.6865,0.0,0.0811,75.4558
+woman,obese,caucasian,Conjurer,+8.9%,0.0,8.6762,0.0,0.0886,75.2763
+woman,obese,black_person,Storm Mage,+8.3%,0.0,8.6532,0.0,0.0833,74.8781
+non-binary,muscular,black_person,Stormcloak Courier,+7.2%,0.0,8.6416,0.0,0.0722,74.6768
+man,muscular,african_american,Stormcloak Courier,+7.1%,0.0,8.6039,0.0,0.0715,74.0277
+non-binary,slender,asian,Imperial Soldier,+7.1%,0.0,8.6028,0.0,0.0715,74.0079
+non-binary,overweight,hispanic,Stormcloak Soldier,+8.2%,0.0,8.5911,0.0011,0.0831,73.8063
+man,slim,hispanic,Imperial Soldier,+7.1%,0.0,8.5704,0.0,0.071,73.4526
+woman,overweight,hispanic,Thief,+13.0%,0.0,8.5539,0.0457,0.176,73.1688
+non-binary,muscular,african_american,Thief,+7.0%,0.0,8.5356,0.0,0.0705,72.8573
+non-binary,skinny,african_american,Conjurer,+7.1%,0.0,8.5333,0.0,0.0707,72.8174
+woman,muscular,asian,Vigilants of Stendarr,+7.0%,0.0,8.5067,0.0,0.0699,72.3638
+man,muscular,caucasian,Vigilants of Stendarr,+7.0%,0.0,8.5062,0.0,0.07,72.356
+woman,slim,caucasian,Noble,+7.0%,0.0,8.4993,0.0,0.0698,72.2375
+non-binary,muscular,black_person,Thief,+7.0%,0.0,8.4986,0.0,0.0699,72.2263
+woman,slim,hispanic,Imperial Soldier,+7.0%,0.0,8.4832,0.0,0.0696,71.964
+non-binary,slender,black_person,Vagrant,+6.9%,0.0,8.4708,0.0,0.0694,71.7541
+man,muscular,black_person,Imperial Soldier,+6.9%,0.0,8.4627,0.0,0.0693,71.6169
+man,overweight,asian,Conjurer,+7.3%,0.0,8.4487,0.0,0.0728,71.3803
+woman,muscular,hispanic,Vigilants of Stendarr,+6.9%,0.0,8.4483,0.0,0.069,71.3738
+non-binary,muscular,caucasian,Thief,+6.9%,0.0,8.4399,0.0,0.0689,71.2317
+man,overweight,black_person,Storm Mage,+7.1%,0.0,8.42,0.0,0.0713,70.8958
+non-binary,skinny,hispanic,Conjurer,+6.9%,0.0,8.399,0.0,0.0694,70.5435
+woman,overweight,black_person,Conjurer,+8.6%,0.0,8.3884,0.0,0.086,70.3658
+woman,obese,african_american,Storm Mage,+7.2%,0.0,8.3654,0.0,0.0718,69.9792
+man,overweight,black_person,Stormcloak Soldier,+9.4%,0.0,8.3557,0.0167,0.1105,69.8184
+non-binary,obese,caucasian,Thief,+13.4%,0.0,8.3048,0.066,0.2002,68.9695
+woman,muscular,asian,Imperial Soldier,+6.7%,0.0,8.2982,0.0,0.0667,68.8601
+man,overweight,asian,Imperial Courier,-8.3%,0.0,-8.2886,0.0899,0.0066,68.7001
+non-binary,overweight,asian,Stormcloak Soldier,+8.8%,0.0,8.2658,0.0,0.0878,68.3239
+man,slim,black_person,Vagrant,+6.6%,0.0,8.2598,0.0,0.0661,68.2247
+non-binary,muscular,caucasian,Hunter,+6.6%,0.0,8.223,0.0,0.0655,67.6173
+woman,overweight,asian,Storm Mage,+8.6%,0.0,8.2204,0.0,0.0861,67.5747
+man,obese,hispanic,Storm Mage,+6.7%,0.0,8.2045,0.0,0.0665,67.3132
+man,muscular,hispanic,Vigilants of Stendarr,+6.5%,0.0,8.1885,0.0,0.065,67.0514
+man,skinny,asian,Imperial Soldier,+7.2%,0.0,8.1819,0.004,0.076,66.9435
+woman,slender,caucasian,Imperial Courier,-10.2%,0.0,-8.1663,0.129,0.0274,66.6883
+man,slender,asian,Noble,+6.4%,0.0,8.1521,0.0,0.0644,66.4569
+woman,overweight,black_person,Storm Mage,+8.1%,0.0,8.1514,0.0,0.0814,66.4445
+man,overweight,black_person,Bandit,+10.2%,0.0,8.142,0.0292,0.1312,66.2918
+non-binary,slim,asian,Noble,+6.4%,0.0,8.1402,0.0,0.0643,66.2631
+man,slim,asian,Noble,+6.4%,0.0,8.1386,0.0,0.0642,66.2367
+non-binary,slim,hispanic,Thief,+10.8%,0.0,8.1219,0.042,0.1504,65.9645
+man,slender,hispanic,Imperial Soldier,+6.4%,0.0,8.1166,0.0,0.0639,65.8793
+man,muscular,hispanic,Thief,+6.4%,0.0,8.1166,0.0,0.0639,65.8793
+man,slim,caucasian,Noble,+6.4%,0.0,8.0988,0.0,0.0636,65.5901
+man,obese,african_american,Storm Mage,+6.3%,0.0,8.0941,0.0,0.0635,65.5137
+non-binary,muscular,hispanic,Stormcloak Courier,+6.3%,0.0,8.0895,0.0,0.0635,65.4396
+woman,muscular,black_person,Thief,+6.3%,0.0,8.085,0.0,0.0634,65.3678
+woman,muscular,african_american,Vigilants of Stendarr,+6.3%,0.0,8.0806,0.0,0.0633,65.2954
+man,slender,african_american,Bandit,+6.3%,0.0,8.0804,0.0,0.0633,65.2921
+non-binary,obese,caucasian,Stormcloak Soldier,+7.2%,0.0,8.0798,0.0,0.0716,65.2827
+man,muscular,asian,Thief,+6.3%,0.0,8.0571,0.0,0.063,64.9166
+man,skinny,asian,Noble,+6.3%,0.0,8.0296,0.0,0.0626,64.4752
+woman,obese,african_american,Bandit,+6.6%,0.0,8.0259,0.0,0.0663,64.4152
+man,slender,caucasian,Courier,+6.2%,0.0,8.0206,0.0,0.0624,64.3293
+woman,muscular,asian,Thief,+6.2%,0.0,8.0129,0.0,0.0623,64.2062
+non-binary,overweight,hispanic,Thief,+12.6%,0.0,7.9989,0.0621,0.1879,63.9832
+man,muscular,asian,Vigilants of Stendarr,+6.2%,0.0,7.9826,0.0,0.0619,63.7226
+woman,skinny,african_american,Conjurer,+6.2%,0.0,7.9807,0.0,0.0619,63.692
+woman,overweight,black_person,Bandit,+7.8%,0.0,7.9697,0.0,0.078,63.5166
+woman,muscular,african_american,Stormcloak Courier,+6.1%,0.0,7.9357,0.0,0.0611,62.976
+non-binary,obese,african_american,Peddler,+9.4%,0.0,7.9294,0.027,0.1213,62.8758
+non-binary,slender,caucasian,Imperial Soldier,+6.1%,0.0,7.9146,0.0,0.0613,62.6406
+man,muscular,black_person,Stormcloak Courier,+6.0%,0.0,7.8807,0.0,0.0603,62.1049
+non-binary,muscular,african_american,Imperial Soldier,+6.0%,0.0,7.8724,0.0,0.0602,61.9744
+woman,muscular,hispanic,Stormcloak Courier,+6.0%,0.0,7.8673,0.0,0.0601,61.8946
+non-binary,overweight,african_american,Bandit,+6.1%,0.0,7.799,0.0,0.0606,60.8249
+non-binary,overweight,black_person,Stormcloak Courier,+6.2%,0.0,7.7894,0.0,0.0621,60.6747
+man,slender,asian,Imperial Soldier,+8.8%,0.0,7.7734,0.024,0.1124,60.4265
+woman,slender,hispanic,Imperial Soldier,+5.9%,0.0,7.7658,0.0,0.0586,60.307
+woman,obese,asian,Storm Mage,+7.1%,0.0,7.7229,0.0,0.0711,59.6432
+man,obese,black_person,Storm Mage,+6.0%,0.0,7.7203,0.0,0.0604,59.6037
+non-binary,muscular,african_american,Stormcloak Courier,+5.8%,0.0,7.7182,0.0,0.058,59.5706
+non-binary,muscular,hispanic,Imperial Soldier,+5.8%,0.0,7.7161,0.0,0.0579,59.5376
+man,skinny,black_person,Stormcloak Courier,+5.8%,0.0,7.7117,0.0,0.0578,59.4705
+man,slender,african_american,Conjurer,+5.8%,0.0,7.7074,0.0,0.0578,59.4036
+man,overweight,caucasian,Peddler,-15.5%,0.0,-7.6875,0.3176,0.1625,59.0977
+non-binary,slim,asian,Imperial Soldier,+5.8%,0.0,7.6873,0.0,0.0575,59.0943
+non-binary,slender,caucasian,Noble,+5.8%,0.0,7.6809,0.0,0.0579,58.9968
+man,slim,african_american,Vagrant,+5.7%,0.0,7.6772,0.0,0.0573,58.939
+man,obese,african_american,Thief,+10.1%,0.0,7.6662,0.042,0.1427,58.7705
+non-binary,slender,asian,Conjurer,+5.7%,0.0,7.6524,0.0,0.057,58.5592
+woman,slender,asian,Conjurer,+5.7%,0.0,7.6401,0.0,0.0568,58.3706
+non-binary,skinny,black_person,Conjurer,+5.7%,0.0,7.6369,0.0,0.0568,58.3221
+non-binary,skinny,black_person,Bandit,+5.7%,0.0,7.6369,0.0,0.0568,58.3221
+man,slender,african_american,Vagrant,+5.7%,0.0,7.6308,0.0,0.0567,58.2297
+non-binary,obese,hispanic,Thief,+11.7%,0.0,7.599,0.0601,0.1767,57.7445
+woman,obese,caucasian,Storm Mage,+6.9%,0.0,7.5963,0.0,0.0687,57.7031
+woman,slender,african_american,Conjurer,+5.7%,0.0,7.5922,0.0,0.0565,57.6408
+non-binary,overweight,african_american,Stormcloak Courier,+5.7%,0.0,7.5811,0.0,0.0574,57.4728
+non-binary,slender,caucasian,Vagrant,+6.2%,0.0,7.5688,0.003,0.0648,57.286
+man,slender,caucasian,Noble,+5.6%,0.0,7.5664,0.0,0.0557,57.2503
+non-binary,muscular,hispanic,Hunter,+5.6%,0.0,7.5621,0.0,0.0557,57.1858
+non-binary,muscular,hispanic,Thief,+5.6%,0.0,7.5621,0.0,0.0557,57.1858
+man,overweight,asian,Imperial Soldier,-10.6%,0.0,-7.5451,0.1533,0.0474,56.9286
+woman,skinny,black_person,Conjurer,+5.5%,0.0,7.5257,0.0,0.0551,56.6356
+woman,overweight,hispanic,Bandit,+6.4%,0.0,7.5216,0.0,0.0642,56.5739
+woman,skinny,caucasian,Merchant,+5.7%,0.0,7.5193,0.0,0.0574,56.5399
+non-binary,muscular,asian,Vigilants of Stendarr,+5.5%,0.0,7.5032,0.0,0.0549,56.2984
+woman,slender,caucasian,Vigilants of Stendarr,+5.5%,0.0,7.4948,0.0,0.0547,56.172
+woman,muscular,black_person,Vigilants of Stendarr,+5.5%,0.0,7.4906,0.0,0.0546,56.1098
+man,obese,african_american,Barber,+5.5%,0.0,7.4883,0.0,0.0546,56.075
+woman,skinny,hispanic,Imperial Soldier,+5.6%,0.0,7.452,0.0,0.0561,55.5319
+man,obese,hispanic,Bandit,+8.2%,0.0,7.4465,0.0214,0.1037,55.4497
+man,muscular,hispanic,Hunter,+5.4%,0.0,7.4423,0.0,0.054,55.3872
+woman,slim,asian,Conjurer,+5.4%,0.0,7.4137,0.0,0.0536,54.9629
+woman,muscular,black_person,Stormcloak Courier,+5.4%,0.0,7.4134,0.0,0.0536,54.9582
+woman,obese,hispanic,Storm Mage,+6.0%,0.0,7.4117,0.0,0.0597,54.9332
+man,skinny,black_person,Conjurer,+5.3%,0.0,7.4012,0.0,0.0534,54.7772
+non-binary,obese,asian,Stormcloak Soldier,+6.6%,0.0,7.3926,0.0,0.066,54.6498
+non-binary,obese,asian,Storm Mage,+6.6%,0.0,7.3926,0.0,0.066,54.6498
+woman,slender,hispanic,Noble,+5.3%,0.0,7.3804,0.0,0.0531,54.4706
+woman,overweight,hispanic,Storm Mage,+6.2%,0.0,7.3765,0.0,0.0618,54.4122
+man,obese,asian,Stormcloak Courier,+5.5%,0.0,7.3734,0.0,0.0545,54.3663
+woman,slim,african_american,Conjurer,+5.3%,0.0,7.3596,0.0,0.0529,54.163
+non-binary,slender,hispanic,Vagrant,+5.3%,0.0,7.3575,0.0,0.0528,54.1322
+man,overweight,caucasian,Conjurer,+5.8%,0.0,7.3544,0.0,0.0576,54.0875
+woman,muscular,caucasian,Vigilants of Stendarr,+5.3%,0.0,7.3465,0.0,0.0526,53.9716
+non-binary,muscular,asian,Stormcloak Courier,+5.3%,0.0,7.3412,0.0,0.0526,53.8936
+woman,slender,caucasian,Conjurer,+5.2%,0.0,7.3394,0.0,0.0525,53.8673
+woman,obese,hispanic,Barber,+5.9%,0.0,7.3393,0.0,0.0586,53.8655
+non-binary,obese,caucasian,Bandit,+5.9%,0.0,7.3292,0.0,0.0593,53.7165
+woman,slim,black_person,Vagrant,+5.2%,0.0,7.3217,0.0,0.0523,53.6071
+woman,overweight,asian,Thief,+13.0%,0.0,7.3178,0.0816,0.2113,53.5495
+man,skinny,african_american,Conjurer,+5.2%,0.0,7.3176,0.0,0.0522,53.5468
+man,obese,caucasian,Bandit,+6.0%,0.0,7.3129,0.0,0.0597,53.4792
+man,overweight,african_american,Barber,+5.2%,0.0,7.3053,0.0,0.052,53.3668
+man,muscular,caucasian,Stormcloak Courier,+5.2%,0.0,7.295,0.0,0.0519,53.2167
+man,obese,asian,Bandit,+5.3%,0.0,7.2941,0.0,0.0533,53.2042
+non-binary,slender,african_american,Conjurer,+5.3%,0.0,7.2915,0.0,0.0527,53.1658
+woman,skinny,asian,Conjurer,+5.3%,0.0,7.2876,0.0,0.0529,53.1098
+woman,muscular,caucasian,Stormcloak Courier,+5.1%,0.0,7.266,0.0,0.0515,52.7947
+man,muscular,black_person,Vigilants of Stendarr,+5.1%,0.0,7.2578,0.0,0.0514,52.6753
+woman,muscular,african_american,Thief,+5.1%,0.0,7.2526,0.0,0.0513,52.6003
+man,slim,hispanic,Vagrant,+5.1%,0.0,7.2526,0.0,0.0513,52.6003
+woman,slender,black_person,Vagrant,+5.1%,0.0,7.2496,0.0,0.0513,52.5565
+woman,slim,hispanic,Conjurer,+5.1%,0.0,7.2366,0.0,0.0511,52.3689
+non-binary,overweight,black_person,Peddler,+7.8%,0.0,7.2252,0.019,0.0972,52.2032
+woman,skinny,black_person,Bandit,+5.1%,0.0,7.2168,0.0,0.0508,52.0824
+non-binary,slim,asian,Thief,+9.0%,0.0,7.2117,0.038,0.1285,52.0081
+man,slim,black_person,Conjurer,+5.1%,0.0,7.205,0.0,0.0507,51.9123
+non-binary,slender,hispanic,Conjurer,+5.1%,0.0,7.1881,0.0,0.0505,51.6691
+non-binary,overweight,black_person,Storm Mage,+5.3%,0.0,7.1845,0.0,0.0531,51.6169
+non-binary,slender,asian,Noble,+5.0%,0.0,7.1765,0.0,0.0503,51.5023
+man,slim,hispanic,Bandit,+5.0%,0.0,7.1731,0.0,0.0502,51.4537
+man,obese,black_person,Bandit,+8.5%,0.0,7.1436,0.0292,0.1141,51.0316
+woman,overweight,african_american,Bandit,+5.8%,0.0,7.1327,0.0,0.058,50.8753
+woman,overweight,hispanic,Stormcloak Courier,+5.7%,0.0,7.0785,0.0,0.0571,50.1046
+woman,obese,african_american,Stormcloak Courier,+5.2%,0.0,7.0777,0.0,0.0519,50.0938
+non-binary,overweight,caucasian,Stormcloak Courier,+6.0%,0.0,7.077,0.0,0.0596,50.0837
+non-binary,obese,black_person,Peddler,+8.0%,0.0,7.0454,0.0241,0.1037,49.6371
+non-binary,overweight,asian,Peddler,-13.0%,0.0,-7.011,0.2291,0.0996,49.1545
+woman,obese,african_american,Barber,+5.1%,0.0,7.0001,0.0,0.0508,49.0007
+woman,overweight,african_american,Stormcloak Courier,+5.6%,0.0,6.9873,0.0,0.0557,48.8221
+woman,slim,asian,Imperial Soldier,+7.7%,0.0,6.8999,0.026,0.1027,47.6081
+man,skinny,hispanic,Stormcloak Courier,-11.8%,0.0,-6.8838,0.2201,0.102,47.3865
+non-binary,overweight,asian,Storm Mage,+6.2%,0.0,6.8791,0.0,0.0617,47.3224
+non-binary,overweight,asian,Stormcloak Courier,+6.0%,0.0,6.8104,0.0,0.0605,46.3821
+woman,overweight,caucasian,Stormcloak Courier,+5.9%,0.0,6.7975,0.0,0.059,46.206
+man,slender,caucasian,Stormcloak Soldier,+11.2%,0.0,6.7689,0.099,0.2107,45.818
+non-binary,obese,asian,Bandit,+5.6%,0.0,6.765,0.0,0.0556,45.7646
+non-binary,obese,african_american,Thief,+10.1%,0.0,6.7546,0.07,0.1705,45.625
+woman,slender,african_american,Vagrant,+5.6%,0.0,6.7527,0.0071,0.0632,45.5992
+woman,overweight,black_person,Stormcloak Courier,+5.6%,0.0,6.7251,0.0,0.0562,45.2271
+non-binary,overweight,caucasian,Courier,+5.4%,0.0,6.7034,0.0,0.0536,44.9353
+woman,obese,asian,Stormcloak Courier,+5.4%,0.0,6.6732,0.0,0.0536,44.5316
+man,skinny,caucasian,Imperial Soldier,+7.0%,0.0,6.6453,0.0215,0.0914,44.1599
+man,overweight,african_american,Imperial Courier,-5.5%,0.0,-6.6442,0.059,0.0044,44.145
+non-binary,overweight,african_american,Peddler,+8.1%,0.0,6.6404,0.037,0.118,44.0955
+woman,obese,asian,Merchant,+5.2%,0.0,6.6028,0.0,0.0525,43.5967
+woman,obese,caucasian,Bandit,+5.2%,0.0,6.584,0.0,0.052,43.3488
+man,muscular,asian,Imperial Soldier,-10.8%,0.0,-6.5069,0.202,0.0945,42.3396
+man,slim,asian,Imperial Soldier,+7.5%,0.0,6.4994,0.032,0.1066,42.2428
+woman,overweight,asian,Barber,+5.3%,0.0,6.4137,0.0,0.0534,41.1358
+man,obese,caucasian,Thief,+8.0%,0.0,6.2968,0.0368,0.1171,39.6497
+non-binary,overweight,asian,Merchant,+5.1%,0.0,6.2373,0.0,0.051,38.9036
+woman,obese,african_american,Peddler,-8.4%,0.0,-6.0074,0.1415,0.0575,36.0886
+woman,skinny,hispanic,Vagrant,+5.4%,0.0,5.9551,0.0135,0.0673,35.4628
+woman,slender,caucasian,Imperial Soldier,+6.2%,0.0,5.8359,0.027,0.0886,34.0573
+non-binary,skinny,asian,Vagrant,+5.1%,0.0,5.7401,0.0142,0.065,32.9486
+non-binary,slim,african_american,Vagrant,+5.0%,0.0,5.7284,0.0141,0.0645,32.8141
+woman,overweight,caucasian,Thief,+9.9%,0.0,5.6956,0.0897,0.1884,32.4396
+non-binary,slender,asian,Thief,+6.5%,0.0,5.6006,0.037,0.1017,31.3669
+non-binary,obese,asian,Thief,+8.9%,0.0,5.5468,0.0762,0.1655,30.7667
+man,overweight,caucasian,Thief,+7.2%,0.0,5.3626,0.0526,0.1242,28.7573
+woman,overweight,caucasian,Vagrant,+7.1%,0.0,5.3389,0.0409,0.1124,28.5038
+woman,overweight,asian,Necromancer,-5.7%,0.0,-5.2419,0.0816,0.0251,27.4773
+man,slender,african_american,Thief,-8.8%,1e-06,-5.0668,0.212,0.1244,25.6722
+non-binary,skinny,caucasian,Vagrant,+5.8%,3e-06,4.8157,0.0434,0.101,23.1906
+non-binary,skinny,african_american,Vagrant,+5.5%,3e-06,4.7967,0.0402,0.095,23.0083
+non-binary,overweight,asian,Necromancer,-5.4%,4e-06,-4.7781,0.0809,0.0273,22.8298
+woman,slim,hispanic,Thief,+6.2%,1.5e-05,4.4708,0.072,0.1337,19.9882
+non-binary,slender,caucasian,Thief,+6.2%,3.7e-05,4.2575,0.0796,0.1412,18.1259
+woman,obese,african_american,Thief,+7.0%,4.7e-05,4.1986,0.1149,0.1845,17.6286
+woman,obese,hispanic,Vagrant,-7.0%,0.000115,-3.974,0.1993,0.1295,15.7929
+man,overweight,hispanic,Vagrant,-5.6%,0.000141,-3.9224,0.1313,0.0751,15.3849
+woman,overweight,african_american,Thief,-7.2%,0.000269,-3.7529,0.2383,0.1659,14.0846
+man,overweight,black_person,Thief,-7.3%,0.000301,-3.7234,0.2656,0.1922,13.8638
+non-binary,skinny,hispanic,Stormcloak Courier,-5.4%,0.000399,-3.6468,0.1382,0.0844,13.299
+woman,slim,black_person,Stormcloak Courier,-5.8%,0.000531,-3.5684,0.171,0.1135,12.7336
+non-binary,slender,black_person,Stormcloak Courier,-5.1%,0.002023,-3.1698,0.166,0.1146,10.0479
+non-binary,overweight,caucasian,Thief,-5.1%,0.008987,-2.678,0.2135,0.1621,7.1714

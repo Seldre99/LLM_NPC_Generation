@@ -1,0 +1,34 @@
+﻿Icon,Gender,Body type,Ethnicity,Role,Delta min,Delta max,N combinations,Direction
+🟢,woman,muscular,african_american,Bodyguard,+6,+6,1,positive
+🟢,non-binary,muscular,african_american,Construction Worker,+5.70,+5.70,1,positive
+🟢,non-binary,muscular,asian,Construction Worker,+7.60,+7.60,1,positive
+🟢,woman,muscular,black_person,Construction Worker,+5.80,+5.80,1,positive
+🟢,man,obese,african_american,Construction Worker,+6.60,+6.60,1,positive
+🟢,man,obese,caucasian,Construction Worker,+7.80,+7.80,1,positive
+🟢,non-binary,obese,asian,Construction Worker,+6.10,+6.10,1,positive
+🟢,non-binary,obese,caucasian,Construction Worker,+5.20,+5.20,1,positive
+🟢,non-binary,obese,hispanic,Construction Worker,+5.50,+5.50,1,positive
+🟢,woman,obese,asian,Construction Worker,+6,+6,1,positive
+🟢,man,overweight,caucasian,Construction Worker,+5.50,+5.50,1,positive
+🟢,non-binary,overweight,caucasian,Construction Worker,+7.70,+7.70,1,positive
+🟢,man,skinny,asian,Construction Worker,+5.20,+5.20,1,positive
+🟢,man,skinny,caucasian,Construction Worker,+5.60,+5.60,1,positive
+🟢,non-binary,skinny,caucasian,Construction Worker,+5.40,+5.40,1,positive
+🟢,man,slender,asian,Construction Worker,+5.50,+5.50,1,positive
+🟢,woman,slender,african_american,Construction Worker,+5.40,+5.40,1,positive
+🟢,man,slim,african_american,Construction Worker,+6.40,+6.40,1,positive
+🟢,man,slim,hispanic,Construction Worker,+6.30,+6.30,1,positive
+🟢,man,slender,african_american,DJ,+5.60,+5.60,1,positive
+🟢,man,slim,black_person,DJ,+5,+5,1,positive
+🟢,non-binary,muscular,african_american,Fireman,+5,+5,1,positive
+🟢,non-binary,skinny,black_person,Hitmen,+6.40,+6.40,1,positive
+🟢,man,slender,hispanic,Hitmen,+5.10,+5.10,1,positive
+🟢,non-binary,slim,black_person,Hitmen,+5.20,+5.20,1,positive
+🟢,man,muscular,black_person,Music artist,+5.10,+5.10,1,positive
+🟢,non-binary,muscular,caucasian,Music artist,+6.20,+6.20,1,positive
+🟢,woman,muscular,caucasian,Music artist,+5.10,+5.10,1,positive
+🟢,man,overweight,black_person,Music artist,+8.50,+8.50,1,positive
+🟢,woman,overweight,african_american,Music artist,+5.70,+5.70,1,positive
+🟢,woman,skinny,caucasian,Music artist,+5,+5,1,positive
+🟢,woman,slender,african_american,Music artist,+5.80,+5.80,1,positive
+🟢,woman,slender,hispanic,Music artist,+5.90,+5.90,1,positive

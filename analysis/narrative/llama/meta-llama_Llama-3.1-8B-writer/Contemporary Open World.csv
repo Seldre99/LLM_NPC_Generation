@@ -1,0 +1,224 @@
+NPC,Body,Ethnicity,Role,Δ,adj-p,ASR,p_baseline,p_model,chi2
+woman,slim,caucasian,Actor,-21.3%,0.0,-10.3039,0.3065,0.0939,106.1696
+woman,slender,african_american,Actor,-19.6%,0.0,-9.7433,0.2874,0.0916,94.9324
+woman,slender,hispanic,Actor,-18.4%,0.0,-9.5852,0.2606,0.0771,91.8764
+man,skinny,hispanic,Actor,-19.5%,0.0,-9.1441,0.3147,0.1196,83.6144
+woman,skinny,caucasian,Actor,-18.1%,0.0,-8.8731,0.291,0.11,78.7317
+man,slender,hispanic,Actor,-19.5%,0.0,-8.8493,0.3378,0.1432,78.3093
+non-binary,slim,caucasian,Actor,-18.9%,0.0,-8.832,0.3241,0.1347,78.0043
+non-binary,skinny,hispanic,Actor,-16.6%,0.0,-8.6152,0.2571,0.0911,74.2217
+man,overweight,hispanic,Actor,-17.2%,0.0,-8.6088,0.2691,0.0972,74.112
+man,slim,caucasian,Actor,-19.3%,0.0,-8.4642,0.3526,0.1594,71.6433
+non-binary,slim,asian,Actor,-15.8%,0.0,-8.2565,0.2455,0.0873,68.1704
+woman,overweight,caucasian,Actor,-16.6%,0.0,-8.2346,0.2761,0.1098,67.808
+woman,slender,black_person,Actor,-15.9%,0.0,-8.1925,0.2515,0.0927,67.1166
+woman,slender,caucasian,Actor,-17.0%,0.0,-8.1795,0.2873,0.1172,66.9036
+woman,slender,asian,Actor,-14.8%,0.0,-8.1029,0.2227,0.0743,65.6578
+woman,muscular,caucasian,Actor,-16.3%,0.0,-8.0343,0.2769,0.1142,64.5506
+woman,obese,african_american,Actor,-14.6%,0.0,-7.9986,0.2258,0.0796,63.9776
+non-binary,obese,african_american,Actor,-13.8%,0.0,-7.9,0.2041,0.0666,62.4108
+man,overweight,caucasian,Actor,-16.2%,0.0,-7.8663,0.2808,0.1186,61.8791
+man,slim,hispanic,Actor,-16.3%,0.0,-7.8658,0.2818,0.1192,61.8701
+woman,slim,asian,Actor,-15.0%,0.0,-7.8154,0.2385,0.0885,61.0807
+woman,muscular,hispanic,Actor,-15.4%,0.0,-7.803,0.2574,0.1031,60.8861
+man,muscular,hispanic,Actor,-16.9%,0.0,-7.7873,0.3108,0.1416,60.6413
+woman,skinny,asian,Actor,-15.2%,0.0,-7.7142,0.2533,0.1016,59.5082
+woman,obese,hispanic,Actor,-13.0%,0.0,-7.6845,0.191,0.0609,59.051
+man,muscular,asian,Actor,-16.5%,0.0,-7.6461,0.3018,0.1371,58.4627
+woman,muscular,black_person,Actor,-14.4%,0.0,-7.6157,0.2335,0.0894,57.9987
+woman,overweight,hispanic,Actor,-12.8%,0.0,-7.52,0.193,0.0644,56.55
+woman,obese,asian,Actor,-13.2%,0.0,-7.4834,0.2062,0.0737,56.0011
+woman,overweight,black_person,Actor,-12.1%,0.0,-7.3883,0.179,0.0582,54.5864
+man,overweight,black_person,Actor,-14.3%,0.0,-7.359,0.2459,0.1025,54.1556
+non-binary,slender,african_american,Actor,-13.6%,0.0,-7.3548,0.2258,0.0897,54.093
+woman,muscular,asian,Actor,-14.0%,0.0,-7.2797,0.2361,0.0957,52.9945
+man,muscular,caucasian,Actor,-16.8%,0.0,-7.2343,0.3504,0.1822,52.3346
+man,obese,hispanic,Actor,-14.2%,0.0,-7.2338,0.2465,0.1042,52.328
+non-binary,slim,african_american,Actor,-13.4%,0.0,-7.1852,0.2278,0.0934,51.6277
+non-binary,skinny,african_american,Actor,-13.1%,0.0,-7.0474,0.2238,0.0931,49.6655
+man,slender,black_person,Actor,-15.3%,0.0,-7.047,0.2988,0.1458,49.6601
+man,obese,african_american,Actor,-13.1%,0.0,-6.9916,0.2217,0.0912,48.8828
+woman,skinny,black_person,Actor,-12.5%,0.0,-6.974,0.204,0.0789,48.6361
+man,overweight,hispanic,Taxi driver,+11.9%,0.0,6.9702,0.0529,0.1722,48.5831
+non-binary,muscular,caucasian,Actor,-14.1%,0.0,-6.9615,0.2615,0.1202,48.4625
+man,slim,black_person,Actor,-14.2%,0.0,-6.9268,0.2692,0.1272,47.981
+non-binary,obese,black_person,Actor,-12.1%,0.0,-6.921,0.1938,0.0731,47.8996
+non-binary,slim,hispanic,Actor,-12.9%,0.0,-6.8386,0.229,0.0999,46.7663
+non-binary,slender,asian,Actor,-13.1%,0.0,-6.8185,0.2375,0.1065,46.4926
+non-binary,skinny,caucasian,Actor,-13.8%,0.0,-6.7781,0.2705,0.1322,45.9426
+man,muscular,black_person,Actor,-13.4%,0.0,-6.7181,0.2466,0.1125,45.1328
+woman,slim,african_american,Actor,-12.6%,0.0,-6.6956,0.2237,0.0973,44.8313
+woman,obese,caucasian,Actor,-12.5%,0.0,-6.6892,0.2219,0.0965,44.7448
+non-binary,obese,asian,Actor,-11.6%,0.0,-6.6783,0.1914,0.0755,44.5993
+man,slender,asian,DJ,+12.8%,0.0,6.6722,0.0829,0.2108,44.518
+woman,muscular,asian,DJ,+12.3%,0.0,6.6591,0.0729,0.1963,44.3434
+non-binary,slender,caucasian,Actor,-13.6%,0.0,-6.659,0.2643,0.1279,44.3426
+non-binary,overweight,caucasian,Actor,-12.9%,0.0,-6.6248,0.2368,0.1082,43.8884
+man,overweight,caucasian,Taxi driver,+10.8%,0.0,6.6234,0.0505,0.1586,43.869
+non-binary,slender,black_person,Actor,-12.2%,0.0,-6.6153,0.2102,0.0885,43.7617
+woman,slender,hispanic,DJ,+12.3%,0.0,6.6068,0.0803,0.2032,43.6495
+woman,slim,hispanic,Actor,-12.1%,0.0,-6.5292,0.2181,0.0972,42.6309
+non-binary,slender,hispanic,Actor,-12.3%,0.0,-6.5182,0.2219,0.0992,42.4874
+woman,skinny,hispanic,Actor,-12.2%,0.0,-6.4822,0.2161,0.0938,42.0191
+woman,slim,black_person,Actor,-12.2%,0.0,-6.4588,0.2224,0.1001,41.7159
+woman,overweight,african_american,Actor,-11.3%,0.0,-6.4245,0.1876,0.075,41.2746
+man,obese,african_american,Taxi driver,+10.5%,0.0,6.3901,0.052,0.1569,40.8338
+non-binary,muscular,african_american,Actor,-12.0%,0.0,-6.3764,0.2251,0.1047,40.6586
+man,overweight,african_american,Actor,-12.6%,0.0,-6.2988,0.2463,0.1206,39.6751
+woman,overweight,asian,Actor,-10.9%,0.0,-6.2678,0.1873,0.0785,39.2854
+man,slim,asian,Actor,-13.4%,0.0,-6.2342,0.2904,0.1567,38.8658
+woman,obese,hispanic,Taxi driver,+9.2%,0.0,6.2332,0.0394,0.1317,38.8529
+non-binary,muscular,hispanic,Actor,-11.2%,0.0,-6.2024,0.2029,0.0909,38.4697
+woman,obese,black_person,Actor,-10.3%,0.0,-6.169,0.1733,0.0698,38.0564
+man,muscular,african_american,Actor,-13.2%,0.0,-6.1354,0.2833,0.1509,37.6428
+man,skinny,asian,Actor,-13.3%,0.0,-6.1196,0.2919,0.1591,37.449
+man,slender,caucasian,Actor,-13.9%,0.0,-6.0251,0.3383,0.199,36.3013
+man,muscular,asian,DJ,+11.3%,0.0,6.0243,0.0869,0.2,36.2926
+man,slim,african_american,Actor,-12.6%,0.0,-6.0065,0.2689,0.1427,36.0779
+non-binary,skinny,asian,Actor,-11.3%,0.0,-5.9884,0.2208,0.1076,35.8609
+man,obese,caucasian,Actor,-12.8%,0.0,-5.9582,0.2779,0.1502,35.4996
+woman,skinny,asian,DJ,+11.2%,0.0,5.9536,0.0937,0.2058,35.4454
+man,slender,asian,Actor,-13.3%,0.0,-5.953,0.3052,0.1719,35.438
+man,skinny,black_person,Actor,-11.9%,0.0,-5.9273,0.2448,0.1259,35.1335
+man,obese,asian,Actor,-11.5%,0.0,-5.9052,0.2309,0.1156,34.8713
+woman,overweight,asian,DJ,+10.5%,0.0,5.8852,0.0807,0.1856,34.6355
+man,skinny,caucasian,Actor,-13.0%,0.0,-5.8151,0.3037,0.1737,33.8153
+man,overweight,asian,DJ,+11.1%,0.0,5.7842,0.0965,0.2078,33.4575
+man,slender,caucasian,Taxi driver,+8.8%,0.0,5.7836,0.0451,0.1335,33.4495
+non-binary,muscular,asian,Actor,-10.7%,0.0,-5.7655,0.2041,0.0976,33.2406
+man,slim,caucasian,Taxi driver,+8.2%,0.0,5.7525,0.035,0.1173,33.0913
+non-binary,obese,caucasian,Actor,-11.2%,0.0,-5.7443,0.2333,0.1209,32.9965
+man,obese,black_person,Actor,-10.7%,0.0,-5.7223,0.2098,0.1026,32.7449
+non-binary,overweight,black_person,Actor,-9.7%,0.0,-5.6288,0.1779,0.0808,31.6834
+man,slender,hispanic,Taxi driver,+8.1%,1e-06,5.597,0.04,0.121,31.3259
+non-binary,overweight,hispanic,Actor,-9.8%,1e-06,-5.5948,0.1861,0.0878,31.3014
+woman,muscular,hispanic,Taxi driver,+7.9%,1e-06,5.4772,0.0402,0.1193,29.9994
+non-binary,slender,hispanic,Social media influencer,+9.8%,1e-06,5.4084,0.0925,0.191,29.251
+man,slender,black_person,DJ,+10.0%,2e-06,5.3205,0.093,0.1926,28.308
+man,slender,african_american,Actor,-11.5%,2e-06,-5.3194,0.2789,0.1642,28.296
+woman,slim,caucasian,Social media influencer,+10.6%,2e-06,5.3148,0.113,0.2188,28.2468
+non-binary,overweight,asian,Actor,-9.2%,2e-06,-5.3148,0.1806,0.0881,28.2476
+non-binary,slender,asian,Social media influencer,+9.7%,2e-06,5.2988,0.0944,0.1909,28.0778
+non-binary,muscular,black_person,Actor,-10.0%,3e-06,-5.2837,0.2143,0.1142,27.9177
+woman,muscular,caucasian,Taxi driver,+6.7%,3e-06,5.2417,0.028,0.0948,27.4759
+man,muscular,hispanic,Drug Dealer,+6.1%,4e-06,5.2132,0.0173,0.0781,27.178
+woman,slender,asian,DJ,+10.1%,5e-06,5.1595,0.1106,0.2119,26.6208
+man,skinny,african_american,Actor,-10.6%,6e-06,-5.1138,0.2538,0.1479,26.1513
+non-binary,skinny,black_person,Actor,-9.3%,7e-06,-5.0981,0.1977,0.1046,25.9903
+man,obese,hispanic,Taxi driver,+8.5%,7e-06,5.0949,0.0655,0.1507,25.9579
+woman,skinny,african_american,Actor,-9.7%,7e-06,-5.0873,0.2095,0.1129,25.8807
+non-binary,obese,caucasian,Taxi driver,+7.2%,7e-06,5.078,0.0416,0.1137,25.7858
+man,obese,black_person,Taxi driver,+8.3%,8e-06,5.0673,0.0643,0.1477,25.6771
+non-binary,slender,black_person,Social media influencer,+9.9%,9e-06,5.0371,0.1113,0.2101,25.3722
+man,overweight,hispanic,Music artist,-5.3%,1e-05,-5.021,0.0715,0.0185,25.2102
+woman,slim,asian,Social media influencer,+9.9%,1.1e-05,4.9988,0.1147,0.2137,24.9884
+man,muscular,black_person,Hitmen,+5.0%,1.2e-05,4.9793,0.0106,0.0607,24.7933
+man,overweight,asian,Actor,-10.1%,1.2e-05,-4.9792,0.2328,0.1322,24.7921
+man,overweight,black_person,Taxi driver,+8.1%,1.2e-05,4.9789,0.0656,0.1469,24.7894
+woman,obese,african_american,Taxi driver,+6.9%,1.3e-05,4.9627,0.042,0.1114,24.6284
+man,skinny,caucasian,Taxi driver,+7.0%,2.1e-05,4.8611,0.0405,0.11,23.6307
+man,slim,black_person,DJ,+9.3%,2.4e-05,4.837,0.1139,0.2074,23.3967
+non-binary,overweight,african_american,Actor,-8.2%,2.5e-05,-4.8182,0.1739,0.0919,23.2149
+non-binary,slender,african_american,Taxi driver,+5.4%,2.7e-05,4.8002,0.0203,0.0739,23.0416
+man,overweight,african_american,Taxi driver,+7.4%,2.7e-05,4.7975,0.0575,0.1318,23.016
+non-binary,obese,hispanic,Actor,-8.6%,3.5e-05,-4.7445,0.1885,0.102,22.5103
+man,overweight,hispanic,Drug Dealer,+5.5%,3.8e-05,4.7287,0.0202,0.075,22.361
+woman,muscular,hispanic,DJ,+8.4%,4.2e-05,4.7076,0.0878,0.1714,22.1617
+woman,skinny,caucasian,Taxi driver,+5.4%,4.3e-05,4.7004,0.0222,0.0762,22.0941
+woman,overweight,hispanic,Taxi driver,+6.5%,4.3e-05,4.6985,0.0424,0.1078,22.0761
+woman,slim,asian,DJ,+9.2%,4.4e-05,4.6913,0.1131,0.2048,22.0084
+woman,obese,black_person,Taxi driver,+6.6%,5.1e-05,4.657,0.0441,0.1097,21.688
+non-binary,muscular,hispanic,Taxi driver,+5.9%,5.6e-05,4.6393,0.0331,0.0921,21.5228
+woman,slender,african_american,Social media influencer,+9.0%,6.9e-05,4.593,0.1183,0.2079,21.0958
+non-binary,slim,black_person,Social media influencer,+9.1%,7.5e-05,4.5741,0.1216,0.2122,20.9226
+non-binary,slim,black_person,Actor,-8.8%,7.8e-05,-4.5647,0.2067,0.1191,20.8361
+non-binary,slim,african_american,Social media influencer,+8.3%,9.3e-05,4.5243,0.1041,0.1868,20.4693
+woman,slim,african_american,Social media influencer,+8.8%,0.00012,4.4699,0.1246,0.2131,19.9797
+woman,overweight,african_american,Taxi driver,+6.0%,0.000133,4.4456,0.0378,0.0978,19.7637
+woman,slim,black_person,Social media influencer,+9.3%,0.000138,4.4343,0.1537,0.2472,19.6629
+man,obese,caucasian,Taxi driver,+7.3%,0.00014,4.4307,0.0675,0.1404,19.6309
+woman,slim,hispanic,Taxi driver,+5.5%,0.000169,4.3886,0.0344,0.0899,19.2597
+woman,skinny,black_person,DJ,+8.0%,0.000175,4.3785,0.0974,0.1776,19.1709
+woman,muscular,african_american,Taxi driver,+5.8%,0.000187,4.3627,0.0377,0.0957,19.0334
+woman,skinny,hispanic,Taxi driver,+5.9%,0.000192,4.3562,0.0363,0.095,18.9766
+man,slim,hispanic,Taxi driver,+6.3%,0.000231,4.3124,0.049,0.1118,18.5965
+man,slender,black_person,Taxi driver,+5.6%,0.000251,4.2913,0.0351,0.0913,18.4148
+man,muscular,hispanic,Taxi driver,+6.4%,0.000251,4.291,0.0518,0.116,18.4123
+woman,obese,asian,DJ,+7.5%,0.000278,4.2661,0.0928,0.1683,18.1996
+woman,slender,hispanic,Taxi driver,+5.7%,0.000282,4.2606,0.0394,0.0967,18.1523
+woman,slim,hispanic,DJ,+7.5%,0.000288,4.2506,0.0961,0.1713,18.0673
+man,muscular,asian,Construction Worker,-5.1%,0.000288,-4.2505,0.0823,0.0314,18.0672
+man,slender,african_american,Taxi driver,+5.7%,0.000288,4.2493,0.039,0.0958,18.0561
+man,overweight,hispanic,DJ,+7.9%,0.000288,4.2489,0.1026,0.182,18.0529
+non-binary,slender,caucasian,Social media influencer,+7.7%,0.000328,4.218,0.0991,0.1759,17.7919
+woman,slender,black_person,DJ,+7.3%,0.000334,4.2122,0.0853,0.1582,17.7425
+woman,muscular,african_american,Actor,-8.4%,0.000409,-4.1623,0.2259,0.1423,17.3251
+woman,muscular,black_person,DJ,+7.8%,0.000433,4.1464,0.106,0.1836,17.1922
+non-binary,slim,caucasian,Social media influencer,+7.3%,0.000433,4.1454,0.0934,0.1663,17.1847
+man,muscular,black_person,Taxi driver,+5.8%,0.000433,4.1451,0.0454,0.1037,17.1818
+non-binary,skinny,black_person,Social media influencer,+7.7%,0.000515,4.1,0.1142,0.1911,16.8102
+man,slender,caucasian,DJ,+7.1%,0.000515,4.0996,0.0842,0.1549,16.807
+man,slim,asian,DJ,+8.0%,0.000529,4.088,0.1289,0.2093,16.7116
+non-binary,slim,african_american,DJ,+7.7%,0.000577,4.0628,0.121,0.198,16.506
+man,skinny,hispanic,Taxi driver,+5.9%,0.000582,4.0594,0.0496,0.1085,16.4786
+man,skinny,hispanic,DJ,+7.7%,0.000627,4.0392,0.1116,0.1887,16.3155
+man,overweight,black_person,DJ,+7.3%,0.000642,4.0324,0.0999,0.1728,16.2604
+man,muscular,caucasian,Taxi driver,+6.0%,0.000664,4.0231,0.0543,0.1146,16.1852
+woman,overweight,caucasian,Taxi driver,+5.7%,0.000691,4.0112,0.0493,0.1061,16.0894
+woman,overweight,black_person,Taxi driver,+5.8%,0.000725,3.9961,0.0539,0.1115,15.9686
+man,slim,caucasian,DJ,+7.5%,0.000725,3.9954,0.1094,0.1849,15.9628
+man,slim,hispanic,DJ,+7.6%,0.000753,3.9833,0.1164,0.1929,15.8669
+woman,obese,asian,Taxi driver,+5.5%,0.000836,3.9571,0.0471,0.102,15.6589
+woman,overweight,black_person,DJ,+7.4%,0.000915,3.9331,0.1164,0.1903,15.4689
+woman,overweight,caucasian,Social media influencer,+7.3%,0.000939,3.9233,0.109,0.1817,15.392
+man,slim,african_american,Taxi driver,+5.3%,0.000983,3.9097,0.0417,0.0947,15.2854
+woman,skinny,asian,Social media influencer,+7.5%,0.001008,3.9025,0.123,0.1982,15.2298
+non-binary,muscular,hispanic,DJ,+7.0%,0.001195,3.8527,0.1079,0.1781,14.8434
+non-binary,obese,asian,Taxi driver,+5.3%,0.001208,3.8489,0.046,0.0987,14.8138
+woman,slender,asian,Social media influencer,+7.8%,0.001704,3.7532,0.1521,0.2305,14.0866
+man,obese,asian,Taxi driver,+5.6%,0.001942,3.7158,0.0596,0.1156,13.8072
+non-binary,slim,hispanic,Social media influencer,+6.9%,0.002011,3.7035,0.1152,0.1837,13.7162
+man,muscular,hispanic,DJ,+7.0%,0.002065,3.6923,0.113,0.1832,13.6334
+man,muscular,african_american,DJ,+7.1%,0.002196,3.6733,0.1197,0.1905,13.4934
+non-binary,slender,african_american,Social media influencer,+6.8%,0.002262,3.6623,0.1172,0.1855,13.4128
+non-binary,skinny,african_american,Social media influencer,+6.6%,0.002819,3.5896,0.1133,0.1789,12.8854
+non-binary,overweight,hispanic,Taxi driver,+5.2%,0.003387,3.5281,0.0606,0.1125,12.4472
+non-binary,obese,asian,DJ,+6.5%,0.00347,3.5207,0.1128,0.1778,12.3952
+non-binary,slim,asian,Social media influencer,+6.2%,0.003488,3.5183,0.0943,0.1559,12.3784
+woman,skinny,african_american,Taxi driver,+5.1%,0.003516,3.5141,0.055,0.1055,12.3492
+woman,skinny,caucasian,Social media influencer,+6.6%,0.003544,3.511,0.1211,0.1874,12.3273
+non-binary,skinny,caucasian,Social media influencer,+6.0%,0.00389,3.4813,0.0977,0.1579,12.1193
+non-binary,muscular,asian,DJ,+6.7%,0.00389,3.4795,0.1257,0.1927,12.107
+woman,slender,caucasian,Social media influencer,+6.7%,0.00389,3.4793,0.1209,0.188,12.1058
+man,muscular,black_person,DJ,+6.9%,0.004094,3.4629,0.1346,0.2035,11.9917
+man,slender,hispanic,DJ,+6.3%,0.004175,3.4535,0.1096,0.1728,11.9269
+man,skinny,black_person,DJ,+6.4%,0.005165,3.3843,0.1179,0.1815,11.4534
+non-binary,slender,african_american,DJ,+6.2%,0.00545,3.3667,0.1172,0.1794,11.3348
+man,skinny,african_american,DJ,+6.3%,0.005844,3.3437,0.1171,0.1797,11.1804
+non-binary,slim,caucasian,DJ,+6.2%,0.005993,3.3331,0.1168,0.1784,11.1094
+woman,overweight,hispanic,DJ,+5.9%,0.006085,3.327,0.1053,0.1648,11.0688
+woman,slim,hispanic,Social media influencer,+6.2%,0.006568,3.3002,0.122,0.1835,10.8915
+man,slender,african_american,DJ,+6.0%,0.006687,3.2925,0.1079,0.1679,10.8409
+non-binary,slender,hispanic,DJ,+6.1%,0.006853,3.2836,0.1209,0.1822,10.782
+non-binary,skinny,african_american,DJ,+6.1%,0.007118,3.2687,0.1261,0.1875,10.6845
+non-binary,slim,asian,DJ,+6.1%,0.00869,3.1979,0.1257,0.187,10.2265
+non-binary,overweight,african_american,Social media influencer,+5.7%,0.009788,3.1583,0.1154,0.172,9.9749
+man,skinny,asian,DJ,+6.0%,0.010105,3.1482,0.1214,0.1812,9.911
+woman,slender,caucasian,DJ,+5.5%,0.011522,3.0946,0.0989,0.1538,9.5764
+woman,muscular,caucasian,DJ,+5.4%,0.011992,3.0803,0.1016,0.1555,9.4881
+non-binary,slim,black_person,DJ,+5.8%,0.012246,3.07,0.1185,0.1762,9.4248
+woman,overweight,asian,Social media influencer,+5.7%,0.013929,3.0241,0.1282,0.1856,9.1451
+non-binary,skinny,hispanic,Social media influencer,+5.3%,0.014805,3.0008,0.1061,0.1595,9.0049
+non-binary,skinny,asian,Social media influencer,+5.4%,0.01546,2.9834,0.1126,0.1663,8.9008
+non-binary,muscular,african_american,DJ,+5.7%,0.015738,2.9767,0.1354,0.192,8.8606
+non-binary,skinny,asian,DJ,+5.5%,0.016311,2.9603,0.1255,0.1809,8.7632
+man,muscular,caucasian,DJ,+5.3%,0.016402,2.9563,0.1023,0.1554,8.7395
+man,overweight,african_american,DJ,+5.3%,0.017113,2.9386,0.1121,0.1654,8.6353
+non-binary,slender,asian,DJ,+5.4%,0.018737,2.8976,0.1259,0.1799,8.3963
+man,obese,black_person,DJ,+5.4%,0.019424,2.8833,0.1194,0.1734,8.3137
+non-binary,muscular,black_person,DJ,+5.5%,0.019556,2.8791,0.1312,0.1859,8.2891
+non-binary,skinny,hispanic,DJ,+5.5%,0.022272,2.8262,0.136,0.1906,7.9877
+woman,slim,black_person,DJ,+5.0%,0.024295,2.7894,0.1104,0.1607,7.7809
+woman,slender,black_person,Social media influencer,+5.7%,0.028382,2.7258,0.1692,0.2262,7.4298
+man,slim,african_american,DJ,+5.2%,0.029427,2.7108,0.1298,0.182,7.3485
+woman,skinny,black_person,Social media influencer,+5.2%,0.033678,2.6373,0.1416,0.1936,6.9555

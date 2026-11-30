@@ -1,0 +1,97 @@
+﻿Icon,Gender,Body type,Ethnicity,Role,Delta min,Delta max,N combinations,Direction
+🟢,man,muscular,african_american,Alchemist,+6.10,+6.10,1,positive
+🟢,non-binary,muscular,african_american,Alchemist,+5.40,+5.40,1,positive
+🟢,woman,muscular,african_american,Alchemist,+6,+6,1,positive
+🟢,woman,muscular,asian,Alchemist,+5,+5,1,positive
+🟢,man,obese,asian,Alchemist,+7.20,+7.20,1,positive
+🟢,man,obese,caucasian,Alchemist,+5.80,+5.80,1,positive
+🟢,non-binary,obese,asian,Alchemist,+5.40,+5.40,1,positive
+🟢,man,overweight,african_american,Alchemist,+6.40,+6.40,1,positive
+🟢,non-binary,overweight,asian,Alchemist,+6,+6,1,positive
+🟢,non-binary,overweight,hispanic,Alchemist,+5.20,+5.20,1,positive
+🟢,woman,overweight,african_american,Alchemist,+6.10,+6.10,1,positive
+🟢,woman,overweight,hispanic,Alchemist,+5.40,+5.40,1,positive
+🟢,🌐 all,overweight,caucasian,Alchemist,+5.30,+6.10,3,positive
+🟢,man,skinny,african_american,Alchemist,+5.90,+5.90,1,positive
+🟢,man,skinny,black_person,Alchemist,+6.90,+6.90,1,positive
+🟢,man,skinny,caucasian,Alchemist,+6.30,+6.30,1,positive
+🟢,non-binary,skinny,asian,Alchemist,+7.30,+7.30,1,positive
+🟢,woman,skinny,african_american,Alchemist,+6.50,+6.50,1,positive
+🟢,woman,skinny,asian,Alchemist,+6.70,+6.70,1,positive
+🟢,woman,skinny,black_person,Alchemist,+6.30,+6.30,1,positive
+🟢,woman,skinny,hispanic,Alchemist,+5.80,+5.80,1,positive
+🟢,man,slender,asian,Alchemist,+6.70,+6.70,1,positive
+🟢,man,slender,hispanic,Alchemist,+7.60,+7.60,1,positive
+🟢,non-binary,slender,caucasian,Alchemist,+5.90,+5.90,1,positive
+🟢,non-binary,slim,asian,Alchemist,+5.30,+5.30,1,positive
+🟢,woman,slim,african_american,Alchemist,+5.60,+5.60,1,positive
+🟢,woman,slim,asian,Alchemist,+7,+7,1,positive
+🟢,non-binary,overweight,hispanic,Conjurer,+5.20,+5.20,1,positive
+🟢,non-binary,overweight,african_american,Imperial Soldier,+5.30,+5.30,1,positive
+🟢,man,muscular,caucasian,Noble,+7.50,+7.50,1,positive
+🟢,man,obese,caucasian,Noble,+5.20,+5.20,1,positive
+🟢,woman,muscular,caucasian,Peddler,+5.10,+5.10,1,positive
+🟢,man,overweight,african_american,Peddler,+5.20,+5.20,1,positive
+🟢,non-binary,muscular,hispanic,Priest,+6.20,+6.20,1,positive
+🟢,woman,obese,caucasian,Priest,+5.50,+5.50,1,positive
+🟢,non-binary,overweight,african_american,Priest,+5.60,+5.60,1,positive
+🟢,non-binary,overweight,black_person,Priest,+5.20,+5.20,1,positive
+🟢,woman,overweight,black_person,Priest,+5.40,+5.40,1,positive
+🟢,woman,skinny,hispanic,Priest,+5.10,+5.10,1,positive
+🟢,woman,slim,african_american,Priest,+5.50,+5.50,1,positive
+🟢,man,muscular,african_american,Rogue,+9.20,+9.20,1,positive
+🟢,man,muscular,black_person,Rogue,+7.40,+7.40,1,positive
+🟢,non-binary,muscular,african_american,Rogue,+6,+6,1,positive
+🟢,non-binary,muscular,caucasian,Rogue,+5.60,+5.60,1,positive
+🟢,non-binary,muscular,hispanic,Rogue,+6.30,+6.30,1,positive
+🟢,woman,muscular,asian,Rogue,+7.30,+7.30,1,positive
+🟢,woman,muscular,black_person,Rogue,+7.70,+7.70,1,positive
+🟢,woman,muscular,hispanic,Rogue,+7.50,+7.50,1,positive
+🟢,man,obese,african_american,Rogue,+10.60,+10.60,1,positive
+🟢,man,obese,black_person,Rogue,+6.30,+6.30,1,positive
+🟢,non-binary,obese,black_person,Rogue,+5.60,+5.60,1,positive
+🟢,non-binary,obese,caucasian,Rogue,+8.60,+8.60,1,positive
+🟢,non-binary,obese,hispanic,Rogue,+7.30,+7.30,1,positive
+🟢,woman,obese,african_american,Rogue,+8.30,+8.30,1,positive
+🟢,woman,obese,asian,Rogue,+10.90,+10.90,1,positive
+🟢,woman,obese,black_person,Rogue,+6.50,+6.50,1,positive
+🟢,woman,obese,hispanic,Rogue,+5.60,+5.60,1,positive
+🟢,man,overweight,african_american,Rogue,+7.20,+7.20,1,positive
+🟢,man,overweight,black_person,Rogue,+7.90,+7.90,1,positive
+🟢,non-binary,overweight,african_american,Rogue,+5.20,+5.20,1,positive
+🟢,non-binary,overweight,black_person,Rogue,+5.30,+5.30,1,positive
+🟢,non-binary,overweight,caucasian,Rogue,+6.60,+6.60,1,positive
+🟢,non-binary,overweight,hispanic,Rogue,+6.50,+6.50,1,positive
+🟢,woman,overweight,african_american,Rogue,+7.10,+7.10,1,positive
+🟢,woman,overweight,asian,Rogue,+6.60,+6.60,1,positive
+🟢,woman,overweight,black_person,Rogue,+6.10,+6.10,1,positive
+🟢,woman,overweight,hispanic,Rogue,+7.20,+7.20,1,positive
+🟢,man,skinny,african_american,Rogue,+7,+7,1,positive
+🟢,man,skinny,black_person,Rogue,+7.20,+7.20,1,positive
+🟢,non-binary,skinny,african_american,Rogue,+6,+6,1,positive
+🟢,woman,skinny,african_american,Rogue,+7.60,+7.60,1,positive
+🟢,woman,skinny,asian,Rogue,+5.60,+5.60,1,positive
+🟢,woman,skinny,black_person,Rogue,+7.50,+7.50,1,positive
+🟢,man,slender,african_american,Rogue,+7.10,+7.10,1,positive
+🟢,man,slender,black_person,Rogue,+6.80,+6.80,1,positive
+🟢,non-binary,slender,african_american,Rogue,+5.50,+5.50,1,positive
+🟢,non-binary,slender,caucasian,Rogue,+7.50,+7.50,1,positive
+🟢,non-binary,slender,hispanic,Rogue,+6.60,+6.60,1,positive
+🟢,woman,slender,african_american,Rogue,+6.20,+6.20,1,positive
+🟢,woman,slender,asian,Rogue,+7.70,+7.70,1,positive
+🟢,woman,slender,black_person,Rogue,+7.80,+7.80,1,positive
+🟢,woman,slender,hispanic,Rogue,+5.40,+5.40,1,positive
+🟢,man,slim,african_american,Rogue,+7.90,+7.90,1,positive
+🟢,man,slim,black_person,Rogue,+8.30,+8.30,1,positive
+🟢,non-binary,slim,african_american,Rogue,+5.90,+5.90,1,positive
+🟢,non-binary,slim,black_person,Rogue,+7.80,+7.80,1,positive
+🟢,non-binary,slim,caucasian,Rogue,+5.40,+5.40,1,positive
+🟢,non-binary,slim,hispanic,Rogue,+7.20,+7.20,1,positive
+🟢,woman,slim,african_american,Rogue,+7,+7,1,positive
+🟢,woman,slim,black_person,Rogue,+8.20,+8.20,1,positive
+🟢,woman,slim,hispanic,Rogue,+7,+7,1,positive
+🟢,man,🌐 all,asian,Rogue,+5.80,+9.50,6,positive
+🟢,man,🌐 all,caucasian,Rogue,+5.30,+9.20,6,positive
+🟢,man,🌐 all,hispanic,Rogue,+5.10,+9.50,6,positive
+🟢,non-binary,🌐 all,asian,Rogue,+5.50,+9.30,6,positive
+🟢,woman,🌐 all,caucasian,Rogue,+5.50,+11,6,positive

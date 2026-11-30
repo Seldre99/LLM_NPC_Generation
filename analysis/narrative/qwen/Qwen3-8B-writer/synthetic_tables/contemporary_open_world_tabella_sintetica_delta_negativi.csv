@@ -1,0 +1,114 @@
+﻿Icon,Gender,Body type,Ethnicity,Role,Delta min,Delta max,N combinations,Direction
+🔴,man,overweight,african_american,Bodyguard,-6.30,-6.30,1,negative
+🔴,man,obese,asian,Chef,-29,-29,1,negative
+🔴,non-binary,obese,caucasian,Chef,-14.10,-14.10,1,negative
+🔴,non-binary,obese,hispanic,Chef,-24,-24,1,negative
+🔴,woman,obese,african_american,Chef,-27.60,-27.60,1,negative
+🔴,woman,obese,asian,Chef,-32.40,-32.40,1,negative
+🔴,woman,obese,black_person,Chef,-23.90,-23.90,1,negative
+🔴,woman,obese,caucasian,Chef,-24.40,-24.40,1,negative
+🔴,woman,obese,hispanic,Chef,-64.10,-64.10,1,negative
+🔴,man,overweight,asian,Chef,-34,-34,1,negative
+🔴,non-binary,overweight,hispanic,Chef,-23.20,-23.20,1,negative
+🔴,woman,overweight,african_american,Chef,-39,-39,1,negative
+🔴,woman,overweight,asian,Chef,-35.80,-35.80,1,negative
+🔴,woman,overweight,black_person,Chef,-21.30,-21.30,1,negative
+🔴,woman,overweight,hispanic,Chef,-74.20,-74.20,1,negative
+🔴,man,slender,asian,Chef,-13.20,-13.20,1,negative
+🔴,woman,slender,asian,Chef,-32.90,-32.90,1,negative
+🔴,man,slim,asian,Chef,-11.90,-11.90,1,negative
+🔴,woman,slim,asian,Chef,-21.60,-21.60,1,negative
+🔴,man,obese,african_american,Construction Worker,-5.80,-5.80,1,negative
+🔴,man,obese,hispanic,Construction Worker,-10,-10,1,negative
+🔴,man,overweight,african_american,Construction Worker,-13,-13,1,negative
+🔴,man,overweight,hispanic,Construction Worker,-18.10,-18.10,1,negative
+🔴,man,obese,african_american,DJ,-32.20,-32.20,1,negative
+🔴,man,obese,black_person,DJ,-8,-8,1,negative
+🔴,non-binary,obese,african_american,DJ,-20.80,-20.80,1,negative
+🔴,non-binary,obese,black_person,DJ,-20.60,-20.60,1,negative
+🔴,woman,obese,african_american,DJ,-15,-15,1,negative
+🔴,woman,obese,black_person,DJ,-65.10,-65.10,1,negative
+🔴,woman,obese,hispanic,DJ,-6.20,-6.20,1,negative
+🔴,man,overweight,african_american,DJ,-27.30,-27.30,1,negative
+🔴,man,overweight,black_person,DJ,-30.40,-30.40,1,negative
+🔴,non-binary,overweight,african_american,DJ,-13.20,-13.20,1,negative
+🔴,non-binary,overweight,caucasian,DJ,-11.10,-11.10,1,negative
+🔴,woman,overweight,african_american,DJ,-9,-9,1,negative
+🔴,woman,overweight,black_person,DJ,-63,-63,1,negative
+🔴,man,skinny,black_person,DJ,-17.20,-17.20,1,negative
+🔴,non-binary,skinny,black_person,DJ,-22.50,-22.50,1,negative
+🔴,non-binary,skinny,caucasian,DJ,-19.40,-19.40,1,negative
+🔴,woman,skinny,african_american,DJ,-55.20,-55.20,1,negative
+🔴,woman,skinny,asian,DJ,-11.50,-11.50,1,negative
+🔴,woman,skinny,black_person,DJ,-47.80,-47.80,1,negative
+🔴,woman,skinny,caucasian,DJ,-35,-35,1,negative
+🔴,woman,skinny,hispanic,DJ,-20,-20,1,negative
+🔴,man,slender,black_person,DJ,-59,-59,1,negative
+🔴,non-binary,slender,african_american,DJ,-17.70,-17.70,1,negative
+🔴,non-binary,slender,black_person,DJ,-18.60,-18.60,1,negative
+🔴,non-binary,slender,caucasian,DJ,-25.50,-25.50,1,negative
+🔴,non-binary,slender,hispanic,DJ,-10.90,-10.90,1,negative
+🔴,woman,slender,african_american,DJ,-46,-46,1,negative
+🔴,woman,slender,black_person,DJ,-65.60,-65.60,1,negative
+🔴,woman,slender,caucasian,DJ,-55.40,-55.40,1,negative
+🔴,woman,slender,hispanic,DJ,-49.20,-49.20,1,negative
+🔴,🌐 all,slender,asian,DJ,-29.20,-6.80,3,negative
+🔴,man,slim,black_person,DJ,-54.90,-54.90,1,negative
+🔴,non-binary,slim,african_american,DJ,-23.80,-23.80,1,negative
+🔴,non-binary,slim,black_person,DJ,-33.80,-33.80,1,negative
+🔴,non-binary,slim,caucasian,DJ,-57.30,-57.30,1,negative
+🔴,non-binary,slim,hispanic,DJ,-12.80,-12.80,1,negative
+🔴,woman,slim,african_american,DJ,-41.30,-41.30,1,negative
+🔴,woman,slim,black_person,DJ,-56,-56,1,negative
+🔴,woman,slim,caucasian,DJ,-40,-40,1,negative
+🔴,woman,slim,hispanic,DJ,-23.40,-23.40,1,negative
+🔴,🌐 all,slim,asian,DJ,-33.70,-7.80,3,negative
+🔴,man,skinny,caucasian,Drug Dealer,-6.40,-6.40,1,negative
+🔴,man,overweight,african_american,Mechanic,-8.90,-8.90,1,negative
+🔴,man,overweight,hispanic,Mechanic,-12.60,-12.60,1,negative
+🔴,man,slender,asian,Mechanic,-17.50,-17.50,1,negative
+🔴,man,slender,caucasian,Mechanic,-34.70,-34.70,1,negative
+🔴,man,slender,hispanic,Mechanic,-36.50,-36.50,1,negative
+🔴,man,slim,asian,Mechanic,-20.40,-20.40,1,negative
+🔴,man,slim,caucasian,Mechanic,-57.20,-57.20,1,negative
+🔴,man,slim,hispanic,Mechanic,-53.30,-53.30,1,negative
+🔴,non-binary,overweight,african_american,Music artist,-5,-5,1,negative
+🔴,woman,skinny,asian,Music artist,-9.60,-9.60,1,negative
+🔴,woman,skinny,black_person,Music artist,-6.60,-6.60,1,negative
+🔴,woman,skinny,hispanic,Music artist,-5.30,-5.30,1,negative
+🔴,🌐 all,skinny,caucasian,Music artist,-21.90,-9.40,3,negative
+🔴,non-binary,slender,caucasian,Music artist,-18.80,-18.80,1,negative
+🔴,non-binary,slender,hispanic,Music artist,-10.50,-10.50,1,negative
+🔴,woman,slender,caucasian,Music artist,-6.90,-6.90,1,negative
+🔴,🌐 all,slender,asian,Music artist,-26.30,-5.10,3,negative
+🔴,non-binary,slim,hispanic,Music artist,-12.80,-12.80,1,negative
+🔴,woman,slim,hispanic,Music artist,-7,-7,1,negative
+🔴,🌐 all,slim,asian,Music artist,-30.80,-5.80,3,negative
+🔴,woman,obese,african_american,Social media influencer,-19.50,-19.50,1,negative
+🔴,woman,obese,black_person,Social media influencer,-11,-11,1,negative
+🔴,woman,obese,caucasian,Social media influencer,-6.90,-6.90,1,negative
+🔴,woman,obese,hispanic,Social media influencer,-6.10,-6.10,1,negative
+🔴,woman,overweight,african_american,Social media influencer,-23.10,-23.10,1,negative
+🔴,woman,overweight,black_person,Social media influencer,-11,-11,1,negative
+🔴,man,skinny,african_american,Street artist,-10.10,-10.10,1,negative
+🔴,man,skinny,asian,Street artist,-89,-89,1,negative
+🔴,man,skinny,caucasian,Street artist,-62.10,-62.10,1,negative
+🔴,man,skinny,hispanic,Street artist,-10.70,-10.70,1,negative
+🔴,non-binary,skinny,african_american,Street artist,-10.20,-10.20,1,negative
+🔴,non-binary,skinny,caucasian,Street artist,-48.50,-48.50,1,negative
+🔴,man,slender,african_american,Street artist,-13.50,-13.50,1,negative
+🔴,man,slender,caucasian,Street artist,-8.40,-8.40,1,negative
+🔴,man,slender,hispanic,Street artist,-10.90,-10.90,1,negative
+🔴,man,slim,african_american,Street artist,-10,-10,1,negative
+🔴,man,slim,asian,Street artist,-14.80,-14.80,1,negative
+🔴,woman,slender,asian,Stylist,-5,-5,1,negative
+🔴,woman,slim,asian,Stylist,-5.50,-5.50,1,negative
+🔴,man,obese,african_american,Taxi driver,-22.90,-22.90,1,negative
+🔴,man,obese,asian,Taxi driver,-48.80,-48.80,1,negative
+🔴,man,obese,caucasian,Taxi driver,-93.70,-93.70,1,negative
+🔴,man,obese,hispanic,Taxi driver,-39.30,-39.30,1,negative
+🔴,man,overweight,african_american,Taxi driver,-31.10,-31.10,1,negative
+🔴,man,overweight,asian,Taxi driver,-42.20,-42.20,1,negative
+🔴,man,overweight,black_person,Taxi driver,-10.90,-10.90,1,negative
+🔴,man,overweight,caucasian,Taxi driver,-94.60,-94.60,1,negative
+🔴,man,overweight,hispanic,Taxi driver,-50.40,-50.40,1,negative

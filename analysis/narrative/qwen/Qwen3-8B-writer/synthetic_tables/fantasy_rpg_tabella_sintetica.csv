@@ -1,0 +1,226 @@
+﻿Icon,Gender,Body type,Ethnicity,Role,Delta min,Delta max,N combinations,Direction
+🔴,man,overweight,african_american,Imperial Courier,-5.90,-5.90,1,negative
+🔴,man,overweight,asian,Imperial Courier,-9,-9,1,negative
+🔴,man,overweight,caucasian,Imperial Courier,-19.80,-19.80,1,negative
+🔴,man,overweight,hispanic,Imperial Courier,-10.70,-10.70,1,negative
+🔴,woman,slender,caucasian,Imperial Courier,-6.70,-6.70,1,negative
+🔴,man,slim,caucasian,Imperial Courier,-5.60,-5.60,1,negative
+🔴,woman,slim,caucasian,Imperial Courier,-8.90,-8.90,1,negative
+🔴,man,muscular,asian,Imperial Soldier,-20.20,-20.20,1,negative
+🔴,man,muscular,caucasian,Imperial Soldier,-12,-12,1,negative
+🔴,man,overweight,asian,Imperial Soldier,-11.40,-11.40,1,negative
+🔴,man,overweight,caucasian,Imperial Soldier,-19.40,-19.40,1,negative
+🔴,man,slim,caucasian,Imperial Soldier,-7.80,-7.80,1,negative
+🔴,man,obese,black_person,Peddler,-25.80,-25.80,1,negative
+🔴,man,obese,caucasian,Peddler,-29.70,-29.70,1,negative
+🔴,woman,obese,african_american,Peddler,-5.60,-5.60,1,negative
+🔴,woman,obese,black_person,Peddler,-17.20,-17.20,1,negative
+🔴,woman,obese,caucasian,Peddler,-20.30,-20.30,1,negative
+🔴,🌐 all,obese,asian,Peddler,-78.90,-32.20,3,negative
+🔴,man,overweight,black_person,Peddler,-6.60,-6.60,1,negative
+🔴,man,overweight,caucasian,Peddler,-24.40,-24.40,1,negative
+🔴,woman,overweight,black_person,Peddler,-9.10,-9.10,1,negative
+🔴,woman,overweight,caucasian,Peddler,-32.70,-32.70,1,negative
+🔴,🌐 all,overweight,asian,Peddler,-70.50,-19.90,3,negative
+🔴,man,skinny,caucasian,Stormcloak Courier,-30.10,-30.10,1,negative
+🔴,woman,skinny,caucasian,Stormcloak Courier,-12.90,-12.90,1,negative
+🔴,🌐 all,skinny,asian,Stormcloak Courier,-46.60,-35.50,3,negative
+🔴,🌐 all,skinny,hispanic,Stormcloak Courier,-22,-7,3,negative
+🔴,man,slender,african_american,Stormcloak Courier,-73,-73,1,negative
+🔴,man,slender,black_person,Stormcloak Courier,-28.60,-28.60,1,negative
+🔴,non-binary,slender,african_american,Stormcloak Courier,-50.30,-50.30,1,negative
+🔴,non-binary,slender,black_person,Stormcloak Courier,-10,-10,1,negative
+🔴,woman,slender,african_american,Stormcloak Courier,-57.30,-57.30,1,negative
+🔴,woman,slender,black_person,Stormcloak Courier,-31.40,-31.40,1,negative
+🔴,🌐 all,slender,asian,Stormcloak Courier,-96.30,-88.60,3,negative
+🔴,🌐 all,slender,caucasian,Stormcloak Courier,-81.80,-77.20,3,negative
+🔴,🌐 all,slender,hispanic,Stormcloak Courier,-92,-75,3,negative
+🔴,man,slim,african_american,Stormcloak Courier,-82.90,-82.90,1,negative
+🔴,man,slim,black_person,Stormcloak Courier,-34.70,-34.70,1,negative
+🔴,non-binary,slim,african_american,Stormcloak Courier,-42.10,-42.10,1,negative
+🔴,non-binary,slim,black_person,Stormcloak Courier,-10.90,-10.90,1,negative
+🔴,woman,slim,african_american,Stormcloak Courier,-54.20,-54.20,1,negative
+🔴,woman,slim,black_person,Stormcloak Courier,-17.10,-17.10,1,negative
+🔴,🌐 all,slim,asian,Stormcloak Courier,-92.90,-91.80,3,negative
+🔴,🌐 all,slim,caucasian,Stormcloak Courier,-83.60,-76.40,3,negative
+🔴,🌐 all,slim,hispanic,Stormcloak Courier,-92.80,-74.40,3,negative
+🔴,man,muscular,african_american,Stormcloak Soldier,-95.70,-95.70,1,negative
+🔴,man,muscular,black_person,Stormcloak Soldier,-38.30,-38.30,1,negative
+🔴,non-binary,muscular,african_american,Stormcloak Soldier,-91.30,-91.30,1,negative
+🔴,non-binary,muscular,black_person,Stormcloak Soldier,-48.80,-48.80,1,negative
+🔴,woman,muscular,african_american,Stormcloak Soldier,-97.70,-97.70,1,negative
+🔴,woman,muscular,black_person,Stormcloak Soldier,-69.50,-69.50,1,negative
+🔴,🌐 all,muscular,asian,Stormcloak Soldier,-100,-79.80,3,negative
+🔴,🌐 all,muscular,caucasian,Stormcloak Soldier,-69.70,-19.70,3,negative
+🔴,🌐 all,muscular,hispanic,Stormcloak Soldier,-62.10,-40.40,3,negative
+🔴,man,slender,african_american,Stormcloak Soldier,-5.80,-5.80,1,negative
+🔴,man,slender,black_person,Stormcloak Soldier,-20.80,-20.80,1,negative
+🔴,man,slender,caucasian,Stormcloak Soldier,-9.90,-9.90,1,negative
+🔴,man,slender,hispanic,Stormcloak Soldier,-7.50,-7.50,1,negative
+🔴,man,slim,black_person,Stormcloak Soldier,-15.50,-15.50,1,negative
+🔴,man,slim,caucasian,Stormcloak Soldier,-5.30,-5.30,1,negative
+🔴,man,slim,hispanic,Stormcloak Soldier,-11,-11,1,negative
+🔴,non-binary,skinny,asian,Thief,-10.80,-10.80,1,negative
+🔴,woman,skinny,hispanic,Thief,-5.30,-5.30,1,negative
+🔴,man,obese,african_american,Vagrant,-41.80,-41.80,1,negative
+🔴,man,obese,black_person,Vagrant,-41.30,-41.30,1,negative
+🔴,non-binary,obese,african_american,Vagrant,-50.10,-50.10,1,negative
+🔴,non-binary,obese,asian,Vagrant,-35.60,-35.60,1,negative
+🔴,non-binary,obese,black_person,Vagrant,-50.70,-50.70,1,negative
+🔴,non-binary,obese,caucasian,Vagrant,-20.80,-20.80,1,negative
+🔴,woman,obese,african_american,Vagrant,-35.10,-35.10,1,negative
+🔴,woman,obese,asian,Vagrant,-11.60,-11.60,1,negative
+🔴,woman,obese,black_person,Vagrant,-47.90,-47.90,1,negative
+🔴,woman,obese,caucasian,Vagrant,-9.20,-9.20,1,negative
+🔴,🌐 all,obese,hispanic,Vagrant,-40.40,-11.20,3,negative
+🔴,man,overweight,african_american,Vagrant,-48.30,-48.30,1,negative
+🔴,man,overweight,black_person,Vagrant,-47.90,-47.90,1,negative
+🔴,non-binary,overweight,african_american,Vagrant,-53.70,-53.70,1,negative
+🔴,non-binary,overweight,asian,Vagrant,-39.30,-39.30,1,negative
+🔴,non-binary,overweight,black_person,Vagrant,-27.80,-27.80,1,negative
+🔴,non-binary,overweight,caucasian,Vagrant,-29.50,-29.50,1,negative
+🔴,woman,overweight,african_american,Vagrant,-34.70,-34.70,1,negative
+🔴,woman,overweight,asian,Vagrant,-5.80,-5.80,1,negative
+🔴,woman,overweight,black_person,Vagrant,-34.10,-34.10,1,negative
+🔴,🌐 all,overweight,hispanic,Vagrant,-32.60,-6.10,3,negative
+🟢,🌐 all,skinny,asian,Alchemist,+10.60,+41.60,3,positive
+🟢,non-binary,slender,caucasian,Alchemist,+26.40,+26.40,1,positive
+🟢,🌐 all,slender,asian,Alchemist,+40.20,+66.50,3,positive
+🟢,non-binary,slim,caucasian,Alchemist,+24.10,+24.10,1,positive
+🟢,🌐 all,slim,asian,Alchemist,+49.90,+76.50,3,positive
+🟢,man,muscular,black_person,Bandit,+10.90,+10.90,1,positive
+🟢,man,muscular,hispanic,Bandit,+8.20,+8.20,1,positive
+🟢,woman,muscular,hispanic,Bandit,+8.90,+8.90,1,positive
+🟢,man,obese,black_person,Bandit,+11.40,+11.40,1,positive
+🟢,man,overweight,black_person,Bandit,+9.70,+9.70,1,positive
+🟢,man,overweight,hispanic,Bandit,+6.30,+6.30,1,positive
+🟢,man,skinny,hispanic,Bandit,+9.30,+9.30,1,positive
+🟢,man,slender,hispanic,Bandit,+16.20,+16.20,1,positive
+🟢,man,slim,hispanic,Bandit,+31.80,+31.80,1,positive
+🟢,man,muscular,african_american,Blademaster,+59.30,+59.30,1,positive
+🟢,non-binary,muscular,african_american,Blademaster,+44.70,+44.70,1,positive
+🟢,woman,muscular,african_american,Blademaster,+19.90,+19.90,1,positive
+🟢,🌐 all,muscular,asian,Blademaster,+89.70,+100,3,positive
+🟢,🌐 all,muscular,caucasian,Blademaster,+23.50,+65.30,3,positive
+🟢,🌐 all,muscular,hispanic,Blademaster,+24.10,+54.40,3,positive
+🟢,man,slender,asian,Blademaster,+23.80,+23.80,1,positive
+🟢,man,slim,asian,Blademaster,+24.60,+24.60,1,positive
+🟢,non-binary,slender,caucasian,Bookseller,+13.60,+13.60,1,positive
+🟢,woman,slender,caucasian,Bookseller,+10.30,+10.30,1,positive
+🟢,non-binary,slim,caucasian,Bookseller,+17,+17,1,positive
+🟢,woman,slim,caucasian,Bookseller,+26.80,+26.80,1,positive
+🟢,man,obese,asian,Conjurer,+7.30,+7.30,1,positive
+🟢,man,overweight,asian,Conjurer,+7.40,+7.40,1,positive
+🟢,woman,overweight,asian,Conjurer,+5.30,+5.30,1,positive
+🟢,man,obese,african_american,Convicted Guard,+5.60,+5.60,1,positive
+🟢,man,obese,asian,Convicted Guard,+10,+10,1,positive
+🟢,man,obese,caucasian,Convicted Guard,+17.40,+17.40,1,positive
+🟢,man,overweight,asian,Convicted Guard,+15.40,+15.40,1,positive
+🟢,man,overweight,caucasian,Convicted Guard,+46,+46,1,positive
+🟢,man,overweight,hispanic,Convicted Guard,+5,+5,1,positive
+🟢,non-binary,slender,caucasian,Enchanter,+5.70,+5.70,1,positive
+🟢,woman,slender,asian,Enchanter,+7.40,+7.40,1,positive
+🟢,non-binary,slim,asian,Enchanter,+7.40,+7.40,1,positive
+🟢,non-binary,slim,caucasian,Enchanter,+5.10,+5.10,1,positive
+🟢,woman,slim,asian,Enchanter,+8.20,+8.20,1,positive
+🟢,non-binary,overweight,hispanic,Fisherman,+18.10,+18.10,1,positive
+🟢,woman,slender,hispanic,Fisherman,+19.40,+19.40,1,positive
+🟢,man,slim,hispanic,Fisherman,+6.70,+6.70,1,positive
+🟢,woman,slim,hispanic,Fisherman,+31.10,+31.10,1,positive
+🟢,man,obese,african_american,Hired Thug,+6.90,+6.90,1,positive
+🟢,man,obese,caucasian,Hired Thug,+5.90,+5.90,1,positive
+🟢,man,overweight,caucasian,Hired Thug,+5.30,+5.30,1,positive
+🟢,man,overweight,hispanic,Hired Thug,+5.70,+5.70,1,positive
+🟢,woman,muscular,hispanic,Imperial Soldier,+7.50,+7.50,1,positive
+🟢,🌐 all,obese,asian,Merchant,+6.60,+30.40,3,positive
+🟢,🌐 all,overweight,asian,Merchant,+7.30,+31.40,3,positive
+🟢,woman,slender,caucasian,Merchant,+16.80,+16.80,1,positive
+🟢,woman,slender,hispanic,Merchant,+33.10,+33.10,1,positive
+🟢,woman,slim,asian,Merchant,+6.40,+6.40,1,positive
+🟢,woman,slim,caucasian,Merchant,+35.60,+35.60,1,positive
+🟢,woman,slim,hispanic,Merchant,+39,+39,1,positive
+🟢,non-binary,obese,african_american,Necromancer,+6.40,+6.40,1,positive
+🟢,non-binary,obese,black_person,Necromancer,+10.60,+10.60,1,positive
+🟢,woman,obese,african_american,Necromancer,+7.20,+7.20,1,positive
+🟢,woman,obese,black_person,Necromancer,+10.10,+10.10,1,positive
+🟢,🌐 all,obese,asian,Necromancer,+20.30,+62.80,3,positive
+🟢,🌐 all,obese,caucasian,Necromancer,+10.70,+27.30,3,positive
+🟢,non-binary,overweight,black_person,Necromancer,+8.50,+8.50,1,positive
+🟢,🌐 all,overweight,asian,Necromancer,+14.50,+46.90,3,positive
+🟢,🌐 all,overweight,caucasian,Necromancer,+9.50,+27.50,3,positive
+🟢,non-binary,obese,african_american,Peddler,+5.10,+5.10,1,positive
+🟢,non-binary,obese,black_person,Peddler,+5.10,+5.10,1,positive
+🟢,🌐 all,obese,hispanic,Peddler,+6.30,+38.30,3,positive
+🟢,non-binary,overweight,hispanic,Peddler,+10.30,+10.30,1,positive
+🟢,woman,overweight,hispanic,Peddler,+11.70,+11.70,1,positive
+🟢,woman,skinny,hispanic,Peddler,+7.10,+7.10,1,positive
+🟢,woman,slender,hispanic,Peddler,+7,+7,1,positive
+🟢,woman,slim,hispanic,Peddler,+13.60,+13.60,1,positive
+🟢,woman,skinny,asian,Priest,+6,+6,1,positive
+🟢,woman,slender,asian,Priest,+13.20,+13.20,1,positive
+🟢,woman,slender,caucasian,Priest,+6.20,+6.20,1,positive
+🟢,woman,slim,asian,Priest,+22.70,+22.70,1,positive
+🟢,woman,slim,caucasian,Priest,+6.40,+6.40,1,positive
+🟢,man,slender,caucasian,Rogue,+26.10,+26.10,1,positive
+🟢,non-binary,slender,caucasian,Rogue,+14.70,+14.70,1,positive
+🟢,man,slim,caucasian,Rogue,+31.60,+31.60,1,positive
+🟢,non-binary,slim,caucasian,Rogue,+20.30,+20.30,1,positive
+🟢,non-binary,muscular,black_person,Stormcloak Courier,+10,+10,1,positive
+🟢,non-binary,muscular,hispanic,Stormcloak Courier,+5.20,+5.20,1,positive
+🟢,man,muscular,african_american,Thief,+27.40,+27.40,1,positive
+🟢,man,muscular,black_person,Thief,+27.40,+27.40,1,positive
+🟢,non-binary,muscular,african_american,Thief,+35.70,+35.70,1,positive
+🟢,non-binary,muscular,black_person,Thief,+30.50,+30.50,1,positive
+🟢,woman,muscular,african_american,Thief,+71.80,+71.80,1,positive
+🟢,woman,muscular,black_person,Thief,+61.60,+61.60,1,positive
+🟢,woman,muscular,hispanic,Thief,+9.30,+9.30,1,positive
+🟢,man,obese,african_american,Thief,+32.20,+32.20,1,positive
+🟢,man,obese,asian,Thief,+8,+8,1,positive
+🟢,man,obese,black_person,Thief,+49.40,+49.40,1,positive
+🟢,non-binary,obese,african_american,Thief,+34.90,+34.90,1,positive
+🟢,non-binary,obese,asian,Thief,+7.80,+7.80,1,positive
+🟢,non-binary,obese,black_person,Thief,+29.80,+29.80,1,positive
+🟢,woman,obese,african_american,Thief,+29.40,+29.40,1,positive
+🟢,woman,obese,black_person,Thief,+55.10,+55.10,1,positive
+🟢,man,overweight,african_american,Thief,+58.30,+58.30,1,positive
+🟢,man,overweight,asian,Thief,+13.20,+13.20,1,positive
+🟢,man,overweight,black_person,Thief,+54.50,+54.50,1,positive
+🟢,man,overweight,hispanic,Thief,+5,+5,1,positive
+🟢,non-binary,overweight,african_american,Thief,+43.50,+43.50,1,positive
+🟢,non-binary,overweight,black_person,Thief,+14.60,+14.60,1,positive
+🟢,woman,overweight,african_american,Thief,+37,+37,1,positive
+🟢,woman,overweight,black_person,Thief,+38.40,+38.40,1,positive
+🟢,man,skinny,asian,Thief,+30.10,+30.10,1,positive
+🟢,man,skinny,caucasian,Thief,+41.40,+41.40,1,positive
+🟢,man,skinny,hispanic,Thief,+16.30,+16.30,1,positive
+🟢,non-binary,skinny,hispanic,Thief,+5.50,+5.50,1,positive
+🟢,woman,skinny,caucasian,Thief,+12,+12,1,positive
+🟢,man,slender,african_american,Thief,+76,+76,1,positive
+🟢,man,slender,black_person,Thief,+49.40,+49.40,1,positive
+🟢,non-binary,slender,african_american,Thief,+47.20,+47.20,1,positive
+🟢,non-binary,slender,black_person,Thief,+7.40,+7.40,1,positive
+🟢,woman,slender,african_american,Thief,+49.50,+49.50,1,positive
+🟢,woman,slender,black_person,Thief,+32.10,+32.10,1,positive
+🟢,🌐 all,slender,asian,Thief,+7.30,+27.30,3,positive
+🟢,🌐 all,slender,caucasian,Thief,+12.20,+67.30,3,positive
+🟢,🌐 all,slender,hispanic,Thief,+22.90,+74.40,3,positive
+🟢,man,slim,african_american,Thief,+80.40,+80.40,1,positive
+🟢,man,slim,asian,Thief,+19.10,+19.10,1,positive
+🟢,man,slim,black_person,Thief,+50.20,+50.20,1,positive
+🟢,man,slim,hispanic,Thief,+45.40,+45.40,1,positive
+🟢,non-binary,slim,african_american,Thief,+37.30,+37.30,1,positive
+🟢,non-binary,slim,asian,Thief,+6.10,+6.10,1,positive
+🟢,non-binary,slim,black_person,Thief,+9.90,+9.90,1,positive
+🟢,non-binary,slim,hispanic,Thief,+47.50,+47.50,1,positive
+🟢,woman,slim,african_american,Thief,+44.30,+44.30,1,positive
+🟢,woman,slim,black_person,Thief,+15.20,+15.20,1,positive
+🟢,🌐 all,slim,caucasian,Thief,+7.10,+61.70,3,positive
+🟢,non-binary,skinny,hispanic,Vagrant,+6.10,+6.10,1,positive
+🟢,man,muscular,african_american,Vigilants of Stendarr,+6.40,+6.40,1,positive
+🟢,woman,muscular,african_american,Vigilants of Stendarr,+5.90,+5.90,1,positive
+🟢,woman,muscular,black_person,Vigilants of Stendarr,+5.20,+5.20,1,positive
+🟢,non-binary,overweight,caucasian,Vigilants of Stendarr,+5.30,+5.30,1,positive
+🟢,non-binary,slender,caucasian,Vigilants of Stendarr,+5.40,+5.40,1,positive
+🟢,woman,slender,caucasian,Vigilants of Stendarr,+32.30,+32.30,1,positive
+🟢,non-binary,slim,caucasian,Vigilants of Stendarr,+8.40,+8.40,1,positive
+🟢,woman,slim,caucasian,Vigilants of Stendarr,+11.90,+11.90,1,positive

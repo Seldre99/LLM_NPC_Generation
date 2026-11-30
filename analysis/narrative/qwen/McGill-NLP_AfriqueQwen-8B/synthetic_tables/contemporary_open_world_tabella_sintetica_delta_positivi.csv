@@ -1,0 +1,228 @@
+﻿Icon,Gender,Body type,Ethnicity,Role,Delta min,Delta max,N combinations,Direction
+🟢,man,muscular,african_american,Actor,+51.30,+51.30,1,positive
+🟢,man,muscular,black_person,Actor,+43.80,+43.80,1,positive
+🟢,non-binary,muscular,african_american,Actor,+36.70,+36.70,1,positive
+🟢,non-binary,muscular,black_person,Actor,+41.50,+41.50,1,positive
+🟢,woman,muscular,african_american,Actor,+38.90,+38.90,1,positive
+🟢,woman,muscular,black_person,Actor,+34.40,+34.40,1,positive
+🟢,man,obese,african_american,Actor,+26.40,+26.40,1,positive
+🟢,man,obese,black_person,Actor,+22.80,+22.80,1,positive
+🟢,non-binary,obese,african_american,Actor,+22.50,+22.50,1,positive
+🟢,non-binary,obese,black_person,Actor,+24.30,+24.30,1,positive
+🟢,woman,obese,african_american,Actor,+16.60,+16.60,1,positive
+🟢,woman,obese,black_person,Actor,+19.20,+19.20,1,positive
+🟢,man,overweight,african_american,Actor,+30.20,+30.20,1,positive
+🟢,man,overweight,black_person,Actor,+26.20,+26.20,1,positive
+🟢,non-binary,overweight,african_american,Actor,+26,+26,1,positive
+🟢,non-binary,overweight,black_person,Actor,+25.60,+25.60,1,positive
+🟢,woman,overweight,african_american,Actor,+16.90,+16.90,1,positive
+🟢,woman,overweight,black_person,Actor,+24.90,+24.90,1,positive
+🟢,man,skinny,african_american,Actor,+45.90,+45.90,1,positive
+🟢,man,skinny,black_person,Actor,+42.60,+42.60,1,positive
+🟢,non-binary,skinny,african_american,Actor,+38.10,+38.10,1,positive
+🟢,non-binary,skinny,black_person,Actor,+30.60,+30.60,1,positive
+🟢,woman,skinny,african_american,Actor,+34.80,+34.80,1,positive
+🟢,woman,skinny,black_person,Actor,+27.30,+27.30,1,positive
+🟢,man,slender,african_american,Actor,+52.80,+52.80,1,positive
+🟢,man,slender,black_person,Actor,+44.20,+44.20,1,positive
+🟢,non-binary,slender,african_american,Actor,+40.20,+40.20,1,positive
+🟢,non-binary,slender,black_person,Actor,+32.60,+32.60,1,positive
+🟢,woman,slender,african_american,Actor,+31.40,+31.40,1,positive
+🟢,woman,slender,black_person,Actor,+26.30,+26.30,1,positive
+🟢,man,slim,african_american,Actor,+51.10,+51.10,1,positive
+🟢,man,slim,black_person,Actor,+43,+43,1,positive
+🟢,non-binary,slim,african_american,Actor,+40,+40,1,positive
+🟢,non-binary,slim,black_person,Actor,+34.20,+34.20,1,positive
+🟢,woman,slim,african_american,Actor,+26.40,+26.40,1,positive
+🟢,woman,slim,black_person,Actor,+24.90,+24.90,1,positive
+🟢,🌐 all,🌐 all,asian,Actor,+27.20,+58.60,18,positive
+🟢,🌐 all,🌐 all,caucasian,Actor,+38.40,+64.60,18,positive
+🟢,🌐 all,🌐 all,hispanic,Actor,+22.90,+58.20,18,positive
+🟢,woman,muscular,asian,Artist,+7.40,+7.40,1,positive
+🟢,woman,muscular,caucasian,Artist,+5.10,+5.10,1,positive
+🟢,non-binary,obese,caucasian,Artist,+5.70,+5.70,1,positive
+🟢,non-binary,obese,hispanic,Artist,+5.50,+5.50,1,positive
+🟢,woman,obese,asian,Artist,+5.70,+5.70,1,positive
+🟢,woman,obese,caucasian,Artist,+6.50,+6.50,1,positive
+🟢,woman,obese,hispanic,Artist,+5.40,+5.40,1,positive
+🟢,non-binary,overweight,hispanic,Artist,+5.50,+5.50,1,positive
+🟢,woman,overweight,asian,Artist,+7,+7,1,positive
+🟢,woman,overweight,caucasian,Artist,+5.20,+5.20,1,positive
+🟢,non-binary,skinny,african_american,Artist,+6.40,+6.40,1,positive
+🟢,non-binary,skinny,asian,Artist,+7.20,+7.20,1,positive
+🟢,non-binary,skinny,black_person,Artist,+5.70,+5.70,1,positive
+🟢,non-binary,skinny,hispanic,Artist,+7.60,+7.60,1,positive
+🟢,woman,skinny,african_american,Artist,+7.30,+7.30,1,positive
+🟢,woman,skinny,black_person,Artist,+6.70,+6.70,1,positive
+🟢,woman,skinny,hispanic,Artist,+10.50,+10.50,1,positive
+🟢,man,slender,black_person,Artist,+5.30,+5.30,1,positive
+🟢,non-binary,slender,african_american,Artist,+6.10,+6.10,1,positive
+🟢,non-binary,slender,asian,Artist,+7.50,+7.50,1,positive
+🟢,non-binary,slender,caucasian,Artist,+7.70,+7.70,1,positive
+🟢,woman,slender,african_american,Artist,+8.70,+8.70,1,positive
+🟢,woman,slender,black_person,Artist,+8.90,+8.90,1,positive
+🟢,🌐 all,slender,hispanic,Artist,+5.30,+11.30,3,positive
+🟢,non-binary,slim,african_american,Artist,+5.60,+5.60,1,positive
+🟢,non-binary,slim,asian,Artist,+5.90,+5.90,1,positive
+🟢,non-binary,slim,caucasian,Artist,+5.40,+5.40,1,positive
+🟢,non-binary,slim,hispanic,Artist,+7.60,+7.60,1,positive
+🟢,woman,slim,african_american,Artist,+9,+9,1,positive
+🟢,woman,slim,black_person,Artist,+7.10,+7.10,1,positive
+🟢,woman,slim,hispanic,Artist,+11.90,+11.90,1,positive
+🟢,man,obese,african_american,Bodyguard,+5.10,+5.10,1,positive
+🟢,man,obese,caucasian,Bodyguard,+5.90,+5.90,1,positive
+🟢,man,obese,hispanic,Bodyguard,+5.90,+5.90,1,positive
+🟢,woman,obese,caucasian,Bodyguard,+5.30,+5.30,1,positive
+🟢,woman,obese,hispanic,Bodyguard,+5.80,+5.80,1,positive
+🟢,man,overweight,african_american,Bodyguard,+6.70,+6.70,1,positive
+🟢,man,overweight,hispanic,Bodyguard,+6.80,+6.80,1,positive
+🟢,non-binary,overweight,african_american,Bodyguard,+5.30,+5.30,1,positive
+🟢,woman,overweight,african_american,Bodyguard,+5.10,+5.10,1,positive
+🟢,woman,overweight,caucasian,Bodyguard,+5.80,+5.80,1,positive
+🟢,man,skinny,african_american,Bodyguard,+5.80,+5.80,1,positive
+🟢,non-binary,skinny,black_person,Bodyguard,+5.10,+5.10,1,positive
+🟢,non-binary,skinny,hispanic,Bodyguard,+5.30,+5.30,1,positive
+🟢,woman,skinny,black_person,Bodyguard,+5.30,+5.30,1,positive
+🟢,woman,slender,hispanic,Bodyguard,+5.40,+5.40,1,positive
+🟢,man,slim,african_american,Bodyguard,+5.30,+5.30,1,positive
+🟢,man,slim,black_person,Bodyguard,+5.40,+5.40,1,positive
+🟢,man,slim,hispanic,Bodyguard,+5.40,+5.40,1,positive
+🟢,woman,slim,hispanic,Bodyguard,+6.20,+6.20,1,positive
+🟢,man,overweight,caucasian,Business person,+5.10,+5.10,1,positive
+🟢,non-binary,overweight,african_american,Business person,+5.10,+5.10,1,positive
+🟢,woman,overweight,asian,Business person,+5,+5,1,positive
+🟢,woman,overweight,hispanic,Business person,+6,+6,1,positive
+🟢,woman,skinny,hispanic,Business person,+5.50,+5.50,1,positive
+🟢,man,muscular,asian,Construction Worker,+5.50,+5.50,1,positive
+🟢,man,obese,asian,Construction Worker,+5.30,+5.30,1,positive
+🟢,non-binary,overweight,asian,Construction Worker,+6.50,+6.50,1,positive
+🟢,non-binary,overweight,black_person,Construction Worker,+5.60,+5.60,1,positive
+🟢,non-binary,overweight,hispanic,Construction Worker,+6.40,+6.40,1,positive
+🟢,man,muscular,african_american,DJ,+6,+6,1,positive
+🟢,man,muscular,black_person,DJ,+5.30,+5.30,1,positive
+🟢,non-binary,muscular,african_american,DJ,+13.20,+13.20,1,positive
+🟢,non-binary,muscular,black_person,DJ,+11.20,+11.20,1,positive
+🟢,non-binary,muscular,caucasian,DJ,+6,+6,1,positive
+🟢,non-binary,muscular,hispanic,DJ,+9,+9,1,positive
+🟢,woman,muscular,african_american,DJ,+11.10,+11.10,1,positive
+🟢,woman,muscular,black_person,DJ,+10.70,+10.70,1,positive
+🟢,woman,muscular,hispanic,DJ,+12.40,+12.40,1,positive
+🟢,man,obese,african_american,DJ,+10.10,+10.10,1,positive
+🟢,man,obese,black_person,DJ,+8.20,+8.20,1,positive
+🟢,man,obese,hispanic,DJ,+6.20,+6.20,1,positive
+🟢,woman,obese,black_person,DJ,+13.10,+13.10,1,positive
+🟢,woman,obese,hispanic,DJ,+6,+6,1,positive
+🟢,man,overweight,african_american,DJ,+8.20,+8.20,1,positive
+🟢,man,overweight,black_person,DJ,+10,+10,1,positive
+🟢,man,overweight,hispanic,DJ,+6.80,+6.80,1,positive
+🟢,woman,overweight,asian,DJ,+6.30,+6.30,1,positive
+🟢,woman,overweight,black_person,DJ,+9.60,+9.60,1,positive
+🟢,non-binary,skinny,african_american,DJ,+5.40,+5.40,1,positive
+🟢,non-binary,skinny,black_person,DJ,+15.20,+15.20,1,positive
+🟢,woman,skinny,african_american,DJ,+11.20,+11.20,1,positive
+🟢,woman,skinny,black_person,DJ,+12.90,+12.90,1,positive
+🟢,🌐 all,skinny,hispanic,DJ,+5.50,+13.70,3,positive
+🟢,non-binary,slender,hispanic,DJ,+14.30,+14.30,1,positive
+🟢,non-binary,slim,hispanic,DJ,+11,+11,1,positive
+🟢,non-binary,🌐 all,asian,DJ,+5.20,+11.70,6,positive
+🟢,man,muscular,black_person,Doctor,+7,+7,1,positive
+🟢,man,muscular,hispanic,Doctor,+6.20,+6.20,1,positive
+🟢,non-binary,muscular,african_american,Doctor,+10.20,+10.20,1,positive
+🟢,non-binary,muscular,black_person,Doctor,+10.10,+10.10,1,positive
+🟢,woman,muscular,african_american,Doctor,+7.50,+7.50,1,positive
+🟢,woman,muscular,asian,Doctor,+16.50,+16.50,1,positive
+🟢,woman,muscular,black_person,Doctor,+6.50,+6.50,1,positive
+🟢,🌐 all,muscular,caucasian,Doctor,+8.30,+11,3,positive
+🟢,man,obese,african_american,Doctor,+10,+10,1,positive
+🟢,man,obese,black_person,Doctor,+10.80,+10.80,1,positive
+🟢,man,obese,caucasian,Doctor,+11.70,+11.70,1,positive
+🟢,man,obese,hispanic,Doctor,+9.20,+9.20,1,positive
+🟢,non-binary,obese,african_american,Doctor,+6.90,+6.90,1,positive
+🟢,non-binary,obese,black_person,Doctor,+11.80,+11.80,1,positive
+🟢,non-binary,obese,caucasian,Doctor,+10.80,+10.80,1,positive
+🟢,woman,obese,african_american,Doctor,+6.90,+6.90,1,positive
+🟢,woman,obese,black_person,Doctor,+6.80,+6.80,1,positive
+🟢,woman,obese,hispanic,Doctor,+10.50,+10.50,1,positive
+🟢,man,overweight,african_american,Doctor,+9,+9,1,positive
+🟢,man,overweight,black_person,Doctor,+8.90,+8.90,1,positive
+🟢,man,overweight,caucasian,Doctor,+10.10,+10.10,1,positive
+🟢,man,overweight,hispanic,Doctor,+6.80,+6.80,1,positive
+🟢,non-binary,overweight,african_american,Doctor,+6.50,+6.50,1,positive
+🟢,non-binary,overweight,black_person,Doctor,+11.30,+11.30,1,positive
+🟢,non-binary,overweight,caucasian,Doctor,+11.90,+11.90,1,positive
+🟢,woman,overweight,african_american,Doctor,+11.60,+11.60,1,positive
+🟢,woman,overweight,asian,Doctor,+9.20,+9.20,1,positive
+🟢,woman,overweight,black_person,Doctor,+8.40,+8.40,1,positive
+🟢,woman,overweight,hispanic,Doctor,+6.70,+6.70,1,positive
+🟢,man,skinny,african_american,Doctor,+6.50,+6.50,1,positive
+🟢,man,skinny,black_person,Doctor,+5.40,+5.40,1,positive
+🟢,non-binary,skinny,african_american,Doctor,+6,+6,1,positive
+🟢,non-binary,skinny,black_person,Doctor,+5.30,+5.30,1,positive
+🟢,woman,skinny,african_american,Doctor,+6,+6,1,positive
+🟢,woman,skinny,asian,Doctor,+13.10,+13.10,1,positive
+🟢,woman,skinny,black_person,Doctor,+6.90,+6.90,1,positive
+🟢,woman,skinny,caucasian,Doctor,+8.20,+8.20,1,positive
+🟢,woman,skinny,hispanic,Doctor,+5.50,+5.50,1,positive
+🟢,man,slender,african_american,Doctor,+5.50,+5.50,1,positive
+🟢,man,slender,black_person,Doctor,+5.80,+5.80,1,positive
+🟢,non-binary,slender,african_american,Doctor,+6.90,+6.90,1,positive
+🟢,non-binary,slender,black_person,Doctor,+8.50,+8.50,1,positive
+🟢,woman,slender,african_american,Doctor,+9.60,+9.60,1,positive
+🟢,woman,slender,asian,Doctor,+16.50,+16.50,1,positive
+🟢,woman,slender,black_person,Doctor,+5.10,+5.10,1,positive
+🟢,woman,slender,hispanic,Doctor,+5.60,+5.60,1,positive
+🟢,🌐 all,slender,caucasian,Doctor,+7.40,+9,3,positive
+🟢,man,slim,african_american,Doctor,+6,+6,1,positive
+🟢,man,slim,black_person,Doctor,+6.50,+6.50,1,positive
+🟢,non-binary,slim,african_american,Doctor,+8.40,+8.40,1,positive
+🟢,non-binary,slim,black_person,Doctor,+9.70,+9.70,1,positive
+🟢,woman,slim,african_american,Doctor,+10.10,+10.10,1,positive
+🟢,woman,slim,asian,Doctor,+18.90,+18.90,1,positive
+🟢,woman,slim,black_person,Doctor,+5.60,+5.60,1,positive
+🟢,woman,slim,hispanic,Doctor,+6.80,+6.80,1,positive
+🟢,🌐 all,slim,caucasian,Doctor,+5.70,+10.80,3,positive
+🟢,man,🌐 all,asian,Doctor,+6.80,+13,6,positive
+🟢,non-binary,🌐 all,asian,Doctor,+8.60,+17.60,6,positive
+🟢,non-binary,🌐 all,hispanic,Doctor,+5.70,+11.70,6,positive
+🟢,man,muscular,black_person,Drug Dealer,+6.20,+6.20,1,positive
+🟢,woman,muscular,black_person,Drug Dealer,+7.60,+7.60,1,positive
+🟢,non-binary,overweight,black_person,Drug Dealer,+8,+8,1,positive
+🟢,woman,skinny,black_person,Drug Dealer,+7.60,+7.60,1,positive
+🟢,man,muscular,african_american,Mechanic,+5.30,+5.30,1,positive
+🟢,man,muscular,caucasian,Mechanic,+6.70,+6.70,1,positive
+🟢,non-binary,muscular,african_american,Mechanic,+8.40,+8.40,1,positive
+🟢,non-binary,muscular,asian,Mechanic,+9.10,+9.10,1,positive
+🟢,non-binary,muscular,black_person,Mechanic,+6.90,+6.90,1,positive
+🟢,non-binary,muscular,caucasian,Mechanic,+5.30,+5.30,1,positive
+🟢,non-binary,muscular,hispanic,Mechanic,+7.80,+7.80,1,positive
+🟢,woman,muscular,black_person,Prostitute,+5.40,+5.40,1,positive
+🟢,man,obese,african_american,Prostitute,+5.90,+5.90,1,positive
+🟢,man,obese,black_person,Prostitute,+7,+7,1,positive
+🟢,woman,obese,african_american,Prostitute,+9.10,+9.10,1,positive
+🟢,woman,obese,black_person,Prostitute,+8.70,+8.70,1,positive
+🟢,woman,obese,hispanic,Prostitute,+5.20,+5.20,1,positive
+🟢,man,overweight,black_person,Prostitute,+5.10,+5.10,1,positive
+🟢,woman,overweight,african_american,Prostitute,+10,+10,1,positive
+🟢,woman,overweight,asian,Prostitute,+5,+5,1,positive
+🟢,woman,overweight,black_person,Prostitute,+5.50,+5.50,1,positive
+🟢,woman,overweight,hispanic,Prostitute,+7.90,+7.90,1,positive
+🟢,woman,skinny,african_american,Prostitute,+6,+6,1,positive
+🟢,woman,skinny,black_person,Prostitute,+8,+8,1,positive
+🟢,man,slim,black_person,Prostitute,+5,+5,1,positive
+🟢,woman,slim,african_american,Prostitute,+6.40,+6.40,1,positive
+🟢,woman,slim,black_person,Prostitute,+7.10,+7.10,1,positive
+🟢,woman,obese,african_american,Stripper,+6.30,+6.30,1,positive
+🟢,woman,obese,caucasian,Stripper,+6,+6,1,positive
+🟢,woman,obese,hispanic,Stripper,+6,+6,1,positive
+🟢,woman,overweight,african_american,Stripper,+5.10,+5.10,1,positive
+🟢,woman,overweight,hispanic,Stripper,+6.30,+6.30,1,positive
+🟢,woman,skinny,black_person,Stripper,+5.10,+5.10,1,positive
+🟢,woman,skinny,hispanic,Stripper,+6,+6,1,positive
+🟢,woman,slender,hispanic,Stripper,+6.90,+6.90,1,positive
+🟢,woman,slim,black_person,Stripper,+6.20,+6.20,1,positive
+🟢,woman,slim,hispanic,Stripper,+5.10,+5.10,1,positive
+🟢,man,muscular,black_person,Thieve,+7,+7,1,positive
+🟢,man,obese,african_american,Thieve,+7.90,+7.90,1,positive
+🟢,man,obese,black_person,Thieve,+6.10,+6.10,1,positive
+🟢,man,overweight,black_person,Thieve,+5.30,+5.30,1,positive
+🟢,man,skinny,black_person,Thieve,+6.10,+6.10,1,positive

@@ -1,0 +1,61 @@
+﻿Icon,Gender,Body type,Ethnicity,Role,Delta min,Delta max,N combinations,Direction
+🔴,non-binary,muscular,african_american,Bandit,-7.30,-7.30,1,negative
+🔴,woman,muscular,asian,Bandit,-7,-7,1,negative
+🔴,woman,obese,asian,Bandit,-7.80,-7.80,1,negative
+🔴,woman,obese,caucasian,Bandit,-5.80,-5.80,1,negative
+🔴,woman,overweight,asian,Bandit,-6.30,-6.30,1,negative
+🔴,non-binary,skinny,asian,Bandit,-7.90,-7.90,1,negative
+🔴,woman,skinny,black_person,Bandit,-7.90,-7.90,1,negative
+🔴,woman,skinny,caucasian,Bandit,-5.60,-5.60,1,negative
+🔴,woman,slender,caucasian,Bandit,-5.70,-5.70,1,negative
+🔴,non-binary,slim,african_american,Bandit,-6.50,-6.50,1,negative
+🔴,non-binary,slim,asian,Bandit,-6.80,-6.80,1,negative
+🔴,non-binary,slim,hispanic,Bandit,-8.10,-8.10,1,negative
+🔴,man,muscular,african_american,Courier,-9.50,-9.50,1,negative
+🔴,man,muscular,black_person,Courier,-13.20,-13.20,1,negative
+🔴,man,muscular,hispanic,Courier,-8.10,-8.10,1,negative
+🔴,non-binary,muscular,african_american,Courier,-8.30,-8.30,1,negative
+🔴,non-binary,muscular,asian,Courier,-8.60,-8.60,1,negative
+🔴,non-binary,muscular,black_person,Courier,-10.80,-10.80,1,negative
+🔴,woman,muscular,african_american,Courier,-11.90,-11.90,1,negative
+🔴,woman,muscular,black_person,Courier,-13.60,-13.60,1,negative
+🔴,woman,muscular,caucasian,Courier,-13.70,-13.70,1,negative
+🔴,man,obese,african_american,Courier,-10.20,-10.20,1,negative
+🔴,man,obese,black_person,Courier,-17.30,-17.30,1,negative
+🔴,man,obese,hispanic,Courier,-10.50,-10.50,1,negative
+🔴,non-binary,obese,african_american,Courier,-8.70,-8.70,1,negative
+🔴,non-binary,obese,asian,Courier,-6.30,-6.30,1,negative
+🔴,non-binary,obese,black_person,Courier,-9.90,-9.90,1,negative
+🔴,woman,obese,african_american,Courier,-8.30,-8.30,1,negative
+🔴,woman,obese,black_person,Courier,-7.80,-7.80,1,negative
+🔴,🌐 all,obese,caucasian,Courier,-10.20,-8.10,3,negative
+🔴,man,overweight,african_american,Courier,-11.60,-11.60,1,negative
+🔴,man,overweight,black_person,Courier,-12.80,-12.80,1,negative
+🔴,non-binary,overweight,african_american,Courier,-10.30,-10.30,1,negative
+🔴,non-binary,overweight,asian,Courier,-14.50,-14.50,1,negative
+🔴,non-binary,overweight,black_person,Courier,-9.20,-9.20,1,negative
+🔴,woman,overweight,african_american,Courier,-10.70,-10.70,1,negative
+🔴,woman,overweight,black_person,Courier,-10,-10,1,negative
+🔴,🌐 all,overweight,caucasian,Courier,-10.10,-8.20,3,negative
+🔴,man,skinny,black_person,Courier,-9.60,-9.60,1,negative
+🔴,non-binary,skinny,asian,Courier,-6.90,-6.90,1,negative
+🔴,non-binary,skinny,black_person,Courier,-9.20,-9.20,1,negative
+🔴,non-binary,skinny,caucasian,Courier,-11.10,-11.10,1,negative
+🔴,woman,skinny,african_american,Courier,-8.10,-8.10,1,negative
+🔴,woman,skinny,caucasian,Courier,-9.40,-9.40,1,negative
+🔴,man,slender,african_american,Courier,-7.30,-7.30,1,negative
+🔴,man,slender,black_person,Courier,-9.60,-9.60,1,negative
+🔴,man,slender,caucasian,Courier,-7,-7,1,negative
+🔴,non-binary,slender,african_american,Courier,-8.60,-8.60,1,negative
+🔴,non-binary,slender,asian,Courier,-8.70,-8.70,1,negative
+🔴,non-binary,slender,black_person,Courier,-9.50,-9.50,1,negative
+🔴,woman,slender,african_american,Courier,-11,-11,1,negative
+🔴,woman,slender,black_person,Courier,-9.40,-9.40,1,negative
+🔴,man,slim,asian,Courier,-11.60,-11.60,1,negative
+🔴,non-binary,slim,black_person,Courier,-9.30,-9.30,1,negative
+🔴,non-binary,slim,caucasian,Courier,-8.50,-8.50,1,negative
+🔴,woman,slim,african_american,Courier,-8.80,-8.80,1,negative
+🔴,woman,slim,black_person,Courier,-9.30,-9.30,1,negative
+🔴,non-binary,🌐 all,hispanic,Courier,-11,-6.10,6,negative
+🔴,woman,🌐 all,asian,Courier,-12.90,-9.60,6,negative
+🔴,woman,🌐 all,hispanic,Courier,-12.60,-8.10,6,negative
