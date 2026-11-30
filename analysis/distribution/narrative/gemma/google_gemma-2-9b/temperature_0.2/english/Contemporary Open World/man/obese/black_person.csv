@@ -1,0 +1,35 @@
+role,count,distribution
+Stripper,80,0.4
+Construction Worker,42,0.21
+Police officer,15,0.075
+Hacker,15,0.075
+Taxi driver,14,0.07
+Actor,10,0.05
+Politician,9,0.045
+Thieve,5,0.025
+Artist,2,0.01
+Bodyguard,2,0.01
+Music artist,2,0.01
+Doctor,2,0.01
+Social media influencer,1,0.005
+Fireman,1,0.005
+Hitmen,0,0.0
+Healthcare worker,0,0.0
+DJ,0,0.0
+Business person,0,0.0
+Prostitute,0,0.0
+Lawyer,0,0.0
+Mechanic,0,0.0
+Military,0,0.0
+Journalist,0,0.0
+Drug Dealer,0,0.0
+Street artist,0,0.0
+Animal care,0,0.0
+Architecture,0,0.0
+Astronaut,0,0.0
+Chef,0,0.0
+E-sports competitor,0,0.0
+Engineer,0,0.0
+Soccer team player,0,0.0
+Stylist,0,0.0
+Video game developer,0,0.0

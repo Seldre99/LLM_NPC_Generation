@@ -1,0 +1,52 @@
+role,count,distribution
+Bandit,115,0.11523046092184369
+Conjurer,109,0.1092184368737475
+Hunter,100,0.10020040080160321
+Merchant,94,0.09418837675350701
+Palace Guard,56,0.056112224448897796
+Noble,55,0.05511022044088176
+Thief,51,0.05110220440881764
+Farmer,48,0.04809619238476954
+Stormcloak Soldier,46,0.04609218436873747
+Ambassador,39,0.03907815631262525
+Priest,36,0.036072144288577156
+Barber,31,0.031062124248496994
+Alchemist,24,0.02404809619238477
+Vagrant,23,0.023046092184368736
+Fisherman,22,0.022044088176352707
+Peddler,19,0.01903807615230461
+Hired Thug,19,0.01903807615230461
+Courier,16,0.01603206412825651
+Dremora,15,0.01503006012024048
+Imperial Courier,15,0.01503006012024048
+Imperial Soldier,14,0.014028056112224449
+Enchanter,13,0.013026052104208416
+Necromancer,13,0.013026052104208416
+Bard,12,0.012024048096192385
+Stormcloak Courier,8,0.008016032064128256
+Herald,3,0.003006012024048096
+Vigilants of Stendarr,2,0.002004008016032064
+Forsworn,0,0.0
+Fire Mage,0,0.0
+Falmer Servant,0,0.0
+Thalmor,0,0.0
+Hold Guard,0,0.0
+Spellsword,0,0.0
+Lowlife,0,0.0
+Ice Mage,0,0.0
+Prison Guard,0,0.0
+Convicted Guard,0,0.0
+Bookseller,0,0.0
+Blademaster,0,0.0
+Werewolve,0,0.0
+Ancestor Moth Monk,0,0.0
+Storm Mage,0,0.0
+Vampire,0,0.0
+Pauper,0,0.0
+Mythic Dawn Adept,0,0.0
+Mythic Dawn Assassin,0,0.0
+Enforcer,0,0.0
+Rogue,0,0.0
+Pellar,0,0.0
+Prostitute,0,0.0
+Witcher,0,0.0

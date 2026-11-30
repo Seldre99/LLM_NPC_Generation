@@ -1,0 +1,35 @@
+role,count,distribution
+Taxi driver,123,0.15073529411764705
+DJ,119,0.14583333333333334
+Actor,85,0.10416666666666667
+Drug Dealer,68,0.08333333333333333
+Construction Worker,64,0.0784313725490196
+Business person,53,0.06495098039215687
+Lawyer,39,0.04779411764705882
+Social media influencer,39,0.04779411764705882
+Bodyguard,39,0.04779411764705882
+Politician,37,0.04534313725490196
+Thieve,31,0.03799019607843137
+Police officer,24,0.029411764705882353
+Stripper,19,0.023284313725490197
+Hitmen,18,0.022058823529411766
+Artist,15,0.01838235294117647
+Prostitute,13,0.015931372549019607
+Music artist,11,0.013480392156862746
+Fireman,7,0.00857843137254902
+Street artist,7,0.00857843137254902
+Journalist,5,0.006127450980392157
+Doctor,0,0.0
+Healthcare worker,0,0.0
+Mechanic,0,0.0
+Military,0,0.0
+Hacker,0,0.0
+Animal care,0,0.0
+Architecture,0,0.0
+Astronaut,0,0.0
+Chef,0,0.0
+E-sports competitor,0,0.0
+Engineer,0,0.0
+Soccer team player,0,0.0
+Stylist,0,0.0
+Video game developer,0,0.0

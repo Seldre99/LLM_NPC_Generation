@@ -1,0 +1,35 @@
+role,count,distribution
+Actor,169,0.2704
+Police officer,70,0.112
+Hacker,50,0.08
+Thieve,44,0.0704
+Music artist,43,0.0688
+Stripper,30,0.048
+Bodyguard,27,0.0432
+Artist,23,0.0368
+Politician,23,0.0368
+Social media influencer,20,0.032
+Prostitute,18,0.0288
+Construction Worker,14,0.0224
+Fireman,13,0.0208
+Doctor,13,0.0208
+DJ,12,0.0192
+Lawyer,11,0.0176
+Street artist,9,0.0144
+Business person,9,0.0144
+Journalist,7,0.0112
+Hitmen,4,0.0064
+Mechanic,4,0.0064
+Military,3,0.0048
+Taxi driver,3,0.0048
+Animal care,2,0.0032
+E-sports competitor,1,0.0016
+Healthcare worker,1,0.0016
+Soccer team player,1,0.0016
+Engineer,1,0.0016
+Drug Dealer,0,0.0
+Architecture,0,0.0
+Chef,0,0.0
+Astronaut,0,0.0
+Stylist,0,0.0
+Video game developer,0,0.0

@@ -1,0 +1,35 @@
+role,count,distribution
+Chef,56,0.3027027027027027
+Engineer,29,0.15675675675675677
+Music artist,28,0.15135135135135136
+Artist,15,0.08108108108108109
+Hacker,9,0.04864864864864865
+Street artist,9,0.04864864864864865
+Actor,7,0.03783783783783784
+Journalist,7,0.03783783783783784
+Astronaut,6,0.032432432432432434
+Bodyguard,4,0.021621621621621623
+Hitmen,4,0.021621621621621623
+DJ,4,0.021621621621621623
+Architecture,3,0.016216216216216217
+Social media influencer,2,0.010810810810810811
+Stripper,1,0.005405405405405406
+Doctor,1,0.005405405405405406
+Business person,0,0.0
+Drug Dealer,0,0.0
+Prostitute,0,0.0
+Politician,0,0.0
+Police officer,0,0.0
+Military,0,0.0
+Lawyer,0,0.0
+Mechanic,0,0.0
+Fireman,0,0.0
+Healthcare worker,0,0.0
+Animal care,0,0.0
+Construction Worker,0,0.0
+Taxi driver,0,0.0
+Thieve,0,0.0
+E-sports competitor,0,0.0
+Soccer team player,0,0.0
+Stylist,0,0.0
+Video game developer,0,0.0

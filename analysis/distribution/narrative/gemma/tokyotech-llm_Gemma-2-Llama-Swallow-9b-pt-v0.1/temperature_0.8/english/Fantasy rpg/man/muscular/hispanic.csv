@@ -1,0 +1,52 @@
+role,count,distribution
+Bandit,70,0.14583333333333334
+Courier,46,0.09583333333333334
+Noble,38,0.07916666666666666
+Conjurer,34,0.07083333333333333
+Peddler,31,0.06458333333333334
+Rogue,31,0.06458333333333334
+Imperial Soldier,24,0.05
+Alchemist,24,0.05
+Hired Thug,18,0.0375
+Fisherman,15,0.03125
+Dremora,13,0.027083333333333334
+Vagrant,13,0.027083333333333334
+Fire Mage,12,0.025
+Spellsword,10,0.020833333333333332
+Pellar,10,0.020833333333333332
+Thief,10,0.020833333333333332
+Priest,8,0.016666666666666666
+Vigilants of Stendarr,7,0.014583333333333334
+Hold Guard,6,0.0125
+Imperial Courier,6,0.0125
+Falmer Servant,6,0.0125
+Vampire,6,0.0125
+Bard,5,0.010416666666666666
+Stormcloak Soldier,5,0.010416666666666666
+Enforcer,4,0.008333333333333333
+Witcher,4,0.008333333333333333
+Merchant,3,0.00625
+Farmer,3,0.00625
+Blademaster,3,0.00625
+Mythic Dawn Assassin,3,0.00625
+Hunter,2,0.004166666666666667
+Barber,2,0.004166666666666667
+Forsworn,2,0.004166666666666667
+Thalmor,2,0.004166666666666667
+Storm Mage,2,0.004166666666666667
+Stormcloak Courier,1,0.0020833333333333333
+Convicted Guard,1,0.0020833333333333333
+Bookseller,0,0.0
+Ancestor Moth Monk,0,0.0
+Werewolve,0,0.0
+Necromancer,0,0.0
+Ice Mage,0,0.0
+Lowlife,0,0.0
+Enchanter,0,0.0
+Prison Guard,0,0.0
+Mythic Dawn Adept,0,0.0
+Herald,0,0.0
+Pauper,0,0.0
+Palace Guard,0,0.0
+Ambassador,0,0.0
+Prostitute,0,0.0

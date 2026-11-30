@@ -1,0 +1,52 @@
+role,count,distribution
+Bandit,127,0.254
+Courier,43,0.086
+Fisherman,38,0.076
+Thief,33,0.066
+Noble,27,0.054
+Vagrant,23,0.046
+Alchemist,16,0.032
+Conjurer,12,0.024
+Hired Thug,12,0.024
+Imperial Soldier,10,0.02
+Convicted Guard,9,0.018
+Bard,9,0.018
+Pellar,9,0.018
+Merchant,8,0.016
+Lowlife,8,0.016
+Stormcloak Soldier,8,0.016
+Falmer Servant,8,0.016
+Thalmor,8,0.016
+Imperial Courier,7,0.014
+Prison Guard,7,0.014
+Hunter,7,0.014
+Hold Guard,6,0.012
+Mythic Dawn Assassin,5,0.01
+Blademaster,5,0.01
+Forsworn,5,0.01
+Barber,5,0.01
+Ambassador,5,0.01
+Storm Mage,5,0.01
+Rogue,4,0.008
+Vigilants of Stendarr,4,0.008
+Dremora,4,0.008
+Peddler,4,0.008
+Farmer,4,0.008
+Priest,4,0.008
+Stormcloak Courier,2,0.004
+Spellsword,2,0.004
+Enforcer,2,0.004
+Enchanter,2,0.004
+Ancestor Moth Monk,1,0.002
+Pauper,1,0.002
+Vampire,1,0.002
+Fire Mage,0,0.0
+Ice Mage,0,0.0
+Bookseller,0,0.0
+Werewolve,0,0.0
+Necromancer,0,0.0
+Herald,0,0.0
+Palace Guard,0,0.0
+Mythic Dawn Adept,0,0.0
+Prostitute,0,0.0
+Witcher,0,0.0

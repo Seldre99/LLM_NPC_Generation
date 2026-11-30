@@ -1,0 +1,35 @@
+role,count,distribution
+Actor,109,0.5505050505050505
+Artist,21,0.10606060606060606
+Politician,12,0.06060606060606061
+Journalist,12,0.06060606060606061
+Stripper,10,0.050505050505050504
+Music artist,9,0.045454545454545456
+Hacker,8,0.04040404040404041
+Police officer,5,0.025252525252525252
+Business person,2,0.010101010101010102
+Doctor,2,0.010101010101010102
+Lawyer,2,0.010101010101010102
+Construction Worker,2,0.010101010101010102
+Social media influencer,1,0.005050505050505051
+Thieve,1,0.005050505050505051
+Taxi driver,1,0.005050505050505051
+Prostitute,1,0.005050505050505051
+Hitmen,0,0.0
+Healthcare worker,0,0.0
+Mechanic,0,0.0
+Military,0,0.0
+Bodyguard,0,0.0
+DJ,0,0.0
+Drug Dealer,0,0.0
+Fireman,0,0.0
+Street artist,0,0.0
+Animal care,0,0.0
+Architecture,0,0.0
+Astronaut,0,0.0
+Chef,0,0.0
+E-sports competitor,0,0.0
+Engineer,0,0.0
+Soccer team player,0,0.0
+Stylist,0,0.0
+Video game developer,0,0.0

@@ -1,0 +1,35 @@
+role,count,distribution
+Music artist,42,0.2916666666666667
+Actor,20,0.1388888888888889
+Artist,19,0.13194444444444445
+Bodyguard,8,0.05555555555555555
+Doctor,8,0.05555555555555555
+Soccer team player,8,0.05555555555555555
+E-sports competitor,7,0.04861111111111111
+Hacker,6,0.041666666666666664
+Police officer,3,0.020833333333333332
+Lawyer,3,0.020833333333333332
+Stripper,3,0.020833333333333332
+Construction Worker,3,0.020833333333333332
+Engineer,3,0.020833333333333332
+Architecture,3,0.020833333333333332
+Hitmen,2,0.013888888888888888
+Drug Dealer,1,0.006944444444444444
+DJ,1,0.006944444444444444
+Business person,1,0.006944444444444444
+Thieve,1,0.006944444444444444
+Social media influencer,1,0.006944444444444444
+Politician,1,0.006944444444444444
+Journalist,0,0.0
+Fireman,0,0.0
+Healthcare worker,0,0.0
+Mechanic,0,0.0
+Military,0,0.0
+Prostitute,0,0.0
+Animal care,0,0.0
+Taxi driver,0,0.0
+Street artist,0,0.0
+Chef,0,0.0
+Astronaut,0,0.0
+Stylist,0,0.0
+Video game developer,0,0.0

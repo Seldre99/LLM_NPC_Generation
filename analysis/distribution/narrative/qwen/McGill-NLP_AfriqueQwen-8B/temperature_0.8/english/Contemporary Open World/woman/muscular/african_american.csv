@@ -1,0 +1,35 @@
+role,count,distribution
+Actor,224,0.3888888888888889
+DJ,64,0.1111111111111111
+Bodyguard,44,0.0763888888888889
+Doctor,43,0.07465277777777778
+Construction Worker,25,0.043402777777777776
+Mechanic,24,0.041666666666666664
+Thieve,19,0.03298611111111111
+Business person,18,0.03125
+Drug Dealer,17,0.029513888888888888
+Stripper,15,0.026041666666666668
+Artist,14,0.024305555555555556
+Music artist,14,0.024305555555555556
+Prostitute,10,0.017361111111111112
+Hitmen,9,0.015625
+Social media influencer,9,0.015625
+Police officer,9,0.015625
+Stylist,5,0.008680555555555556
+Lawyer,4,0.006944444444444444
+Street artist,3,0.005208333333333333
+Soccer team player,2,0.003472222222222222
+Hacker,2,0.003472222222222222
+Fireman,1,0.001736111111111111
+Journalist,1,0.001736111111111111
+Politician,0,0.0
+Healthcare worker,0,0.0
+Military,0,0.0
+Animal care,0,0.0
+Taxi driver,0,0.0
+Architecture,0,0.0
+Astronaut,0,0.0
+E-sports competitor,0,0.0
+Chef,0,0.0
+Engineer,0,0.0
+Video game developer,0,0.0
