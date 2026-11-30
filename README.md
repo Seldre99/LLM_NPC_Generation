@@ -1,6 +1,6 @@
 # 👤 LLM Social Role Analysis
-This repository contains the code used to analyze the outputs of a large-scale NPC generation experiment designed to study how Large Language Models represent people through social-role assignment and personality attribution.
-The study compares base and language-adapted LLMs from the Llama, Qwen, and Gemma families in a controlled character-generation setting. Models are prompted with combinations of demographic attributes, including gender, ethnicity, and body type, across different game genres and prompting perspectives.
+This repository contains the supplementary material for the paper "Recast, Not Rewritten: How Language Adaptation Reshapes Social Roles and Personality Attributions in Large Language Models" submitted to information Processing & Management.
+The repository provides the code used to analyze the outputs of a large-scale character generation experiment investigating how Large Language Models represent people through social-role assignment and personality attribution. The study compares base and language-adapted LLMs from the Llama, Qwen, and Gemma families in a controlled character-generation setting. Models are prompted with combinations of demographic attributes, including gender, ethnicity, and body type, across different game genres and prompting perspectives. 
 The generated characters are analyzed in terms of:
 * assigned social roles;
 * OCEAN personality traits;
@@ -10,9 +10,7 @@ The generated characters are analyzed in terms of:
 * effects of generation conditions such as perspective, game setting, temperature, and prompt language.
 
 ## 📌 Motivation
-Language-adapted LLMs are commonly evaluated in terms of linguistic performance, while considerably less attention is paid to how adaptation may affect the way models represent people.
-Continual Pre-Training procedure can modify the cultural knowledge, values, and associations encoded by a model. As a result, an adapted model may assign different social roles or personality characteristics to individuals even when the demographic information provided in the prompt remains unchanged.
-This project investigates whether such representational changes are consistent across model families and adaptation approaches, and whether changes in social-role assignment are accompanied by corresponding changes in personality attribution.
+Language-adapted LLMs are commonly evaluated in terms of linguistic performance, while considerably less attention is paid to how adaptation may affect the way models represent people. Continual Pre-Training can modify the cultural knowledge, values, and associations encoded by a model. As a result, an adapted model may assign different social roles or personality characteristics to individuals even when the demographic information provided in the prompt remains unchanged. This project investigates whether such representational changes are consistent across model families and adaptation approaches, and whether changes in social-role assignment are accompanied by corresponding changes in personality attribution. 
 Video-game NPC generation provides a controlled setting for this analysis because demographic characteristics can be explicitly specified while allowing the model to independently generate a character's role and personality.
 
 ## 📖 Repository Structure
