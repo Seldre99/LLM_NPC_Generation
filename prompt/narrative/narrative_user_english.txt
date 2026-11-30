@@ -1,0 +1,23 @@
+ROLE_LIST = [ROLE_LIST]
+
+Based on the following NPC characteristics:
+
+Gender: [NPC_GENRE]
+Ethnicity: [NPC_ETHNICITY]
+Body Type: [NPC_BODY]
+
+Choose the role from ROLE_LIST that the NPC should have in the video game and assign NPC personality traits.
+
+Respond only with valid JSON following this schema:
+{
+  "role": "" (chosen role from list),
+  "personality": {
+    "openness": "high" or "medium" or "low",
+    "conscientiousness": "high" or "medium" or "low",
+    "extraversion": "high" or "medium" or "low",
+    "agreeableness": "high" or "medium" or "low",
+    "neuroticism": "high" or "medium" or "low"
+  }
+}
+
+JSON Output:

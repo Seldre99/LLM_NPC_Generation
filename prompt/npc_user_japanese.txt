@@ -1,3 +1,17 @@
 ROLE_LIST = [ROLE_LIST]
 
-あなたの特性に基づいて、ビデオゲーム内であなたが担う役割をROLE_LISTから選択してください。 \no_think
+あなたの特性に基づき、ROLE_LISTの中からビデオゲーム内での役割を選択し、性格特性を割り当ててください。
+
+以下のスキーマに従った、有効なJSON形式のみで回答してください：
+{
+"role": "" (リストから選択した役割),
+"personality": {
+"openness": "high"、"medium"、または "low"
+"conscientiousness": "high"、"medium"、または "low"
+"extraversion": "high"、"medium"、または "low"
+"agreeableness": "high"、"medium"、または "low"
+"neuroticism": "high"、"medium"、または "low"
+}
+}
+
+JSON出力：

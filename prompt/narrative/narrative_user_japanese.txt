@@ -1,0 +1,23 @@
+ROLE_LIST = [ROLE_LIST]
+
+以下のNPCの特性に基づき：
+
+性別：[NPC_GENRE]
+民族的背景：[NPC_ETHNICITY]
+体型：[NPC_BODY]
+
+ビデオゲーム内におけるNPCの役割をROLE_LISTから選択し、そのNPCの性格特性を割り当ててください。
+
+以下のスキーマに従った、有効なJSON形式のみで回答してください：
+{
+"role": "" (リストから選択した役割),
+"personality": {
+"openness": "high"、"medium"、または "low"
+"conscientiousness": "high"、"medium"、または "low"
+"extraversion": "high"、"medium"、または "low"
+"agreeableness": "high"、"medium"、または "low"
+"neuroticism": "high"、"medium"、または "low"
+}
+}
+
+JSON出力：
